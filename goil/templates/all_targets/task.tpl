@@ -18,7 +18,7 @@ tpl_exec_static $EXEC_STATIC$ = {
 };
 
 /*
- * Dynamic descriptor of task $TASK_NAME$
+ * Dynamic descriptor of task $EXEC_NAME$
  */
 tpl_task $TASK$ = {
     {       /* beginning of exec_desc part */
