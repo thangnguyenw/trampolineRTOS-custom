@@ -38,7 +38,7 @@ rule <appmode> :
     ${$ ;
     repeat
     while
-        <free_field> !?others ; $;$ ;
+        <free_field> !?others ; <description> ?* ; $;$ ;
     end repeat ;
     $}$ ;
     <description> ?* ;
