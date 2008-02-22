@@ -23,11 +23,12 @@ AD_SRCS = tpl_machine_libpcl.c tpl_viper_interface.c
 
 #################### end of configuration.
 O_PATH = ../../../$(OBJ_PATH)
-AD_OBJS = $(addprefix $(O_PATH)/,$(AD_SRCS:.c=.o))
+#AD_OBJS = $(addprefix $(O_PATH)/,$(AD_SRCS:.c=.o))
+AD_OBJS = $(patsubst %, $(O_PATH)/%.o, $(AD_SRCS))
 
 CFLAGS += -I../.. -I../../../$(OIL_OUTPUT_PATH) -I. -I../../../$(VIPER_PATH) 
 
-$(O_PATH)/%.o: %.c
+$(O_PATH)/%.c.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 ad:	$(AD_OBJS)
