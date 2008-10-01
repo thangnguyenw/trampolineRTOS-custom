@@ -26,10 +26,9 @@
 #ifndef TPL_AS_COUNTER_H
 #define TPL_AS_COUNTER_H
 
-#include "tpl_os_application_def.h" /* defines WITH_AUTOSAR */
-#include "tpl_os_types.h"
+#include "tpl_os_internal_types.h"
 #include "tpl_os_custom_types.h"
-#include "tpl_os_alarm.h"
+#include "tpl_os_types.h"
 
 /**
  * @typedef CounterType
