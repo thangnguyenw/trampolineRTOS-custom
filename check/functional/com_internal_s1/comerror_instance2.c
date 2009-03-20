@@ -12,7 +12,8 @@ static void test_comerror_instance2(void)
 	int result_inst_1;
 	
 	result_inst_1 = COMErrorGetServiceId();
-	TEST_ASSERT_EQUAL_INT(COMServiceId_ReceiveMessage , result_inst_1);
+	TEST_ASSERT_EQUAL_INT(COMServiceId_SendMessage , result_inst_1);
+
 }
 
 /*create the test suite with all the test cases*/

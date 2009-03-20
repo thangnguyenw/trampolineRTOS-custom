@@ -16,7 +16,7 @@ static void test_comerror_instance5(void)
 	result_inst_1 = COMErrorGetServiceId();
 	TEST_ASSERT_EQUAL_INT(COMServiceId_GetMessageStatus , result_inst_1);
 	
-	TEST_ASSERT_EQUAL_INT(SEND_MESSAGE_COUNT , COMError_ReceiveMessage_Message());
+	TEST_ASSERT_EQUAL_INT(SEND_MESSAGE_COUNT , COMError_GetMessageStatus_Message());
 	//TEST_ASSERT_EQUAL_INT((int)('3') , *COMError_ReceiveMessage_DataRef());
 }
 
