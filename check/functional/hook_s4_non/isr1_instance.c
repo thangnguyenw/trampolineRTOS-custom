@@ -1,6 +1,5 @@
 /*Instance of interruption isr1*/
 
-//#include "test_instances.h"
 #include "embUnit.h"
 #include "tpl_os.h"
 
@@ -8,6 +7,10 @@
 an activation of a isr*/
 static void test_isr1_instance(void)
 {
+	int result_inst_1;
+	
+	result_inst_1 = GetActiveApplicationMode();
+	TEST_ASSERT_EQUAL_INT(E_OK , result_inst_1);
 	
 }
 

@@ -10,9 +10,9 @@ an activation of a isr*/
 static void test_posttask_instance5(void)
 {
 	
-	tpl_send_it1();
+	tpl_send_it3();
 	SuspendAllInterrupts();
-	tpl_send_it1();
+	tpl_send_it3();
 	ResumeAllInterrupts();
 	
 }
