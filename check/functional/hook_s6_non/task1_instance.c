@@ -9,12 +9,12 @@ DeclareTask(t1);
 an activation of a task*/
 static void test_t1_instance(void)
 {
-	int result_inst_1, result_inst_2;
+	StatusType result_inst_1, result_inst_2;
 
 	EnableAllInterrupts();
 	
-	result_inst_2 = ActivateTask(t1);
-	TEST_ASSERT_EQUAL_INT(E_OS_LIMIT , result_inst_2);	
+	result_inst_1 = ActivateTask(t1);
+	TEST_ASSERT_EQUAL_INT(E_OS_LIMIT , result_inst_1);	
 	
 	result_inst_2 = ChainTask(t1);
 	TEST_ASSERT_EQUAL_INT(E_OK , result_inst_2);	
