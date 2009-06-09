@@ -21,7 +21,7 @@ IMPLEMENTATION trampoline {
         TRAMPOLINE_BASE_PATH = "../../..";
         APP_NAME = "autosar_st_s1";
 		CFLAGS = "-I../../embUnit";
-        CFLAGS  = "-Wall -pedantic";
+        CFLAGS  = "-Werror -Wall -pedantic";
         CFLAGS  = "-Wmissing-field-initializers";
 		LDFLAGS = "-L../../lib -lembUnit";
 		SHUTDOWNHOOK = TRUE;
@@ -51,16 +51,7 @@ IMPLEMENTATION trampoline {
 		TYPE = SOFTWARE;
 	};
 		
-    APPLICATION app {
-        TRUSTED = FALSE;
-        STARTUPHOOK = TRUE;
-        TASK = t1;
-		TASK = t2;
-		COUNTER = Software_Counter;
-	    SCHEDULETABLE = sched_1;
-	};
-	
-	SCHEDULETABLE sched_1 {
+	SCHEDULETABLE sched1 {
         COUNTER = Software_Counter;
         AUTOSTART = FALSE ; //TRUE { OFFSET = 1; APPMODE = std; };
         LOCAL_TO_GLOBAL_TIME_SYNCHRONIZATION = FALSE ;
@@ -72,5 +63,14 @@ IMPLEMENTATION trampoline {
         };
         ACCESSING_APPLICATION = app;
     };
+	
+	APPLICATION app {
+        TRUSTED = FALSE;
+        STARTUPHOOK = TRUE;
+        TASK = t1;
+		TASK = t2;
+		COUNTER = Software_Counter;
+	    SCHEDULETABLE = sched1;
+	};
 
 };
