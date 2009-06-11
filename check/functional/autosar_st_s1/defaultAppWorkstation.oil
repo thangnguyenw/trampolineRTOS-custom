@@ -53,7 +53,7 @@ IMPLEMENTATION trampoline {
 		
 	SCHEDULETABLE sched1 {
         COUNTER = Software_Counter;
-        AUTOSTART = FALSE ; //TRUE { OFFSET = 1; APPMODE = std; };
+        AUTOSTART = FALSE ; // TRUE { OFFSET = 1; APPMODE = std; };
         LOCAL_TO_GLOBAL_TIME_SYNCHRONIZATION = FALSE ;
         PERIODIC = FALSE;
         LENGTH = 10;
