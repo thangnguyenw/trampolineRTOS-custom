@@ -2,6 +2,7 @@
 # IMPORTS
 ###############################################################################
 import device
+from ether import EtherDevice
 from register import Register
 
 ###############################################################################
@@ -9,18 +10,20 @@ from register import Register
 ###############################################################################
 class CAN(device.Device):
   """
-  Timer device. This timer can run with a one shot and you could specify a delay
+  CAN class is a class which herits of an EtherDevice class, linked to
+  the ether in parameters
   """
 
-  def __init__(self, network, name, id, position = None, signal = device.SIGUSR2):
+  def __init__(self, ether, name, id, position = None, signal = device.SIGUSR2):
     """
     Constructor.
     @see Device.__init__()
+    @param ether ether which belongs the Network instance
+    @param position device position can be set from the User
     """
 
-    """ Add can to the network """
-    self.__network = network
-    network.add(self)
+    """ Add Ether Device to the ether """
+    EtherDevice.__init__(self, ether)
     
     """ Create CAN Registers """
     Reg1 = Register(name + "_SEND_FRAME_REG1")
@@ -71,11 +74,26 @@ class CAN(device.Device):
     
     else:
       print "[VPR](DEBUG) Some registers are not handle :", modifiedRegisters
+  
+  def sendToNetwork(self):
+    """
+    Dispatch received frame to all devices in the same ether
+    """
+    #TODO : check filter and dispatch to "interested" CAN ?
+    for etherDeviceId in self._ether._etherDeviceList:
+      if (self._ether._etherDeviceList[etherDeviceId] != self):
+        self._ether._etherDeviceList[etherDeviceId]._registers[self._ether._etherDeviceList[etherDeviceId]._reg7].write(self._registers[self._reg1].read())
+        self._ether._etherDeviceList[etherDeviceId]._registers[self._ether._etherDeviceList[etherDeviceId]._reg8].write(self._registers[self._reg2].read())
+        self._ether._etherDeviceList[etherDeviceId]._registers[self._ether._etherDeviceList[etherDeviceId]._reg9].write(self._registers[self._reg3].read())
+        self._ether._etherDeviceList[etherDeviceId]._registers[self._ether._etherDeviceList[etherDeviceId]._reg10].write(self._registers[self._reg4].read())
+        self._ether._etherDeviceList[etherDeviceId]._registers[self._ether._etherDeviceList[etherDeviceId]._reg11].write(self._registers[self._reg5].read())
+        self._ether._etherDeviceList[etherDeviceId]._registers[self._ether._etherDeviceList[etherDeviceId]._reg12].write(self._registers[self._reg6].read())
+        self._ether._etherDeviceList[etherDeviceId].sendIt() 
 
   def start(self):
     """
-    Call from ecu, at the beginin
-    Here the first call is written to the scheduler
+    Call from ecu, at the begining.
+    Initialize registers.
     """
     if ( self._registers[self._reg12].read() == 0 ):
       self._registers[self._reg12].write(32)
@@ -121,41 +139,3 @@ class CAN(device.Device):
     
   def refresh_display(self):
     pass
-
-
-###############################################################################
-# CAN_Network CLASS
-###############################################################################
-class CAN_Network(device.Device):
-  """
-  Timer device. This timer can run with a one shot and you could specify a delay
-  """
-
-  def __init__(self):
-    """
-    Constructor.
-    @see Device.__init__()
-    """
-    self._can_list = {}
-    self._can_id = 0
-  
-  def add(self, device):
-    """ Add CAN node into the network """
-    self._can_list[self._can_id] = device
-    self._can_id = self._can_id + 1
-            
-  def event(self, device):
-    """
-    Call from CAN :
-     - Dispatch received frame to all CAN devices
-    """
-    #TODO : check filter and dispatch to "interested" CAN ?
-    for id_can in self._can_list:
-      if (self._can_list[id_can] != device):
-        self._can_list[id_can]._registers[self._can_list[id_can]._reg7].write(device._registers[device._reg1].read())
-        self._can_list[id_can]._registers[self._can_list[id_can]._reg8].write(device._registers[device._reg2].read())
-        self._can_list[id_can]._registers[self._can_list[id_can]._reg9].write(device._registers[device._reg3].read())
-        self._can_list[id_can]._registers[self._can_list[id_can]._reg10].write(device._registers[device._reg4].read())
-        self._can_list[id_can]._registers[self._can_list[id_can]._reg11].write(device._registers[device._reg5].read())
-        self._can_list[id_can]._registers[self._can_list[id_can]._reg12].write(device._registers[device._reg6].read())
-        self._can_list[id_can].sendIt() 
