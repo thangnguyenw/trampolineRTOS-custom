@@ -4,7 +4,7 @@
 #ifdef API_START_SEC_CODE
   #undef API_START_SEC_CODE
   #ifdef CURRENT_LINKER_CODE_SECTION
-    #error "Starting a .osApiCode while section "CURRENT_LINKER_SECTION_NAME" is already started"
+    #error "Starting a .osApiCode while a section is already started"
   #else
     #undef MEMMAP_ERROR
     #undef CURRENT_LINKER_CODE_SECTION_NAME
@@ -28,7 +28,7 @@
 #ifdef API_START_SEC_CONST_UNSPECIFIED
   #undef API_START_SEC_CONST_UNSPECIFIED
   #ifdef CURRENT_LINKER_DATA_SECTION
-    #error "Starting a .osApiConst while section "CURRENT_LINKER_SECTION_NAME" is already started"
+    #error "Starting a .osApiConst while a section is already started"
   #else
     #undef MEMMAP_ERROR
     #undef CURRENT_LINKER_DATA_SECTION_NAME

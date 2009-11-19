@@ -4,7 +4,7 @@
 #ifdef APP_$OBJ$_$NAME$_START_$CONT$_$KIND$$SUBKIND$$SIZE$
   #undef APP_$OBJ$_$NAME$_START_$CONT$_$KIND$$SUBKIND$$SIZE$
   #ifdef CURRENT_LINKER_$TYPE$_SECTION
-    #error "Starting a new section while section $OBJ$_$NAME$$CONT$$KIND$$SUBKIND$$SIZE$ is already started"
+    #error "Starting a new section while a section is already started"
   #else
     #undef MEMMAP_ERROR
     #undef CURRENT_LINKER_$TYPE$_SECTION_NAME
