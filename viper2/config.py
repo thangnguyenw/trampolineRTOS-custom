@@ -21,6 +21,7 @@ from server import Server
 from ether import Ether
 from network import Network
 from motor import Motor
+from power import Power
 
 ###############################################################################
 # DISPLAY
@@ -70,11 +71,11 @@ allEcus = [
     scheduler,
     [
       Network(network_master, "NET0", 0),
-      Timer("TIMER0", 1, type = timer.AUTO, delay = 1000),
       BP("BPFaster", 5, position = [100, 400], text="/\\" ),
       BP("BPSlower", 6, position = [100, 480], text="\\/"),
       BP("BPLeft", 7, position = [0, 480], text="<" ),
       BP("BPRight", 8, position = [200, 480], text=">" ),
+      Power("POWER", 9),
     ]
   ),
   Ecu(
@@ -82,11 +83,12 @@ allEcus = [
     scheduler,
     [
       Network(network_master, "NET1_1", 0),
-      Timer("TIMER1", 1, type = timer.AUTO, delay = 100),
+      Timer("TIMER0", 1, type = timer.AUTO, delay = 100),
       DisplayServer("LCD1", 2, display_server),      
       Motor("MOTOR1_1",3),
       Motor("MOTOR1_2",4),
       Network(network_slave, "NET1_2", 5),
+      Power("POWER", 9),
     ]
   ),
   Ecu(
@@ -94,10 +96,11 @@ allEcus = [
     scheduler,
     [
       Network(network_slave, "NET2", 0),
-      Timer("TIMER2", 1, type = timer.AUTO, delay = 100),
+      Timer("TIMER0", 1, type = timer.AUTO, delay = 100),
       DisplayServer("LCD2", 2, display_server),      
       Motor("MOTOR2_1",3),
       Motor("MOTOR2_2",4),
+      Power("POWER", 9),
     ]
   ),
   Ecu(
@@ -105,10 +108,11 @@ allEcus = [
     scheduler,
     [
       Network(network_slave, "NET3", 0),
-      Timer("TIMER3", 1, type = timer.AUTO, delay = 100),
+      Timer("TIMER0", 1, type = timer.AUTO, delay = 100),
       DisplayServer("LCD3", 2, display_server),      
       Motor("MOTOR3_1",3),
       Motor("MOTOR3_2",4),
+      Power("POWER", 9),
     ]
   )
 ]
