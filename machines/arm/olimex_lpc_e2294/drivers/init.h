@@ -25,6 +25,25 @@
 #ifndef INIT_H
 #define INIT_H
 
+#include "LPC22XX.h"
+#include "timer.h"
+#include "lcd.h"
+#include "extint.h"
+
+/**
+ * Init
+ *
+ * Initialize the timer, the lcd and
+ * the push buttons in external interrupts
+ *
+ */
 void Init(void);
+
+/* Here is a list of the Interrupt vectors used :
+ * 7 -> EINT0
+ * 8 -> EINT2
+ * 12 -> TIMER1
+ *
+ */
 
 #endif /* INIT_H */
