@@ -28,12 +28,7 @@
 #
 #kernel OS architecture dependant files
 
-SOURCES += tpl_machine_arm_generic.c \
-tpl_irq.S \
-tpl_system_call.S \
-tpl_stacks.S \
-tpl_vector_table.s \
-tpl_invoque.S \
+SOURCES += \
 simtec_tpl_sleep.S \
 simtec_exception_catch.S \
 simtec_bootstrap_stage1.S \
@@ -43,4 +38,4 @@ simtec_tpl_stubs.c \
 simtec_irq.c \
 simtec_driver_adapter.c
 
-TEMP_SOURCE_DIRS += $(MACHINE_PATH)/..
+include $(MACHINE_PATH)/arm/Makefile.generic
