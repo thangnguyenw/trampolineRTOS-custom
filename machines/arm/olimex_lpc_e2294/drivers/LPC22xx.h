@@ -67,17 +67,28 @@
 /* Pin Connect Block */
 #define PINSEL0        (*((volatile uint32 *) 0xE002C000))
 #define PINSEL1        (*((volatile uint32 *) 0xE002C004))
-#define	PINSEL2		     (*((volatile uint32 *) 0xE002C014))
+#define  PINSEL2         (*((volatile uint32 *) 0xE002C014))
 
 /* General Purpose Input/Output (GPIO) */
 #define IO0PIN          (*((volatile uint32 *) 0xE0028000))
 #define IO0SET          (*((volatile uint32 *) 0xE0028004))
 #define IO0DIR          (*((volatile uint32 *) 0xE0028008))
 #define IO0CLR          (*((volatile uint32 *) 0xE002800C))
+
 #define IO1PIN          (*((volatile uint32 *) 0xE0028010))
 #define IO1SET          (*((volatile uint32 *) 0xE0028014))
 #define IO1DIR          (*((volatile uint32 *) 0xE0028018))
 #define IO1CLR          (*((volatile uint32 *) 0xE002801C))
+
+#define IO2PIN          (*((volatile uint32 *) 0xE0028020))
+#define IO2SET          (*((volatile uint32 *) 0xE0028024))
+#define IO2DIR          (*((volatile uint32 *) 0xE0028028))
+#define IO2CLR          (*((volatile uint32 *) 0xE002802C))
+
+#define IO3PIN          (*((volatile uint32 *) 0xE0028030))
+#define IO3SET          (*((volatile uint32 *) 0xE0028034))
+#define IO3DIR          (*((volatile uint32 *) 0xE0028038))
+#define IO3CLR          (*((volatile uint32 *) 0xE002803C))
 
 /* Memory Accelerator Module (MAM) */
 #define MAMCR          (*((volatile uint8 *) 0xE01FC000))
@@ -163,34 +174,38 @@
 #define PWM_LER        (*((volatile uint32 *) 0xE0014050))
 
 /* Universal Asynchronous Receiver Transmitter 0 (UART0) */
-#define UART0_RBR      (*((volatile uint8 *) 0xE000C000))
-#define UART0_THR      (*((volatile uint8 *) 0xE000C000))
-#define UART0_IER      (*((volatile uint8 *) 0xE000C004))
-#define UART0_IIR      (*((volatile uint8 *) 0xE000C008))
-#define UART0_FCR      (*((volatile uint8 *) 0xE000C008))
-#define UART0_LCR      (*((volatile uint8 *) 0xE000C00C))
-#define UART0_MCR      (*((volatile uint8 *) 0xE000C010))
-#define UART0_LSR      (*((volatile uint8 *) 0xE000C014))
-#define UART0_MSR      (*((volatile uint8 *) 0xE000C018))
-#define UART0_SCR      (*((volatile uint8 *) 0xE000C01C))
+#define U0RBR      (*((volatile uint8 *) 0xE000C000))
+#define U0THR      (*((volatile uint8 *) 0xE000C000))
+#define U0DLL      (*((volatile uint8 *) 0xE000C000))
+#define U0DLM      (*((volatile uint8 *) 0xE000C004))
+#define U0IER      (*((volatile uint32 *) 0xE000C004))
+#define U0IIR      (*((volatile uint32 *) 0xE000C008))
+#define U0FCR      (*((volatile uint8 *) 0xE000C008))
+#define U0LCR      (*((volatile uint8 *) 0xE000C00C))
+#define U0LSR      (*((volatile uint8 *) 0xE000C014))
+#define U0SCR      (*((volatile uint8 *) 0xE000C01C))
+#define U0ACR      (*((volatile uint32 *) 0xE000C020))
+#define U0FDR      (*((volatile uint32 *) 0xE000C028))
+#define U0TER      (*((volatile uint8 *) 0xE000C030))
 
-#define UART0_DLL      (*((volatile uint8 *) 0xE000C000))
-#define UART0_DLM      (*((volatile uint8 *) 0xE000C004))
 
 /* Universal Asynchronous Receiver Transmitter 1 (UART1) */
-#define UART1_RBR      (*((volatile uint8 *) 0xE0010000))
-#define UART1_THR      (*((volatile uint8 *) 0xE0010000))
-#define UART1_IER      (*((volatile uint8 *) 0xE0010004))
-#define UART1_IIR      (*((volatile uint8 *) 0xE0010008))
-#define UART1_FCR      (*((volatile uint8 *) 0xE0010008))
-#define UART1_LCR      (*((volatile uint8 *) 0xE001000C))
-#define UART1_MCR      (*((volatile uint8 *) 0xE0010010))
-#define UART1_LSR      (*((volatile uint8 *) 0xE0010014))
-#define UART1_MSR      (*((volatile uint8 *) 0xE0010018))
-#define UART1_SCR      (*((volatile uint8 *) 0xE001001C))
+#define U1RBR      (*((volatile uint8 *) 0xE0010000))
+#define U1THR      (*((volatile uint8 *) 0xE0010000))
+#define U1DLL      (*((volatile uint8 *) 0xE0010000))
+#define U1DLM      (*((volatile uint8 *) 0xE0010004))
+#define U1IER      (*((volatile uint32 *) 0xE0010004))
+#define U1IIR      (*((volatile uint32 *) 0xE0010008))
+#define U1FCR      (*((volatile uint8 *) 0xE0010008))
+#define U1LCR      (*((volatile uint8 *) 0xE001000C))
+#define U1MCR      (*((volatile uint8 *) 0xE0010010))
+#define U1LSR      (*((volatile uint8 *) 0xE0010014))
+#define U1MSR      (*((volatile uint8 *) 0xE0010018))
+#define U1SCR      (*((volatile uint8 *) 0xE001001C))
+#define U1ACR      (*((volatile uint32 *) 0xE0010020))
+#define U1FDR      (*((volatile uint32 *) 0xE0010028))
+#define U1TER      (*((volatile uint8 *) 0xE0010030))
 
-#define UART1_DLL      (*((volatile uint8 *) 0xE0010000))
-#define UART1_DLM      (*((volatile uint8 *) 0xE0010004))
 
 /* I2C Interface */
 #define I2C_I2CONSET   (*((volatile uint8 *) 0xE001C000))
@@ -253,6 +268,19 @@
 #define CAN_EFF_GRP_SA    (*((volatile uint32 *) 0xE003C010))
 #define CAN_END_OF_TABLES (*((volatile uint32 *) 0xE003C014))
 
+/* Analog/Digital Converter (ADC) */
+#define ADCR           (*((volatile uint32 *) 0xE0034000))
+#define ADGDR          (*((volatile uint32 *) 0xE0034004))
+#define ADINTEN        (*((volatile uint32 *) 0xE003400C))
+//#define ADDR0          (*((volatile uint32 *) 0xE0034010))
+//#define ADDR1          (*((volatile uint32 *) 0xE0034014))
+//#define ADDR2          (*((volatile uint32 *) 0xE0034018))
+//#define ADDR3          (*((volatile uint32 *) 0xE003401C))
+//#define ADDR4          (*((volatile uint32 *) 0xE0034020))
+//#define ADDR5          (*((volatile uint32 *) 0xE0034024))
+//#define ADDR6          (*((volatile uint32 *) 0xE0034028))
+//#define ADDR7          (*((volatile uint32 *) 0xE003402C))
+//#define ADSTAT         (*((volatile uint32 *) 0xE0034030))
 
 //---------------------------------------------------------------------------*
 
