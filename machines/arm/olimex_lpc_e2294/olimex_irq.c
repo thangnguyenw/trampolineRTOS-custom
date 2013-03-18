@@ -24,7 +24,7 @@
  */
 
 #include "tpl_os.h"
-#include "tpl_os_it_kernel.h" //tpl_it_handler
+#include "tpl_os_interrupt_kernel.h" //tpl_it_handler
 #include "lpc22xx.h" //VICIRQStatus...
 
 extern CONST(tpl_it_vector_entry, OS_CONST) tpl_it_vector[31];
