@@ -7214,7 +7214,7 @@ static const char * gPartNames [7211] = {
   NULL
 } ;
 
-static const unsigned char gPartNameConstruction [] = {
+static const PMUInt8 gPartNameConstruction [] = {
   0, // Unused entry
 // At index 1: <control>
   0x3, 0xD2,
