@@ -7214,7 +7214,7 @@ static const char * gPartNames [7211] = {
   NULL
 } ;
 
-static const PMUInt8 gPartNameConstruction [] = {
+static const uint8_t gPartNameConstruction [] = {
   0, // Unused entry
 // At index 1: <control>
   0x3, 0xD2,
@@ -108077,36 +108077,36 @@ static const PMUInt8 gPartNameConstruction [] = {
   0x1D, 0xE4,
 } ;
 
-#define kUnicodeNotAssigned ((PMUInt32) 0)
-#define kUnicodeCategory_Lu ((PMUInt32) 1)
-#define kUnicodeCategory_Ll ((PMUInt32) 2)
-#define kUnicodeCategory_Lt ((PMUInt32) 3)
-#define kUnicodeCategory_Lm ((PMUInt32) 4)
-#define kUnicodeCategory_Lo ((PMUInt32) 5)
-#define kUnicodeCategory_Mn ((PMUInt32) 6)
-#define kUnicodeCategory_Mc ((PMUInt32) 7)
-#define kUnicodeCategory_Me ((PMUInt32) 8)
-#define kUnicodeCategory_Nd ((PMUInt32) 9)
-#define kUnicodeCategory_Nl ((PMUInt32)10)
-#define kUnicodeCategory_No ((PMUInt32)11)
-#define kUnicodeCategory_Pc ((PMUInt32)12)
-#define kUnicodeCategory_Pd ((PMUInt32)13)
-#define kUnicodeCategory_Ps ((PMUInt32)14)
-#define kUnicodeCategory_Pe ((PMUInt32)15)
-#define kUnicodeCategory_Pi ((PMUInt32)16)
-#define kUnicodeCategory_Pf ((PMUInt32)17)
-#define kUnicodeCategory_Po ((PMUInt32)18)
-#define kUnicodeCategory_Sm ((PMUInt32)19)
-#define kUnicodeCategory_Sc ((PMUInt32)20)
-#define kUnicodeCategory_Sk ((PMUInt32)21)
-#define kUnicodeCategory_So ((PMUInt32)22)
-#define kUnicodeCategory_Zs ((PMUInt32)23)
-#define kUnicodeCategory_Zl ((PMUInt32)24)
-#define kUnicodeCategory_Zp ((PMUInt32)25)
-#define kUnicodeCategory_Cc ((PMUInt32)26)
-#define kUnicodeCategory_Cf ((PMUInt32)27)
-#define kUnicodeCategory_Cs ((PMUInt32)28)
-#define kUnicodeCategory_Co ((PMUInt32)29)
+#define kUnicodeNotAssigned ((uint32_t) 0)
+#define kUnicodeCategory_Lu ((uint32_t) 1)
+#define kUnicodeCategory_Ll ((uint32_t) 2)
+#define kUnicodeCategory_Lt ((uint32_t) 3)
+#define kUnicodeCategory_Lm ((uint32_t) 4)
+#define kUnicodeCategory_Lo ((uint32_t) 5)
+#define kUnicodeCategory_Mn ((uint32_t) 6)
+#define kUnicodeCategory_Mc ((uint32_t) 7)
+#define kUnicodeCategory_Me ((uint32_t) 8)
+#define kUnicodeCategory_Nd ((uint32_t) 9)
+#define kUnicodeCategory_Nl ((uint32_t)10)
+#define kUnicodeCategory_No ((uint32_t)11)
+#define kUnicodeCategory_Pc ((uint32_t)12)
+#define kUnicodeCategory_Pd ((uint32_t)13)
+#define kUnicodeCategory_Ps ((uint32_t)14)
+#define kUnicodeCategory_Pe ((uint32_t)15)
+#define kUnicodeCategory_Pi ((uint32_t)16)
+#define kUnicodeCategory_Pf ((uint32_t)17)
+#define kUnicodeCategory_Po ((uint32_t)18)
+#define kUnicodeCategory_Sm ((uint32_t)19)
+#define kUnicodeCategory_Sc ((uint32_t)20)
+#define kUnicodeCategory_Sk ((uint32_t)21)
+#define kUnicodeCategory_So ((uint32_t)22)
+#define kUnicodeCategory_Zs ((uint32_t)23)
+#define kUnicodeCategory_Zl ((uint32_t)24)
+#define kUnicodeCategory_Zp ((uint32_t)25)
+#define kUnicodeCategory_Cc ((uint32_t)26)
+#define kUnicodeCategory_Cf ((uint32_t)27)
+#define kUnicodeCategory_Cs ((uint32_t)28)
+#define kUnicodeCategory_Co ((uint32_t)29)
 
 #define gNamePageSize (256)
 
@@ -108117,7 +108117,7 @@ static const PMUInt8 gPartNameConstruction [] = {
 
 #define kNameMask (0x0001FFFF)
 
-static const PMUInt32 gNamePage0 [256] = {
+static const uint32_t gNamePage0 [256] = {
   1 | (kUnicodeCategory_Cc << 27), // "<control>", unicode 0x0
   3 | (kUnicodeCategory_Cc << 27), // "<control>", unicode 0x1
   5 | (kUnicodeCategory_Cc << 27), // "<control>", unicode 0x2
@@ -108376,7 +108376,7 @@ static const PMUInt32 gNamePage0 [256] = {
   1097 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LETTER Y WITH DIAERESIS", unicode 0xFF
 } ;
 
-static const PMUInt32 gNamePage1 [256] = {
+static const uint32_t gNamePage1 [256] = {
   1105 | (kUnicodeCategory_Lu << 27), // "LATIN CAPITAL LETTER A WITH MACRON", unicode 0x100
   1112 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LETTER A WITH MACRON", unicode 0x101
   1119 | (kUnicodeCategory_Lu << 27), // "LATIN CAPITAL LETTER A WITH BREVE", unicode 0x102
@@ -108635,7 +108635,7 @@ static const PMUInt32 gNamePage1 [256] = {
   3060 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LETTER O WITH STROKE AND ACUTE", unicode 0x1FF
 } ;
 
-static const PMUInt32 gNamePage2 [256] = {
+static const uint32_t gNamePage2 [256] = {
   3070 | (kUnicodeCategory_Lu << 27), // "LATIN CAPITAL LETTER A WITH DOUBLE GRAVE", unicode 0x200
   3078 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LETTER A WITH DOUBLE GRAVE", unicode 0x201
   3086 | (kUnicodeCategory_Lu << 27), // "LATIN CAPITAL LETTER A WITH INVERTED BREVE", unicode 0x202
@@ -108894,7 +108894,7 @@ static const PMUInt32 gNamePage2 [256] = {
   4972 | (kUnicodeCategory_Sk << 27), // "MODIFIER LETTER LOW LEFT ARROW", unicode 0x2FF
 } ;
 
-static const PMUInt32 gNamePage3 [256] = {
+static const uint32_t gNamePage3 [256] = {
   4978 | (kUnicodeCategory_Mn << 27), // "COMBINING GRAVE ACCENT", unicode 0x300
   4983 | (kUnicodeCategory_Mn << 27), // "COMBINING ACUTE ACCENT", unicode 0x301
   4988 | (kUnicodeCategory_Mn << 27), // "COMBINING CIRCUMFLEX ACCENT", unicode 0x302
@@ -109153,7 +109153,7 @@ static const PMUInt32 gNamePage3 [256] = {
   6327 | (kUnicodeCategory_Lu << 27), // "GREEK CAPITAL REVERSED DOTTED LUNATE SIGMA SYMBOL", unicode 0x3FF
 } ;
 
-static const PMUInt32 gNamePage4 [256] = {
+static const uint32_t gNamePage4 [256] = {
   6338 | (kUnicodeCategory_Lu << 27), // "CYRILLIC CAPITAL LETTER IE WITH GRAVE", unicode 0x400
   6346 | (kUnicodeCategory_Lu << 27), // "CYRILLIC CAPITAL LETTER IO", unicode 0x401
   6351 | (kUnicodeCategory_Lu << 27), // "CYRILLIC CAPITAL LETTER DJE", unicode 0x402
@@ -109412,7 +109412,7 @@ static const PMUInt32 gNamePage4 [256] = {
   8007 | (kUnicodeCategory_Ll << 27), // "CYRILLIC SMALL LETTER HA WITH STROKE", unicode 0x4FF
 } ;
 
-static const PMUInt32 gNamePage5 [256] = {
+static const uint32_t gNamePage5 [256] = {
   8015 | (kUnicodeCategory_Lu << 27), // "CYRILLIC CAPITAL LETTER KOMI DE", unicode 0x500
   8022 | (kUnicodeCategory_Ll << 27), // "CYRILLIC SMALL LETTER KOMI DE", unicode 0x501
   8029 | (kUnicodeCategory_Lu << 27), // "CYRILLIC CAPITAL LETTER KOMI DJE", unicode 0x502
@@ -109671,7 +109671,7 @@ static const PMUInt32 gNamePage5 [256] = {
   0, // undefined code 0x5FF
 } ;
 
-static const PMUInt32 gNamePage6 [256] = {
+static const uint32_t gNamePage6 [256] = {
   9349 | (kUnicodeCategory_Cf << 27), // "ARABIC NUMBER SIGN", unicode 0x600
   9353 | (kUnicodeCategory_Cf << 27), // "ARABIC SIGN SANAH", unicode 0x601
   9357 | (kUnicodeCategory_Cf << 27), // "ARABIC FOOTNOTE MARKER", unicode 0x602
@@ -109930,7 +109930,7 @@ static const PMUInt32 gNamePage6 [256] = {
   10953 | (kUnicodeCategory_Lo << 27), // "ARABIC LETTER HEH WITH INVERTED V", unicode 0x6FF
 } ;
 
-static const PMUInt32 gNamePage7 [256] = {
+static const uint32_t gNamePage7 [256] = {
   10962 | (kUnicodeCategory_Po << 27), // "SYRIAC END OF PARAGRAPH", unicode 0x700
   10970 | (kUnicodeCategory_Po << 27), // "SYRIAC SUPRALINEAR FULL STOP", unicode 0x701
   10978 | (kUnicodeCategory_Po << 27), // "SYRIAC SUBLINEAR FULL STOP", unicode 0x702
@@ -110189,7 +110189,7 @@ static const PMUInt32 gNamePage7 [256] = {
   0, // undefined code 0x7FF
 } ;
 
-static const PMUInt32 gNamePage9 [256] = {
+static const uint32_t gNamePage9 [256] = {
   0, // undefined code 0x900
   12595 | (kUnicodeCategory_Mn << 27), // "DEVANAGARI SIGN CANDRABINDU", unicode 0x901
   12600 | (kUnicodeCategory_Mn << 27), // "DEVANAGARI SIGN ANUSVARA", unicode 0x902
@@ -110448,7 +110448,7 @@ static const PMUInt32 gNamePage9 [256] = {
   0, // undefined code 0x9FF
 } ;
 
-static const PMUInt32 gNamePage10 [256] = {
+static const uint32_t gNamePage10 [256] = {
   0, // undefined code 0xA00
   13720 | (kUnicodeCategory_Mn << 27), // "GURMUKHI SIGN ADAK BINDI", unicode 0xA01
   13728 | (kUnicodeCategory_Mn << 27), // "GURMUKHI SIGN BINDI", unicode 0xA02
@@ -110707,7 +110707,7 @@ static const PMUInt32 gNamePage10 [256] = {
   0, // undefined code 0xAFF
 } ;
 
-static const PMUInt32 gNamePage11 [256] = {
+static const uint32_t gNamePage11 [256] = {
   0, // undefined code 0xB00
   14570 | (kUnicodeCategory_Mn << 27), // "ORIYA SIGN CANDRABINDU", unicode 0xB01
   14575 | (kUnicodeCategory_Mc << 27), // "ORIYA SIGN ANUSVARA", unicode 0xB02
@@ -110966,7 +110966,7 @@ static const PMUInt32 gNamePage11 [256] = {
   0, // undefined code 0xBFF
 } ;
 
-static const PMUInt32 gNamePage12 [256] = {
+static const uint32_t gNamePage12 [256] = {
   0, // undefined code 0xC00
   15389 | (kUnicodeCategory_Mc << 27), // "TELUGU SIGN CANDRABINDU", unicode 0xC01
   15394 | (kUnicodeCategory_Mc << 27), // "TELUGU SIGN ANUSVARA", unicode 0xC02
@@ -111225,7 +111225,7 @@ static const PMUInt32 gNamePage12 [256] = {
   0, // undefined code 0xCFF
 } ;
 
-static const PMUInt32 gNamePage13 [256] = {
+static const uint32_t gNamePage13 [256] = {
   0, // undefined code 0xD00
   0, // undefined code 0xD01
   16414 | (kUnicodeCategory_Mc << 27), // "MALAYALAM SIGN ANUSVARA", unicode 0xD02
@@ -111484,7 +111484,7 @@ static const PMUInt32 gNamePage13 [256] = {
   0, // undefined code 0xDFF
 } ;
 
-static const PMUInt32 gNamePage14 [256] = {
+static const uint32_t gNamePage14 [256] = {
   0, // undefined code 0xE00
   17512 | (kUnicodeCategory_Lo << 27), // "THAI CHARACTER KO KAI", unicode 0xE01
   17520 | (kUnicodeCategory_Lo << 27), // "THAI CHARACTER KHO KHAI", unicode 0xE02
@@ -111743,7 +111743,7 @@ static const PMUInt32 gNamePage14 [256] = {
   0, // undefined code 0xEFF
 } ;
 
-static const PMUInt32 gNamePage15 [256] = {
+static const uint32_t gNamePage15 [256] = {
   18573 | (kUnicodeCategory_Lo << 27), // "TIBETAN SYLLABLE OM", unicode 0xF00
   18578 | (kUnicodeCategory_So << 27), // "TIBETAN MARK GTER YIG MGO TRUNCATED A", unicode 0xF01
   18591 | (kUnicodeCategory_So << 27), // "TIBETAN MARK GTER YIG MGO -UM RNAM BCAD MA", unicode 0xF02
@@ -112002,7 +112002,7 @@ static const PMUInt32 gNamePage15 [256] = {
   0, // undefined code 0xFFF
 } ;
 
-static const PMUInt32 gNamePage16 [256] = {
+static const uint32_t gNamePage16 [256] = {
   20137 | (kUnicodeCategory_Lo << 27), // "MYANMAR LETTER KA", unicode 0x1000
   20142 | (kUnicodeCategory_Lo << 27), // "MYANMAR LETTER KHA", unicode 0x1001
   20147 | (kUnicodeCategory_Lo << 27), // "MYANMAR LETTER GA", unicode 0x1002
@@ -112261,7 +112261,7 @@ static const PMUInt32 gNamePage16 [256] = {
   0, // undefined code 0x10FF
 } ;
 
-static const PMUInt32 gNamePage17 [256] = {
+static const uint32_t gNamePage17 [256] = {
   21690 | (kUnicodeCategory_Lo << 27), // "HANGUL CHOSEONG KIYEOK", unicode 0x1100
   21695 | (kUnicodeCategory_Lo << 27), // "HANGUL CHOSEONG SSANGKIYEOK", unicode 0x1101
   21700 | (kUnicodeCategory_Lo << 27), // "HANGUL CHOSEONG NIEUN", unicode 0x1102
@@ -112520,7 +112520,7 @@ static const PMUInt32 gNamePage17 [256] = {
   0, // undefined code 0x11FF
 } ;
 
-static const PMUInt32 gNamePage18 [256] = {
+static const uint32_t gNamePage18 [256] = {
   23186 | (kUnicodeCategory_Lo << 27), // "ETHIOPIC SYLLABLE HA", unicode 0x1200
   23190 | (kUnicodeCategory_Lo << 27), // "ETHIOPIC SYLLABLE HU", unicode 0x1201
   23194 | (kUnicodeCategory_Lo << 27), // "ETHIOPIC SYLLABLE HI", unicode 0x1202
@@ -112779,7 +112779,7 @@ static const PMUInt32 gNamePage18 [256] = {
   24204 | (kUnicodeCategory_Lo << 27), // "ETHIOPIC SYLLABLE DDWA", unicode 0x12FF
 } ;
 
-static const PMUInt32 gNamePage19 [256] = {
+static const uint32_t gNamePage19 [256] = {
   24208 | (kUnicodeCategory_Lo << 27), // "ETHIOPIC SYLLABLE JA", unicode 0x1300
   24212 | (kUnicodeCategory_Lo << 27), // "ETHIOPIC SYLLABLE JU", unicode 0x1301
   24216 | (kUnicodeCategory_Lo << 27), // "ETHIOPIC SYLLABLE JI", unicode 0x1302
@@ -113038,7 +113038,7 @@ static const PMUInt32 gNamePage19 [256] = {
   0, // undefined code 0x13FF
 } ;
 
-static const PMUInt32 gNamePage20 [256] = {
+static const uint32_t gNamePage20 [256] = {
   0, // undefined code 0x1400
   25290 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS E", unicode 0x1401
   25293 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS AAI", unicode 0x1402
@@ -113297,7 +113297,7 @@ static const PMUInt32 gNamePage20 [256] = {
   26686 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS WEST-CREE SWOO", unicode 0x14FF
 } ;
 
-static const PMUInt32 gNamePage21 [256] = {
+static const uint32_t gNamePage21 [256] = {
   26694 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS SWA", unicode 0x1500
   26698 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS WEST-CREE SWA", unicode 0x1501
   26706 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS SWAA", unicode 0x1502
@@ -113556,7 +113556,7 @@ static const PMUInt32 gNamePage21 [256] = {
   28145 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS CARRIER KKI", unicode 0x15FF
 } ;
 
-static const PMUInt32 gNamePage22 [256] = {
+static const uint32_t gNamePage22 [256] = {
   28151 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS CARRIER KKA", unicode 0x1600
   28157 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS CARRIER KK", unicode 0x1601
   28163 | (kUnicodeCategory_Lo << 27), // "CANADIAN SYLLABICS CARRIER NU", unicode 0x1602
@@ -113815,7 +113815,7 @@ static const PMUInt32 gNamePage22 [256] = {
   0, // undefined code 0x16FF
 } ;
 
-static const PMUInt32 gNamePage23 [256] = {
+static const uint32_t gNamePage23 [256] = {
   29654 | (kUnicodeCategory_Lo << 27), // "TAGALOG LETTER A", unicode 0x1700
   29658 | (kUnicodeCategory_Lo << 27), // "TAGALOG LETTER I", unicode 0x1701
   29663 | (kUnicodeCategory_Lo << 27), // "TAGALOG LETTER U", unicode 0x1702
@@ -114074,7 +114074,7 @@ static const PMUInt32 gNamePage23 [256] = {
   0, // undefined code 0x17FF
 } ;
 
-static const PMUInt32 gNamePage24 [256] = {
+static const uint32_t gNamePage24 [256] = {
   30772 | (kUnicodeCategory_Po << 27), // "MONGOLIAN BIRGA", unicode 0x1800
   30777 | (kUnicodeCategory_Po << 27), // "MONGOLIAN ELLIPSIS", unicode 0x1801
   30781 | (kUnicodeCategory_Po << 27), // "MONGOLIAN COMMA", unicode 0x1802
@@ -114333,7 +114333,7 @@ static const PMUInt32 gNamePage24 [256] = {
   0, // undefined code 0x18FF
 } ;
 
-static const PMUInt32 gNamePage25 [256] = {
+static const uint32_t gNamePage25 [256] = {
   31888 | (kUnicodeCategory_Lo << 27), // "LIMBU VOWEL-CARRIER LETTER", unicode 0x1900
   31894 | (kUnicodeCategory_Lo << 27), // "LIMBU LETTER KA", unicode 0x1901
   31899 | (kUnicodeCategory_Lo << 27), // "LIMBU LETTER KHA", unicode 0x1902
@@ -114592,7 +114592,7 @@ static const PMUInt32 gNamePage25 [256] = {
   33574 | (kUnicodeCategory_So << 27), // "KHMER SYMBOL DAP-PRAM ROC", unicode 0x19FF
 } ;
 
-static const PMUInt32 gNamePage26 [256] = {
+static const uint32_t gNamePage26 [256] = {
   33583 | (kUnicodeCategory_Lo << 27), // "BUGINESE LETTER KA", unicode 0x1A00
   33588 | (kUnicodeCategory_Lo << 27), // "BUGINESE LETTER GA", unicode 0x1A01
   33593 | (kUnicodeCategory_Lo << 27), // "BUGINESE LETTER NGA", unicode 0x1A02
@@ -114851,7 +114851,7 @@ static const PMUInt32 gNamePage26 [256] = {
   0, // undefined code 0x1AFF
 } ;
 
-static const PMUInt32 gNamePage27 [256] = {
+static const uint32_t gNamePage27 [256] = {
   33738 | (kUnicodeCategory_Mn << 27), // "BALINESE SIGN ULU RICEM", unicode 0x1B00
   33745 | (kUnicodeCategory_Mn << 27), // "BALINESE SIGN ULU CANDRA", unicode 0x1B01
   33752 | (kUnicodeCategory_Mn << 27), // "BALINESE SIGN CECEK", unicode 0x1B02
@@ -115110,7 +115110,7 @@ static const PMUInt32 gNamePage27 [256] = {
   0, // undefined code 0x1BFF
 } ;
 
-static const PMUInt32 gNamePage28 [256] = {
+static const uint32_t gNamePage28 [256] = {
   34876 | (kUnicodeCategory_Lo << 27), // "LEPCHA LETTER KA", unicode 0x1C00
   34881 | (kUnicodeCategory_Lo << 27), // "LEPCHA LETTER KLA", unicode 0x1C01
   34886 | (kUnicodeCategory_Lo << 27), // "LEPCHA LETTER KHA", unicode 0x1C02
@@ -115369,7 +115369,7 @@ static const PMUInt32 gNamePage28 [256] = {
   0, // undefined code 0x1CFF
 } ;
 
-static const PMUInt32 gNamePage29 [256] = {
+static const uint32_t gNamePage29 [256] = {
   35648 | (kUnicodeCategory_Ll << 27), // "LATIN LETTER SMALL CAPITAL A", unicode 0x1D00
   35653 | (kUnicodeCategory_Ll << 27), // "LATIN LETTER SMALL CAPITAL AE", unicode 0x1D01
   35659 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LETTER TURNED AE", unicode 0x1D02
@@ -115628,7 +115628,7 @@ static const PMUInt32 gNamePage29 [256] = {
   37254 | (kUnicodeCategory_Mn << 27), // "COMBINING RIGHT ARROWHEAD AND DOWN ARROWHEAD BELOW", unicode 0x1DFF
 } ;
 
-static const PMUInt32 gNamePage30 [256] = {
+static const uint32_t gNamePage30 [256] = {
   37264 | (kUnicodeCategory_Lu << 27), // "LATIN CAPITAL LETTER A WITH RING BELOW", unicode 0x1E00
   37272 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LETTER A WITH RING BELOW", unicode 0x1E01
   37280 | (kUnicodeCategory_Lu << 27), // "LATIN CAPITAL LETTER B WITH DOT ABOVE", unicode 0x1E02
@@ -115887,7 +115887,7 @@ static const PMUInt32 gNamePage30 [256] = {
   39545 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LETTER Y WITH LOOP", unicode 0x1EFF
 } ;
 
-static const PMUInt32 gNamePage31 [256] = {
+static const uint32_t gNamePage31 [256] = {
   39553 | (kUnicodeCategory_Ll << 27), // "GREEK SMALL LETTER ALPHA WITH PSILI", unicode 0x1F00
   39561 | (kUnicodeCategory_Ll << 27), // "GREEK SMALL LETTER ALPHA WITH DASIA", unicode 0x1F01
   39569 | (kUnicodeCategory_Ll << 27), // "GREEK SMALL LETTER ALPHA WITH PSILI AND VARIA", unicode 0x1F02
@@ -116146,7 +116146,7 @@ static const PMUInt32 gNamePage31 [256] = {
   0, // undefined code 0x1FFF
 } ;
 
-static const PMUInt32 gNamePage32 [256] = {
+static const uint32_t gNamePage32 [256] = {
   41880 | (kUnicodeCategory_Zs << 27), // "EN QUAD", unicode 0x2000
   41884 | (kUnicodeCategory_Zs << 27), // "EM QUAD", unicode 0x2001
   41888 | (kUnicodeCategory_Zs << 27), // "EN SPACE", unicode 0x2002
@@ -116405,7 +116405,7 @@ static const PMUInt32 gNamePage32 [256] = {
   0, // undefined code 0x20FF
 } ;
 
-static const PMUInt32 gNamePage33 [256] = {
+static const uint32_t gNamePage33 [256] = {
   42859 | (kUnicodeCategory_So << 27), // "ACCOUNT OF", unicode 0x2100
   42863 | (kUnicodeCategory_So << 27), // "ADDRESSED TO THE SUBJECT", unicode 0x2101
   42872 | (kUnicodeCategory_Lu << 27), // "DOUBLE-STRUCK CAPITAL C", unicode 0x2102
@@ -116664,7 +116664,7 @@ static const PMUInt32 gNamePage33 [256] = {
   44432 | (kUnicodeCategory_Sm << 27), // "LEFT RIGHT OPEN-HEADED ARROW", unicode 0x21FF
 } ;
 
-static const PMUInt32 gNamePage34 [256] = {
+static const uint32_t gNamePage34 [256] = {
   44439 | (kUnicodeCategory_Sm << 27), // "FOR ALL", unicode 0x2200
   44442 | (kUnicodeCategory_Sm << 27), // "COMPLEMENT", unicode 0x2201
   44445 | (kUnicodeCategory_Sm << 27), // "PARTIAL DIFFERENTIAL", unicode 0x2202
@@ -116923,7 +116923,7 @@ static const PMUInt32 gNamePage34 [256] = {
   46071 | (kUnicodeCategory_Sm << 27), // "Z NOTATION BAG MEMBERSHIP", unicode 0x22FF
 } ;
 
-static const PMUInt32 gNamePage35 [256] = {
+static const uint32_t gNamePage35 [256] = {
   46079 | (kUnicodeCategory_So << 27), // "DIAMETER SIGN", unicode 0x2300
   46083 | (kUnicodeCategory_So << 27), // "ELECTRIC ARROW", unicode 0x2301
   46087 | (kUnicodeCategory_So << 27), // "HOUSE", unicode 0x2302
@@ -117182,7 +117182,7 @@ static const PMUInt32 gNamePage35 [256] = {
   0, // undefined code 0x23FF
 } ;
 
-static const PMUInt32 gNamePage36 [256] = {
+static const uint32_t gNamePage36 [256] = {
   47724 | (kUnicodeCategory_So << 27), // "SYMBOL FOR NULL", unicode 0x2400
   47728 | (kUnicodeCategory_So << 27), // "SYMBOL FOR START OF HEADING", unicode 0x2401
   47737 | (kUnicodeCategory_So << 27), // "SYMBOL FOR START OF TEXT", unicode 0x2402
@@ -117441,7 +117441,7 @@ static const PMUInt32 gNamePage36 [256] = {
   48985 | (kUnicodeCategory_No << 27), // "NEGATIVE CIRCLED DIGIT ZERO", unicode 0x24FF
 } ;
 
-static const PMUInt32 gNamePage37 [256] = {
+static const uint32_t gNamePage37 [256] = {
   48991 | (kUnicodeCategory_So << 27), // "BOX DRAWINGS LIGHT HORIZONTAL", unicode 0x2500
   48999 | (kUnicodeCategory_So << 27), // "BOX DRAWINGS HEAVY HORIZONTAL", unicode 0x2501
   49007 | (kUnicodeCategory_So << 27), // "BOX DRAWINGS LIGHT VERTICAL", unicode 0x2502
@@ -117700,7 +117700,7 @@ static const PMUInt32 gNamePage37 [256] = {
   51346 | (kUnicodeCategory_Sm << 27), // "LOWER RIGHT TRIANGLE", unicode 0x25FF
 } ;
 
-static const PMUInt32 gNamePage38 [256] = {
+static const uint32_t gNamePage38 [256] = {
   51351 | (kUnicodeCategory_So << 27), // "BLACK SUN WITH RAYS", unicode 0x2600
   51358 | (kUnicodeCategory_So << 27), // "CLOUD", unicode 0x2601
   51360 | (kUnicodeCategory_So << 27), // "UMBRELLA", unicode 0x2602
@@ -117959,7 +117959,7 @@ static const PMUInt32 gNamePage38 [256] = {
   0, // undefined code 0x26FF
 } ;
 
-static const PMUInt32 gNamePage39 [256] = {
+static const uint32_t gNamePage39 [256] = {
   0, // undefined code 0x2700
   52338 | (kUnicodeCategory_So << 27), // "UPPER BLADE SCISSORS", unicode 0x2701
   52344 | (kUnicodeCategory_So << 27), // "BLACK SCISSORS", unicode 0x2702
@@ -118218,7 +118218,7 @@ static const PMUInt32 gNamePage39 [256] = {
   54115 | (kUnicodeCategory_Sm << 27), // "LONG RIGHTWARDS SQUIGGLE ARROW", unicode 0x27FF
 } ;
 
-static const PMUInt32 gNamePage40 [256] = {
+static const uint32_t gNamePage40 [256] = {
   54122 | (kUnicodeCategory_So << 27), // "BRAILLE PATTERN BLANK", unicode 0x2800
   54126 | (kUnicodeCategory_So << 27), // "BRAILLE PATTERN DOTS-1", unicode 0x2801
   54131 | (kUnicodeCategory_So << 27), // "BRAILLE PATTERN DOTS-2", unicode 0x2802
@@ -118477,7 +118477,7 @@ static const PMUInt32 gNamePage40 [256] = {
   55520 | (kUnicodeCategory_So << 27), // "BRAILLE PATTERN DOTS-12345678", unicode 0x28FF
 } ;
 
-static const PMUInt32 gNamePage41 [256] = {
+static const uint32_t gNamePage41 [256] = {
   55526 | (kUnicodeCategory_Sm << 27), // "RIGHTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE", unicode 0x2900
   55537 | (kUnicodeCategory_Sm << 27), // "RIGHTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE", unicode 0x2901
   55549 | (kUnicodeCategory_Sm << 27), // "LEFTWARDS DOUBLE ARROW WITH VERTICAL STROKE", unicode 0x2902
@@ -118736,7 +118736,7 @@ static const PMUInt32 gNamePage41 [256] = {
   57852 | (kUnicodeCategory_Sm << 27), // "MINY", unicode 0x29FF
 } ;
 
-static const PMUInt32 gNamePage42 [256] = {
+static const uint32_t gNamePage42 [256] = {
   57854 | (kUnicodeCategory_Sm << 27), // "N-ARY CIRCLED DOT OPERATOR", unicode 0x2A00
   57862 | (kUnicodeCategory_Sm << 27), // "N-ARY CIRCLED PLUS OPERATOR", unicode 0x2A01
   57871 | (kUnicodeCategory_Sm << 27), // "N-ARY CIRCLED TIMES OPERATOR", unicode 0x2A02
@@ -118995,7 +118995,7 @@ static const PMUInt32 gNamePage42 [256] = {
   60024 | (kUnicodeCategory_Sm << 27), // "N-ARY WHITE VERTICAL BAR", unicode 0x2AFF
 } ;
 
-static const PMUInt32 gNamePage43 [256] = {
+static const uint32_t gNamePage43 [256] = {
   60033 | (kUnicodeCategory_So << 27), // "NORTH EAST WHITE ARROW", unicode 0x2B00
   60040 | (kUnicodeCategory_So << 27), // "NORTH WEST WHITE ARROW", unicode 0x2B01
   60047 | (kUnicodeCategory_So << 27), // "SOUTH EAST WHITE ARROW", unicode 0x2B02
@@ -119254,7 +119254,7 @@ static const PMUInt32 gNamePage43 [256] = {
   0, // undefined code 0x2BFF
 } ;
 
-static const PMUInt32 gNamePage44 [256] = {
+static const uint32_t gNamePage44 [256] = {
   60637 | (kUnicodeCategory_Lu << 27), // "GLAGOLITIC CAPITAL LETTER AZU", unicode 0x2C00
   60643 | (kUnicodeCategory_Lu << 27), // "GLAGOLITIC CAPITAL LETTER BUKY", unicode 0x2C01
   60649 | (kUnicodeCategory_Lu << 27), // "GLAGOLITIC CAPITAL LETTER VEDE", unicode 0x2C02
@@ -119513,7 +119513,7 @@ static const PMUInt32 gNamePage44 [256] = {
   62350 | (kUnicodeCategory_Po << 27), // "COPTIC MORPHOLOGICAL DIVIDER", unicode 0x2CFF
 } ;
 
-static const PMUInt32 gNamePage45 [256] = {
+static const uint32_t gNamePage45 [256] = {
   62356 | (kUnicodeCategory_Ll << 27), // "GEORGIAN SMALL LETTER AN", unicode 0x2D00
   62362 | (kUnicodeCategory_Ll << 27), // "GEORGIAN SMALL LETTER BAN", unicode 0x2D01
   62368 | (kUnicodeCategory_Ll << 27), // "GEORGIAN SMALL LETTER GAN", unicode 0x2D02
@@ -119772,7 +119772,7 @@ static const PMUInt32 gNamePage45 [256] = {
   63431 | (kUnicodeCategory_Mn << 27), // "COMBINING CYRILLIC LETTER IOTIFIED BIG YUS", unicode 0x2DFF
 } ;
 
-static const PMUInt32 gNamePage46 [256] = {
+static const uint32_t gNamePage46 [256] = {
   63440 | (kUnicodeCategory_Po << 27), // "RIGHT ANGLE SUBSTITUTION MARKER", unicode 0x2E00
   63447 | (kUnicodeCategory_Po << 27), // "RIGHT ANGLE DOTTED SUBSTITUTION MARKER", unicode 0x2E01
   63456 | (kUnicodeCategory_Pi << 27), // "LEFT SUBSTITUTION BRACKET", unicode 0x2E02
@@ -120031,7 +120031,7 @@ static const PMUInt32 gNamePage46 [256] = {
   0, // undefined code 0x2EFF
 } ;
 
-static const PMUInt32 gNamePage47 [256] = {
+static const uint32_t gNamePage47 [256] = {
   64389 | (kUnicodeCategory_So << 27), // "KANGXI RADICAL ONE", unicode 0x2F00
   64393 | (kUnicodeCategory_So << 27), // "KANGXI RADICAL LINE", unicode 0x2F01
   64397 | (kUnicodeCategory_So << 27), // "KANGXI RADICAL DOT", unicode 0x2F02
@@ -120290,7 +120290,7 @@ static const PMUInt32 gNamePage47 [256] = {
   0, // undefined code 0x2FFF
 } ;
 
-static const PMUInt32 gNamePage48 [256] = {
+static const uint32_t gNamePage48 [256] = {
   65473 | (kUnicodeCategory_Zs << 27), // "IDEOGRAPHIC SPACE", unicode 0x3000
   65477 | (kUnicodeCategory_Po << 27), // "IDEOGRAPHIC COMMA", unicode 0x3001
   65481 | (kUnicodeCategory_Po << 27), // "IDEOGRAPHIC FULL STOP", unicode 0x3002
@@ -120549,7 +120549,7 @@ static const PMUInt32 gNamePage48 [256] = {
   66766 | (kUnicodeCategory_Lo << 27), // "KATAKANA DIGRAPH KOTO", unicode 0x30FF
 } ;
 
-static const PMUInt32 gNamePage49 [256] = {
+static const uint32_t gNamePage49 [256] = {
   0, // undefined code 0x3100
   0, // undefined code 0x3101
   0, // undefined code 0x3102
@@ -120808,7 +120808,7 @@ static const PMUInt32 gNamePage49 [256] = {
   67946 | (kUnicodeCategory_Lo << 27), // "KATAKANA LETTER SMALL RO", unicode 0x31FF
 } ;
 
-static const PMUInt32 gNamePage50 [256] = {
+static const uint32_t gNamePage50 [256] = {
   67951 | (kUnicodeCategory_So << 27), // "PARENTHESIZED HANGUL KIYEOK", unicode 0x3200
   67956 | (kUnicodeCategory_So << 27), // "PARENTHESIZED HANGUL NIEUN", unicode 0x3201
   67961 | (kUnicodeCategory_So << 27), // "PARENTHESIZED HANGUL TIKEUT", unicode 0x3202
@@ -121067,7 +121067,7 @@ static const PMUInt32 gNamePage50 [256] = {
   0, // undefined code 0x32FF
 } ;
 
-static const PMUInt32 gNamePage51 [256] = {
+static const uint32_t gNamePage51 [256] = {
   69173 | (kUnicodeCategory_So << 27), // "SQUARE APAATO", unicode 0x3300
   69177 | (kUnicodeCategory_So << 27), // "SQUARE ARUHUA", unicode 0x3301
   69180 | (kUnicodeCategory_So << 27), // "SQUARE ANPEA", unicode 0x3302
@@ -121326,7 +121326,7 @@ static const PMUInt32 gNamePage51 [256] = {
   70533 | (kUnicodeCategory_So << 27), // "SQUARE GAL", unicode 0x33FF
 } ;
 
-static const PMUInt32 gNamePage77 [256] = {
+static const uint32_t gNamePage77 [256] = {
   0, // undefined code 0x4D00
   0, // undefined code 0x4D01
   0, // undefined code 0x4D02
@@ -121585,7 +121585,7 @@ static const PMUInt32 gNamePage77 [256] = {
   70979 | (kUnicodeCategory_So << 27), // "HEXAGRAM FOR BEFORE COMPLETION", unicode 0x4DFF
 } ;
 
-static const PMUInt32 gNamePage160 [256] = {
+static const uint32_t gNamePage160 [256] = {
   70986 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE IT", unicode 0xA000
   70990 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE IX", unicode 0xA001
   70994 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE I", unicode 0xA002
@@ -121844,7 +121844,7 @@ static const PMUInt32 gNamePage160 [256] = {
   72139 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE VYR", unicode 0xA0FF
 } ;
 
-static const PMUInt32 gNamePage161 [256] = {
+static const uint32_t gNamePage161 [256] = {
   72144 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE DIT", unicode 0xA100
   72149 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE DIX", unicode 0xA101
   72153 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE DI", unicode 0xA102
@@ -122103,7 +122103,7 @@ static const PMUInt32 gNamePage161 [256] = {
   73292 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE KAT", unicode 0xA1FF
 } ;
 
-static const PMUInt32 gNamePage162 [256] = {
+static const uint32_t gNamePage162 [256] = {
   73297 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE KAX", unicode 0xA200
   73302 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE KA", unicode 0xA201
   73306 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE KAP", unicode 0xA202
@@ -122362,7 +122362,7 @@ static const PMUInt32 gNamePage162 [256] = {
   74449 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE NZU", unicode 0xA2FF
 } ;
 
-static const PMUInt32 gNamePage163 [256] = {
+static const uint32_t gNamePage163 [256] = {
   74454 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE NZUP", unicode 0xA300
   74458 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE NZURX", unicode 0xA301
   74463 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE NZUR", unicode 0xA302
@@ -122621,7 +122621,7 @@ static const PMUInt32 gNamePage163 [256] = {
   75607 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE QIP", unicode 0xA3FF
 } ;
 
-static const PMUInt32 gNamePage164 [256] = {
+static const uint32_t gNamePage164 [256] = {
   75611 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE QIET", unicode 0xA400
   75616 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE QIEX", unicode 0xA401
   75621 | (kUnicodeCategory_Lo << 27), // "YI SYLLABLE QIE", unicode 0xA402
@@ -122880,7 +122880,7 @@ static const PMUInt32 gNamePage164 [256] = {
   0, // undefined code 0xA4FF
 } ;
 
-static const PMUInt32 gNamePage165 [256] = {
+static const uint32_t gNamePage165 [256] = {
   76464 | (kUnicodeCategory_Lo << 27), // "VAI SYLLABLE EE", unicode 0xA500
   76468 | (kUnicodeCategory_Lo << 27), // "VAI SYLLABLE EEN", unicode 0xA501
   76472 | (kUnicodeCategory_Lo << 27), // "VAI SYLLABLE HEE", unicode 0xA502
@@ -123139,7 +123139,7 @@ static const PMUInt32 gNamePage165 [256] = {
   77531 | (kUnicodeCategory_Lo << 27), // "VAI SYLLABLE CE", unicode 0xA5FF
 } ;
 
-static const PMUInt32 gNamePage166 [256] = {
+static const uint32_t gNamePage166 [256] = {
   77535 | (kUnicodeCategory_Lo << 27), // "VAI SYLLABLE JE", unicode 0xA600
   77539 | (kUnicodeCategory_Lo << 27), // "VAI SYLLABLE NJE", unicode 0xA601
   77543 | (kUnicodeCategory_Lo << 27), // "VAI SYLLABLE YE", unicode 0xA602
@@ -123398,7 +123398,7 @@ static const PMUInt32 gNamePage166 [256] = {
   0, // undefined code 0xA6FF
 } ;
 
-static const PMUInt32 gNamePage167 [256] = {
+static const uint32_t gNamePage167 [256] = {
   78212 | (kUnicodeCategory_Sk << 27), // "MODIFIER LETTER CHINESE TONE YIN PING", unicode 0xA700
   78222 | (kUnicodeCategory_Sk << 27), // "MODIFIER LETTER CHINESE TONE YANG PING", unicode 0xA701
   78232 | (kUnicodeCategory_Sk << 27), // "MODIFIER LETTER CHINESE TONE YIN SHANG", unicode 0xA702
@@ -123657,7 +123657,7 @@ static const PMUInt32 gNamePage167 [256] = {
   79358 | (kUnicodeCategory_Lo << 27), // "LATIN EPIGRAPHIC LETTER ARCHAIC M", unicode 0xA7FF
 } ;
 
-static const PMUInt32 gNamePage168 [256] = {
+static const uint32_t gNamePage168 [256] = {
   79366 | (kUnicodeCategory_Lo << 27), // "SYLOTI NAGRI LETTER A", unicode 0xA800
   79372 | (kUnicodeCategory_Lo << 27), // "SYLOTI NAGRI LETTER I", unicode 0xA801
   79379 | (kUnicodeCategory_Mn << 27), // "SYLOTI NAGRI SIGN DVISVARA", unicode 0xA802
@@ -123916,7 +123916,7 @@ static const PMUInt32 gNamePage168 [256] = {
   0, // undefined code 0xA8FF
 } ;
 
-static const PMUInt32 gNamePage169 [256] = {
+static const uint32_t gNamePage169 [256] = {
   80520 | (0 << 16) | (kUnicodeCategory_Nd << 27), // "KAYAH LI DIGIT ZERO", unicode 0xA900
   80527 | (1 << 16) | (kUnicodeCategory_Nd << 27), // "KAYAH LI DIGIT ONE", unicode 0xA901
   80534 | (2 << 16) | (kUnicodeCategory_Nd << 27), // "KAYAH LI DIGIT TWO", unicode 0xA902
@@ -124175,7 +124175,7 @@ static const PMUInt32 gNamePage169 [256] = {
   0, // undefined code 0xA9FF
 } ;
 
-static const PMUInt32 gNamePage170 [256] = {
+static const uint32_t gNamePage170 [256] = {
   81055 | (kUnicodeCategory_Lo << 27), // "CHAM LETTER A", unicode 0xAA00
   81059 | (kUnicodeCategory_Lo << 27), // "CHAM LETTER I", unicode 0xAA01
   81064 | (kUnicodeCategory_Lo << 27), // "CHAM LETTER U", unicode 0xAA02
@@ -124434,7 +124434,7 @@ static const PMUInt32 gNamePage170 [256] = {
   0, // undefined code 0xAAFF
 } ;
 
-static const PMUInt32 gNamePage249 [256] = {
+static const uint32_t gNamePage249 [256] = {
   81517 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-F900", unicode 0xF900
   81523 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-F901", unicode 0xF901
   81529 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-F902", unicode 0xF902
@@ -124693,7 +124693,7 @@ static const PMUInt32 gNamePage249 [256] = {
   82952 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-F9FF", unicode 0xF9FF
 } ;
 
-static const PMUInt32 gNamePage250 [256] = {
+static const uint32_t gNamePage250 [256] = {
   82958 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-FA00", unicode 0xFA00
   82963 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-FA01", unicode 0xFA01
   82969 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-FA02", unicode 0xFA02
@@ -124952,7 +124952,7 @@ static const PMUInt32 gNamePage250 [256] = {
   0, // undefined code 0xFAFF
 } ;
 
-static const PMUInt32 gNamePage251 [256] = {
+static const uint32_t gNamePage251 [256] = {
   84166 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LIGATURE FF", unicode 0xFB00
   84172 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LIGATURE FI", unicode 0xFB01
   84177 | (kUnicodeCategory_Ll << 27), // "LATIN SMALL LIGATURE FL", unicode 0xFB02
@@ -125211,7 +125211,7 @@ static const PMUInt32 gNamePage251 [256] = {
   85736 | (kUnicodeCategory_Lo << 27), // "ARABIC LETTER FARSI YEH MEDIAL FORM", unicode 0xFBFF
 } ;
 
-static const PMUInt32 gNamePage252 [256] = {
+static const uint32_t gNamePage252 [256] = {
   85745 | (kUnicodeCategory_Lo << 27), // "ARABIC LIGATURE YEH WITH HAMZA ABOVE WITH JEEM ISOLATED FORM", unicode 0xFC00
   85758 | (kUnicodeCategory_Lo << 27), // "ARABIC LIGATURE YEH WITH HAMZA ABOVE WITH HAH ISOLATED FORM", unicode 0xFC01
   85771 | (kUnicodeCategory_Lo << 27), // "ARABIC LIGATURE YEH WITH HAMZA ABOVE WITH MEEM ISOLATED FORM", unicode 0xFC02
@@ -125470,7 +125470,7 @@ static const PMUInt32 gNamePage252 [256] = {
   88276 | (kUnicodeCategory_Lo << 27), // "ARABIC LIGATURE HAH WITH ALEF MAKSURA ISOLATED FORM", unicode 0xFCFF
 } ;
 
-static const PMUInt32 gNamePage253 [256] = {
+static const uint32_t gNamePage253 [256] = {
   88287 | (kUnicodeCategory_Lo << 27), // "ARABIC LIGATURE HAH WITH YEH ISOLATED FORM", unicode 0xFD00
   88296 | (kUnicodeCategory_Lo << 27), // "ARABIC LIGATURE JEEM WITH ALEF MAKSURA ISOLATED FORM", unicode 0xFD01
   88307 | (kUnicodeCategory_Lo << 27), // "ARABIC LIGATURE JEEM WITH YEH ISOLATED FORM", unicode 0xFD02
@@ -125729,7 +125729,7 @@ static const PMUInt32 gNamePage253 [256] = {
   0, // undefined code 0xFDFF
 } ;
 
-static const PMUInt32 gNamePage254 [256] = {
+static const uint32_t gNamePage254 [256] = {
   90502 | (kUnicodeCategory_Mn << 27), // "VARIATION SELECTOR-1", unicode 0xFE00
   90506 | (kUnicodeCategory_Mn << 27), // "VARIATION SELECTOR-2", unicode 0xFE01
   90510 | (kUnicodeCategory_Mn << 27), // "VARIATION SELECTOR-3", unicode 0xFE02
@@ -125988,7 +125988,7 @@ static const PMUInt32 gNamePage254 [256] = {
   92082 | (kUnicodeCategory_Cf << 27), // "ZERO WIDTH NO-BREAK SPACE", unicode 0xFEFF
 } ;
 
-static const PMUInt32 gNamePage255 [256] = {
+static const uint32_t gNamePage255 [256] = {
   0, // undefined code 0xFF00
   92092 | (kUnicodeCategory_Po << 27), // "FULLWIDTH EXCLAMATION MARK", unicode 0xFF01
   92097 | (kUnicodeCategory_Po << 27), // "FULLWIDTH QUOTATION MARK", unicode 0xFF02
@@ -126247,7 +126247,7 @@ static const PMUInt32 gNamePage255 [256] = {
   0, // undefined code 0xFFFF
 } ;
 
-static const PMUInt32 gNamePage256 [256] = {
+static const uint32_t gNamePage256 [256] = {
   93503 | (kUnicodeCategory_Lo << 27), // "LINEAR B SYLLABLE B008 A", unicode 0x10000
   93509 | (kUnicodeCategory_Lo << 27), // "LINEAR B SYLLABLE B038 E", unicode 0x10001
   93516 | (kUnicodeCategory_Lo << 27), // "LINEAR B SYLLABLE B028 I", unicode 0x10002
@@ -126506,7 +126506,7 @@ static const PMUInt32 gNamePage256 [256] = {
   0, // undefined code 0x100FF
 } ;
 
-static const PMUInt32 gNamePage257 [256] = {
+static const uint32_t gNamePage257 [256] = {
   95142 | (kUnicodeCategory_Po << 27), // "AEGEAN WORD SEPARATOR LINE", unicode 0x10100
   95150 | (kUnicodeCategory_Po << 27), // "AEGEAN WORD SEPARATOR DOT", unicode 0x10101
   95157 | (kUnicodeCategory_So << 27), // "AEGEAN CHECK MARK", unicode 0x10102
@@ -126765,7 +126765,7 @@ static const PMUInt32 gNamePage257 [256] = {
   0, // undefined code 0x101FF
 } ;
 
-static const PMUInt32 gNamePage258 [256] = {
+static const uint32_t gNamePage258 [256] = {
   0, // undefined code 0x10200
   0, // undefined code 0x10201
   0, // undefined code 0x10202
@@ -127024,7 +127024,7 @@ static const PMUInt32 gNamePage258 [256] = {
   0, // undefined code 0x102FF
 } ;
 
-static const PMUInt32 gNamePage259 [256] = {
+static const uint32_t gNamePage259 [256] = {
   96980 | (kUnicodeCategory_Lo << 27), // "OLD ITALIC LETTER A", unicode 0x10300
   96985 | (kUnicodeCategory_Lo << 27), // "OLD ITALIC LETTER BE", unicode 0x10301
   96991 | (kUnicodeCategory_Lo << 27), // "OLD ITALIC LETTER KE", unicode 0x10302
@@ -127283,7 +127283,7 @@ static const PMUInt32 gNamePage259 [256] = {
   0, // undefined code 0x103FF
 } ;
 
-static const PMUInt32 gNamePage260 [256] = {
+static const uint32_t gNamePage260 [256] = {
   97861 | (kUnicodeCategory_Lu << 27), // "DESERET CAPITAL LETTER LONG I", unicode 0x10400
   97869 | (kUnicodeCategory_Lu << 27), // "DESERET CAPITAL LETTER LONG E", unicode 0x10401
   97876 | (kUnicodeCategory_Lu << 27), // "DESERET CAPITAL LETTER LONG A", unicode 0x10402
@@ -127542,7 +127542,7 @@ static const PMUInt32 gNamePage260 [256] = {
   0, // undefined code 0x104FF
 } ;
 
-static const PMUInt32 gNamePage264 [256] = {
+static const uint32_t gNamePage264 [256] = {
   98841 | (kUnicodeCategory_Lo << 27), // "CYPRIOT SYLLABLE A", unicode 0x10800
   98845 | (kUnicodeCategory_Lo << 27), // "CYPRIOT SYLLABLE E", unicode 0x10801
   98849 | (kUnicodeCategory_Lo << 27), // "CYPRIOT SYLLABLE I", unicode 0x10802
@@ -127801,7 +127801,7 @@ static const PMUInt32 gNamePage264 [256] = {
   0, // undefined code 0x108FF
 } ;
 
-static const PMUInt32 gNamePage265 [256] = {
+static const uint32_t gNamePage265 [256] = {
   99112 | (kUnicodeCategory_Lo << 27), // "PHOENICIAN LETTER ALF", unicode 0x10900
   99118 | (kUnicodeCategory_Lo << 27), // "PHOENICIAN LETTER BET", unicode 0x10901
   99123 | (kUnicodeCategory_Lo << 27), // "PHOENICIAN LETTER GAML", unicode 0x10902
@@ -128060,7 +128060,7 @@ static const PMUInt32 gNamePage265 [256] = {
   0, // undefined code 0x109FF
 } ;
 
-static const PMUInt32 gNamePage266 [256] = {
+static const uint32_t gNamePage266 [256] = {
   99388 | (kUnicodeCategory_Lo << 27), // "KHAROSHTHI LETTER A", unicode 0x10A00
   99392 | (kUnicodeCategory_Mn << 27), // "KHAROSHTHI VOWEL SIGN I", unicode 0x10A01
   99398 | (kUnicodeCategory_Mn << 27), // "KHAROSHTHI VOWEL SIGN U", unicode 0x10A02
@@ -128319,7 +128319,7 @@ static const PMUInt32 gNamePage266 [256] = {
   0, // undefined code 0x10AFF
 } ;
 
-static const PMUInt32 gNamePage288 [256] = {
+static const uint32_t gNamePage288 [256] = {
   99743 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN A", unicode 0x12000
   99746 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN A TIMES A", unicode 0x12001
   99751 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN A TIMES BAD", unicode 0x12002
@@ -128578,7 +128578,7 @@ static const PMUInt32 gNamePage288 [256] = {
   101615 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN GESHTIN TIMES KUR", unicode 0x120FF
 } ;
 
-static const PMUInt32 gNamePage289 [256] = {
+static const uint32_t gNamePage289 [256] = {
   101622 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN GI", unicode 0x12100
   101626 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN GI TIMES E", unicode 0x12101
   101632 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN GI TIMES U", unicode 0x12102
@@ -128837,7 +128837,7 @@ static const PMUInt32 gNamePage289 [256] = {
   103408 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN LU2 TIMES BAD", unicode 0x121FF
 } ;
 
-static const PMUInt32 gNamePage290 [256] = {
+static const uint32_t gNamePage290 [256] = {
   103415 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN LU2 TIMES ESH2", unicode 0x12200
   103422 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN LU2 TIMES ESH2 TENU", unicode 0x12201
   103431 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN LU2 TIMES GAN2 TENU", unicode 0x12202
@@ -129096,7 +129096,7 @@ static const PMUInt32 gNamePage290 [256] = {
   105122 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN TI TENU", unicode 0x122FF
 } ;
 
-static const PMUInt32 gNamePage291 [256] = {
+static const uint32_t gNamePage291 [256] = {
   105128 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN TIL", unicode 0x12300
   105132 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN TIR", unicode 0x12301
   105136 | (kUnicodeCategory_Lo << 27), // "CUNEIFORM SIGN TIR TIMES TAK4", unicode 0x12302
@@ -129355,7 +129355,7 @@ static const PMUInt32 gNamePage291 [256] = {
   0, // undefined code 0x123FF
 } ;
 
-static const PMUInt32 gNamePage292 [256] = {
+static const uint32_t gNamePage292 [256] = {
   105858 | (kUnicodeCategory_Nl << 27), // "CUNEIFORM NUMERIC SIGN TWO ASH", unicode 0x12400
   105866 | (kUnicodeCategory_Nl << 27), // "CUNEIFORM NUMERIC SIGN THREE ASH", unicode 0x12401
   105874 | (kUnicodeCategory_Nl << 27), // "CUNEIFORM NUMERIC SIGN FOUR ASH", unicode 0x12402
@@ -129614,7 +129614,7 @@ static const PMUInt32 gNamePage292 [256] = {
   0, // undefined code 0x124FF
 } ;
 
-static const PMUInt32 gNamePage464 [256] = {
+static const uint32_t gNamePage464 [256] = {
   106796 | (kUnicodeCategory_So << 27), // "BYZANTINE MUSICAL SYMBOL PSILI", unicode 0x1D000
   106801 | (kUnicodeCategory_So << 27), // "BYZANTINE MUSICAL SYMBOL DASEIA", unicode 0x1D001
   106807 | (kUnicodeCategory_So << 27), // "BYZANTINE MUSICAL SYMBOL PERISPOMENI", unicode 0x1D002
@@ -129873,7 +129873,7 @@ static const PMUInt32 gNamePage464 [256] = {
   0, // undefined code 0x1D0FF
 } ;
 
-static const PMUInt32 gNamePage465 [256] = {
+static const uint32_t gNamePage465 [256] = {
   108615 | (kUnicodeCategory_So << 27), // "MUSICAL SYMBOL SINGLE BARLINE", unicode 0x1D100
   108621 | (kUnicodeCategory_So << 27), // "MUSICAL SYMBOL DOUBLE BARLINE", unicode 0x1D101
   108626 | (kUnicodeCategory_So << 27), // "MUSICAL SYMBOL FINAL BARLINE", unicode 0x1D102
@@ -130132,7 +130132,7 @@ static const PMUInt32 gNamePage465 [256] = {
   0, // undefined code 0x1D1FF
 } ;
 
-static const PMUInt32 gNamePage466 [256] = {
+static const uint32_t gNamePage466 [256] = {
   110132 | (kUnicodeCategory_So << 27), // "GREEK VOCAL NOTATION SYMBOL-1", unicode 0x1D200
   110140 | (kUnicodeCategory_So << 27), // "GREEK VOCAL NOTATION SYMBOL-2", unicode 0x1D201
   110148 | (kUnicodeCategory_So << 27), // "GREEK VOCAL NOTATION SYMBOL-3", unicode 0x1D202
@@ -130391,7 +130391,7 @@ static const PMUInt32 gNamePage466 [256] = {
   0, // undefined code 0x1D2FF
 } ;
 
-static const PMUInt32 gNamePage467 [256] = {
+static const uint32_t gNamePage467 [256] = {
   110679 | (kUnicodeCategory_So << 27), // "MONOGRAM FOR EARTH", unicode 0x1D300
   110684 | (kUnicodeCategory_So << 27), // "DIGRAM FOR HEAVENLY EARTH", unicode 0x1D301
   110692 | (kUnicodeCategory_So << 27), // "DIGRAM FOR HUMAN EARTH", unicode 0x1D302
@@ -130650,7 +130650,7 @@ static const PMUInt32 gNamePage467 [256] = {
   0, // undefined code 0x1D3FF
 } ;
 
-static const PMUInt32 gNamePage468 [256] = {
+static const uint32_t gNamePage468 [256] = {
   111356 | (kUnicodeCategory_Lu << 27), // "MATHEMATICAL BOLD CAPITAL A", unicode 0x1D400
   111360 | (kUnicodeCategory_Lu << 27), // "MATHEMATICAL BOLD CAPITAL B", unicode 0x1D401
   111364 | (kUnicodeCategory_Lu << 27), // "MATHEMATICAL BOLD CAPITAL C", unicode 0x1D402
@@ -130909,7 +130909,7 @@ static const PMUInt32 gNamePage468 [256] = {
   112712 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL BOLD SCRIPT SMALL V", unicode 0x1D4FF
 } ;
 
-static const PMUInt32 gNamePage469 [256] = {
+static const uint32_t gNamePage469 [256] = {
   112719 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL BOLD SCRIPT SMALL W", unicode 0x1D500
   112726 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL BOLD SCRIPT SMALL X", unicode 0x1D501
   112733 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL BOLD SCRIPT SMALL Y", unicode 0x1D502
@@ -131168,7 +131168,7 @@ static const PMUInt32 gNamePage469 [256] = {
   114272 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL SANS-SERIF BOLD SMALL R", unicode 0x1D5FF
 } ;
 
-static const PMUInt32 gNamePage470 [256] = {
+static const uint32_t gNamePage470 [256] = {
   114279 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL SANS-SERIF BOLD SMALL S", unicode 0x1D600
   114286 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL SANS-SERIF BOLD SMALL T", unicode 0x1D601
   114293 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL SANS-SERIF BOLD SMALL U", unicode 0x1D602
@@ -131427,7 +131427,7 @@ static const PMUInt32 gNamePage470 [256] = {
   115847 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL ITALIC SMALL DELTA", unicode 0x1D6FF
 } ;
 
-static const PMUInt32 gNamePage471 [256] = {
+static const uint32_t gNamePage471 [256] = {
   115852 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL ITALIC SMALL EPSILON", unicode 0x1D700
   115857 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL ITALIC SMALL ZETA", unicode 0x1D701
   115862 | (kUnicodeCategory_Ll << 27), // "MATHEMATICAL ITALIC SMALL ETA", unicode 0x1D702
@@ -131686,7 +131686,7 @@ static const PMUInt32 gNamePage471 [256] = {
   117532 | (9 << 16) | (kUnicodeCategory_Nd << 27), // "MATHEMATICAL MONOSPACE DIGIT NINE", unicode 0x1D7FF
 } ;
 
-static const PMUInt32 gNamePage496 [256] = {
+static const uint32_t gNamePage496 [256] = {
   117538 | (kUnicodeCategory_So << 27), // "MAHJONG TILE EAST WIND", unicode 0x1F000
   117546 | (kUnicodeCategory_So << 27), // "MAHJONG TILE SOUTH WIND", unicode 0x1F001
   117554 | (kUnicodeCategory_So << 27), // "MAHJONG TILE WEST WIND", unicode 0x1F002
@@ -131945,7 +131945,7 @@ static const PMUInt32 gNamePage496 [256] = {
   0, // undefined code 0x1F0FF
 } ;
 
-static const PMUInt32 gNamePage760 [256] = {
+static const uint32_t gNamePage760 [256] = {
   118876 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2F800", unicode 0x2F800
   118882 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2F801", unicode 0x2F801
   118887 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2F802", unicode 0x2F802
@@ -132204,7 +132204,7 @@ static const PMUInt32 gNamePage760 [256] = {
   120319 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2F8FF", unicode 0x2F8FF
 } ;
 
-static const PMUInt32 gNamePage761 [256] = {
+static const uint32_t gNamePage761 [256] = {
   120324 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2F900", unicode 0x2F900
   120329 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2F901", unicode 0x2F901
   120335 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2F902", unicode 0x2F902
@@ -132463,7 +132463,7 @@ static const PMUInt32 gNamePage761 [256] = {
   121770 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2F9FF", unicode 0x2F9FF
 } ;
 
-static const PMUInt32 gNamePage762 [256] = {
+static const uint32_t gNamePage762 [256] = {
   121775 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2FA00", unicode 0x2FA00
   121781 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2FA01", unicode 0x2FA01
   121787 | (kUnicodeCategory_Lo << 27), // "CJK COMPATIBILITY IDEOGRAPH-2FA02", unicode 0x2FA02
@@ -132722,7 +132722,7 @@ static const PMUInt32 gNamePage762 [256] = {
   0, // undefined code 0x2FAFF
 } ;
 
-static const PMUInt32 gNamePage3584 [256] = {
+static const uint32_t gNamePage3584 [256] = {
   0, // undefined code 0xE0000
   121947 | (kUnicodeCategory_Cf << 27), // "LANGUAGE TAG", unicode 0xE0001
   0, // undefined code 0xE0002
@@ -132981,7 +132981,7 @@ static const PMUInt32 gNamePage3584 [256] = {
   0, // undefined code 0xE00FF
 } ;
 
-static const PMUInt32 gNamePage3585 [256] = {
+static const uint32_t gNamePage3585 [256] = {
   122533 | (kUnicodeCategory_Mn << 27), // "VARIATION SELECTOR-17", unicode 0xE0100
   122537 | (kUnicodeCategory_Mn << 27), // "VARIATION SELECTOR-18", unicode 0xE0101
   122541 | (kUnicodeCategory_Mn << 27), // "VARIATION SELECTOR-19", unicode 0xE0102
@@ -133240,9 +133240,9 @@ static const PMUInt32 gNamePage3585 [256] = {
   0, // undefined code 0xE01FF
 } ;
 
-static const PMUInt32 gLastNamePage = 3585 ;
+static const uint32_t gLastNamePage = 3585 ;
 
-static const PMUInt32 * gNamePages [3586] = {
+static const uint32_t * gNamePages [3586] = {
   gNamePage0,
   gNamePage1,
   gNamePage2,
@@ -136833,7 +136833,7 @@ static const PMUInt32 * gNamePages [3586] = {
 
 #define gToLowerPageSize (64)
 
-static const PMUInt32 gToLowerPage1 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage1 [gToLowerPageSize] = {
   0x0, // unicode 0x40
   0x61, // unicode 0x41
   0x62, // unicode 0x42
@@ -136900,7 +136900,7 @@ static const PMUInt32 gToLowerPage1 [gToLowerPageSize] = {
   0x0, // unicode 0x7F
 } ;
 
-static const PMUInt32 gToLowerPage3 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage3 [gToLowerPageSize] = {
   0xE0, // unicode 0xC0
   0xE1, // unicode 0xC1
   0xE2, // unicode 0xC2
@@ -136967,7 +136967,7 @@ static const PMUInt32 gToLowerPage3 [gToLowerPageSize] = {
   0x0, // unicode 0xFF
 } ;
 
-static const PMUInt32 gToLowerPage4 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage4 [gToLowerPageSize] = {
   0x101, // unicode 0x100
   0x0, // unicode 0x101
   0x103, // unicode 0x102
@@ -137034,7 +137034,7 @@ static const PMUInt32 gToLowerPage4 [gToLowerPageSize] = {
   0x140, // unicode 0x13F
 } ;
 
-static const PMUInt32 gToLowerPage5 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage5 [gToLowerPageSize] = {
   0x0, // unicode 0x140
   0x142, // unicode 0x141
   0x0, // unicode 0x142
@@ -137101,7 +137101,7 @@ static const PMUInt32 gToLowerPage5 [gToLowerPageSize] = {
   0x0, // unicode 0x17F
 } ;
 
-static const PMUInt32 gToLowerPage6 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage6 [gToLowerPageSize] = {
   0x0, // unicode 0x180
   0x253, // unicode 0x181
   0x183, // unicode 0x182
@@ -137168,7 +137168,7 @@ static const PMUInt32 gToLowerPage6 [gToLowerPageSize] = {
   0x0, // unicode 0x1BF
 } ;
 
-static const PMUInt32 gToLowerPage7 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage7 [gToLowerPageSize] = {
   0x0, // unicode 0x1C0
   0x0, // unicode 0x1C1
   0x0, // unicode 0x1C2
@@ -137235,7 +137235,7 @@ static const PMUInt32 gToLowerPage7 [gToLowerPageSize] = {
   0x0, // unicode 0x1FF
 } ;
 
-static const PMUInt32 gToLowerPage8 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage8 [gToLowerPageSize] = {
   0x201, // unicode 0x200
   0x0, // unicode 0x201
   0x203, // unicode 0x202
@@ -137302,7 +137302,7 @@ static const PMUInt32 gToLowerPage8 [gToLowerPageSize] = {
   0x0, // unicode 0x23F
 } ;
 
-static const PMUInt32 gToLowerPage9 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage9 [gToLowerPageSize] = {
   0x0, // unicode 0x240
   0x242, // unicode 0x241
   0x0, // unicode 0x242
@@ -137369,7 +137369,7 @@ static const PMUInt32 gToLowerPage9 [gToLowerPageSize] = {
   0x0, // unicode 0x27F
 } ;
 
-static const PMUInt32 gToLowerPage13 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage13 [gToLowerPageSize] = {
   0x0, // unicode 0x340
   0x0, // unicode 0x341
   0x0, // unicode 0x342
@@ -137436,7 +137436,7 @@ static const PMUInt32 gToLowerPage13 [gToLowerPageSize] = {
   0, // no transformation for  code 0x37F
 } ;
 
-static const PMUInt32 gToLowerPage14 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage14 [gToLowerPageSize] = {
   0, // no transformation for  code 0x380
   0, // no transformation for  code 0x381
   0, // no transformation for  code 0x382
@@ -137503,7 +137503,7 @@ static const PMUInt32 gToLowerPage14 [gToLowerPageSize] = {
   0x0, // unicode 0x3BF
 } ;
 
-static const PMUInt32 gToLowerPage15 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage15 [gToLowerPageSize] = {
   0x0, // unicode 0x3C0
   0x0, // unicode 0x3C1
   0x0, // unicode 0x3C2
@@ -137570,7 +137570,7 @@ static const PMUInt32 gToLowerPage15 [gToLowerPageSize] = {
   0x37D, // unicode 0x3FF
 } ;
 
-static const PMUInt32 gToLowerPage16 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage16 [gToLowerPageSize] = {
   0x450, // unicode 0x400
   0x451, // unicode 0x401
   0x452, // unicode 0x402
@@ -137637,7 +137637,7 @@ static const PMUInt32 gToLowerPage16 [gToLowerPageSize] = {
   0x0, // unicode 0x43F
 } ;
 
-static const PMUInt32 gToLowerPage17 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage17 [gToLowerPageSize] = {
   0x0, // unicode 0x440
   0x0, // unicode 0x441
   0x0, // unicode 0x442
@@ -137704,7 +137704,7 @@ static const PMUInt32 gToLowerPage17 [gToLowerPageSize] = {
   0x0, // unicode 0x47F
 } ;
 
-static const PMUInt32 gToLowerPage18 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage18 [gToLowerPageSize] = {
   0x481, // unicode 0x480
   0x0, // unicode 0x481
   0x0, // unicode 0x482
@@ -137771,7 +137771,7 @@ static const PMUInt32 gToLowerPage18 [gToLowerPageSize] = {
   0x0, // unicode 0x4BF
 } ;
 
-static const PMUInt32 gToLowerPage19 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage19 [gToLowerPageSize] = {
   0x4CF, // unicode 0x4C0
   0x4C2, // unicode 0x4C1
   0x0, // unicode 0x4C2
@@ -137838,7 +137838,7 @@ static const PMUInt32 gToLowerPage19 [gToLowerPageSize] = {
   0x0, // unicode 0x4FF
 } ;
 
-static const PMUInt32 gToLowerPage20 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage20 [gToLowerPageSize] = {
   0x501, // unicode 0x500
   0x0, // unicode 0x501
   0x503, // unicode 0x502
@@ -137905,7 +137905,7 @@ static const PMUInt32 gToLowerPage20 [gToLowerPageSize] = {
   0x56F, // unicode 0x53F
 } ;
 
-static const PMUInt32 gToLowerPage21 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage21 [gToLowerPageSize] = {
   0x570, // unicode 0x540
   0x571, // unicode 0x541
   0x572, // unicode 0x542
@@ -137972,7 +137972,7 @@ static const PMUInt32 gToLowerPage21 [gToLowerPageSize] = {
   0x0, // unicode 0x57F
 } ;
 
-static const PMUInt32 gToLowerPage66 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage66 [gToLowerPageSize] = {
   0x0, // unicode 0x1080
   0x0, // unicode 0x1081
   0x0, // unicode 0x1082
@@ -138039,7 +138039,7 @@ static const PMUInt32 gToLowerPage66 [gToLowerPageSize] = {
   0x2D1F, // unicode 0x10BF
 } ;
 
-static const PMUInt32 gToLowerPage67 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage67 [gToLowerPageSize] = {
   0x2D20, // unicode 0x10C0
   0x2D21, // unicode 0x10C1
   0x2D22, // unicode 0x10C2
@@ -138106,7 +138106,7 @@ static const PMUInt32 gToLowerPage67 [gToLowerPageSize] = {
   0, // no transformation for  code 0x10FF
 } ;
 
-static const PMUInt32 gToLowerPage120 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage120 [gToLowerPageSize] = {
   0x1E01, // unicode 0x1E00
   0x0, // unicode 0x1E01
   0x1E03, // unicode 0x1E02
@@ -138173,7 +138173,7 @@ static const PMUInt32 gToLowerPage120 [gToLowerPageSize] = {
   0x0, // unicode 0x1E3F
 } ;
 
-static const PMUInt32 gToLowerPage121 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage121 [gToLowerPageSize] = {
   0x1E41, // unicode 0x1E40
   0x0, // unicode 0x1E41
   0x1E43, // unicode 0x1E42
@@ -138240,7 +138240,7 @@ static const PMUInt32 gToLowerPage121 [gToLowerPageSize] = {
   0x0, // unicode 0x1E7F
 } ;
 
-static const PMUInt32 gToLowerPage122 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage122 [gToLowerPageSize] = {
   0x1E81, // unicode 0x1E80
   0x0, // unicode 0x1E81
   0x1E83, // unicode 0x1E82
@@ -138307,7 +138307,7 @@ static const PMUInt32 gToLowerPage122 [gToLowerPageSize] = {
   0x0, // unicode 0x1EBF
 } ;
 
-static const PMUInt32 gToLowerPage123 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage123 [gToLowerPageSize] = {
   0x1EC1, // unicode 0x1EC0
   0x0, // unicode 0x1EC1
   0x1EC3, // unicode 0x1EC2
@@ -138374,7 +138374,7 @@ static const PMUInt32 gToLowerPage123 [gToLowerPageSize] = {
   0x0, // unicode 0x1EFF
 } ;
 
-static const PMUInt32 gToLowerPage124 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage124 [gToLowerPageSize] = {
   0x0, // unicode 0x1F00
   0x0, // unicode 0x1F01
   0x0, // unicode 0x1F02
@@ -138441,7 +138441,7 @@ static const PMUInt32 gToLowerPage124 [gToLowerPageSize] = {
   0x1F37, // unicode 0x1F3F
 } ;
 
-static const PMUInt32 gToLowerPage125 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage125 [gToLowerPageSize] = {
   0x0, // unicode 0x1F40
   0x0, // unicode 0x1F41
   0x0, // unicode 0x1F42
@@ -138508,7 +138508,7 @@ static const PMUInt32 gToLowerPage125 [gToLowerPageSize] = {
   0, // no transformation for  code 0x1F7F
 } ;
 
-static const PMUInt32 gToLowerPage126 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage126 [gToLowerPageSize] = {
   0x0, // unicode 0x1F80
   0x0, // unicode 0x1F81
   0x0, // unicode 0x1F82
@@ -138575,7 +138575,7 @@ static const PMUInt32 gToLowerPage126 [gToLowerPageSize] = {
   0x0, // unicode 0x1FBF
 } ;
 
-static const PMUInt32 gToLowerPage127 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage127 [gToLowerPageSize] = {
   0x0, // unicode 0x1FC0
   0x0, // unicode 0x1FC1
   0x0, // unicode 0x1FC2
@@ -138642,7 +138642,7 @@ static const PMUInt32 gToLowerPage127 [gToLowerPageSize] = {
   0, // no transformation for  code 0x1FFF
 } ;
 
-static const PMUInt32 gToLowerPage132 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage132 [gToLowerPageSize] = {
   0x0, // unicode 0x2100
   0x0, // unicode 0x2101
   0x0, // unicode 0x2102
@@ -138709,7 +138709,7 @@ static const PMUInt32 gToLowerPage132 [gToLowerPageSize] = {
   0x0, // unicode 0x213F
 } ;
 
-static const PMUInt32 gToLowerPage133 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage133 [gToLowerPageSize] = {
   0x0, // unicode 0x2140
   0x0, // unicode 0x2141
   0x0, // unicode 0x2142
@@ -138776,7 +138776,7 @@ static const PMUInt32 gToLowerPage133 [gToLowerPageSize] = {
   0x0, // unicode 0x217F
 } ;
 
-static const PMUInt32 gToLowerPage134 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage134 [gToLowerPageSize] = {
   0x0, // unicode 0x2180
   0x0, // unicode 0x2181
   0x0, // unicode 0x2182
@@ -138843,7 +138843,7 @@ static const PMUInt32 gToLowerPage134 [gToLowerPageSize] = {
   0x0, // unicode 0x21BF
 } ;
 
-static const PMUInt32 gToLowerPage146 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage146 [gToLowerPageSize] = {
   0x0, // unicode 0x2480
   0x0, // unicode 0x2481
   0x0, // unicode 0x2482
@@ -138910,7 +138910,7 @@ static const PMUInt32 gToLowerPage146 [gToLowerPageSize] = {
   0x24D9, // unicode 0x24BF
 } ;
 
-static const PMUInt32 gToLowerPage147 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage147 [gToLowerPageSize] = {
   0x24DA, // unicode 0x24C0
   0x24DB, // unicode 0x24C1
   0x24DC, // unicode 0x24C2
@@ -138977,7 +138977,7 @@ static const PMUInt32 gToLowerPage147 [gToLowerPageSize] = {
   0x0, // unicode 0x24FF
 } ;
 
-static const PMUInt32 gToLowerPage176 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage176 [gToLowerPageSize] = {
   0x2C30, // unicode 0x2C00
   0x2C31, // unicode 0x2C01
   0x2C32, // unicode 0x2C02
@@ -139044,7 +139044,7 @@ static const PMUInt32 gToLowerPage176 [gToLowerPageSize] = {
   0x0, // unicode 0x2C3F
 } ;
 
-static const PMUInt32 gToLowerPage177 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage177 [gToLowerPageSize] = {
   0x0, // unicode 0x2C40
   0x0, // unicode 0x2C41
   0x0, // unicode 0x2C42
@@ -139111,7 +139111,7 @@ static const PMUInt32 gToLowerPage177 [gToLowerPageSize] = {
   0, // no transformation for  code 0x2C7F
 } ;
 
-static const PMUInt32 gToLowerPage178 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage178 [gToLowerPageSize] = {
   0x2C81, // unicode 0x2C80
   0x0, // unicode 0x2C81
   0x2C83, // unicode 0x2C82
@@ -139178,7 +139178,7 @@ static const PMUInt32 gToLowerPage178 [gToLowerPageSize] = {
   0x0, // unicode 0x2CBF
 } ;
 
-static const PMUInt32 gToLowerPage179 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage179 [gToLowerPageSize] = {
   0x2CC1, // unicode 0x2CC0
   0x0, // unicode 0x2CC1
   0x2CC3, // unicode 0x2CC2
@@ -139245,7 +139245,7 @@ static const PMUInt32 gToLowerPage179 [gToLowerPageSize] = {
   0x0, // unicode 0x2CFF
 } ;
 
-static const PMUInt32 gToLowerPage665 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage665 [gToLowerPageSize] = {
   0xA641, // unicode 0xA640
   0x0, // unicode 0xA641
   0xA643, // unicode 0xA642
@@ -139312,7 +139312,7 @@ static const PMUInt32 gToLowerPage665 [gToLowerPageSize] = {
   0x0, // unicode 0xA67F
 } ;
 
-static const PMUInt32 gToLowerPage666 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage666 [gToLowerPageSize] = {
   0xA681, // unicode 0xA680
   0x0, // unicode 0xA681
   0xA683, // unicode 0xA682
@@ -139379,7 +139379,7 @@ static const PMUInt32 gToLowerPage666 [gToLowerPageSize] = {
   0, // no transformation for  code 0xA6BF
 } ;
 
-static const PMUInt32 gToLowerPage668 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage668 [gToLowerPageSize] = {
   0x0, // unicode 0xA700
   0x0, // unicode 0xA701
   0x0, // unicode 0xA702
@@ -139446,7 +139446,7 @@ static const PMUInt32 gToLowerPage668 [gToLowerPageSize] = {
   0x0, // unicode 0xA73F
 } ;
 
-static const PMUInt32 gToLowerPage669 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage669 [gToLowerPageSize] = {
   0xA741, // unicode 0xA740
   0x0, // unicode 0xA741
   0xA743, // unicode 0xA742
@@ -139513,7 +139513,7 @@ static const PMUInt32 gToLowerPage669 [gToLowerPageSize] = {
   0x0, // unicode 0xA77F
 } ;
 
-static const PMUInt32 gToLowerPage670 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage670 [gToLowerPageSize] = {
   0xA781, // unicode 0xA780
   0x0, // unicode 0xA781
   0xA783, // unicode 0xA782
@@ -139580,7 +139580,7 @@ static const PMUInt32 gToLowerPage670 [gToLowerPageSize] = {
   0, // no transformation for  code 0xA7BF
 } ;
 
-static const PMUInt32 gToLowerPage1020 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage1020 [gToLowerPageSize] = {
   0, // no transformation for  code 0xFF00
   0x0, // unicode 0xFF01
   0x0, // unicode 0xFF02
@@ -139647,7 +139647,7 @@ static const PMUInt32 gToLowerPage1020 [gToLowerPageSize] = {
   0x0, // unicode 0xFF3F
 } ;
 
-static const PMUInt32 gToLowerPage1040 [gToLowerPageSize] = {
+static const uint32_t gToLowerPage1040 [gToLowerPageSize] = {
   0x10428, // unicode 0x10400
   0x10429, // unicode 0x10401
   0x1042A, // unicode 0x10402
@@ -139718,7 +139718,7 @@ static const PMUInt32 gToLowerPage1040 [gToLowerPageSize] = {
 
 #define gLastToLowerPage (1040)
 
-static const PMUInt32 * gToLowerPages [1041] = {
+static const uint32_t * gToLowerPages [1041] = {
   NULL, // No page 0
   gToLowerPage1,
   NULL, // No page 2
@@ -140768,7 +140768,7 @@ static const PMUInt32 * gToLowerPages [1041] = {
 
 #define gToUpperPageSize (64)
 
-static const PMUInt32 gToUpperPage1 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage1 [gToUpperPageSize] = {
   0x0, // unicode 0x40
   0x0, // unicode 0x41
   0x0, // unicode 0x42
@@ -140835,7 +140835,7 @@ static const PMUInt32 gToUpperPage1 [gToUpperPageSize] = {
   0x0, // unicode 0x7F
 } ;
 
-static const PMUInt32 gToUpperPage3 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage3 [gToUpperPageSize] = {
   0x0, // unicode 0xC0
   0x0, // unicode 0xC1
   0x0, // unicode 0xC2
@@ -140902,7 +140902,7 @@ static const PMUInt32 gToUpperPage3 [gToUpperPageSize] = {
   0x178, // unicode 0xFF
 } ;
 
-static const PMUInt32 gToUpperPage4 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage4 [gToUpperPageSize] = {
   0x0, // unicode 0x100
   0x100, // unicode 0x101
   0x0, // unicode 0x102
@@ -140969,7 +140969,7 @@ static const PMUInt32 gToUpperPage4 [gToUpperPageSize] = {
   0x0, // unicode 0x13F
 } ;
 
-static const PMUInt32 gToUpperPage5 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage5 [gToUpperPageSize] = {
   0x13F, // unicode 0x140
   0x0, // unicode 0x141
   0x141, // unicode 0x142
@@ -141036,7 +141036,7 @@ static const PMUInt32 gToUpperPage5 [gToUpperPageSize] = {
   0x53, // unicode 0x17F
 } ;
 
-static const PMUInt32 gToUpperPage6 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage6 [gToUpperPageSize] = {
   0x243, // unicode 0x180
   0x0, // unicode 0x181
   0x0, // unicode 0x182
@@ -141103,7 +141103,7 @@ static const PMUInt32 gToUpperPage6 [gToUpperPageSize] = {
   0x1F7, // unicode 0x1BF
 } ;
 
-static const PMUInt32 gToUpperPage7 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage7 [gToUpperPageSize] = {
   0x0, // unicode 0x1C0
   0x0, // unicode 0x1C1
   0x0, // unicode 0x1C2
@@ -141170,7 +141170,7 @@ static const PMUInt32 gToUpperPage7 [gToUpperPageSize] = {
   0x1FE, // unicode 0x1FF
 } ;
 
-static const PMUInt32 gToUpperPage8 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage8 [gToUpperPageSize] = {
   0x0, // unicode 0x200
   0x200, // unicode 0x201
   0x0, // unicode 0x202
@@ -141237,7 +141237,7 @@ static const PMUInt32 gToUpperPage8 [gToUpperPageSize] = {
   0x0, // unicode 0x23F
 } ;
 
-static const PMUInt32 gToUpperPage9 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage9 [gToUpperPageSize] = {
   0x0, // unicode 0x240
   0x0, // unicode 0x241
   0x241, // unicode 0x242
@@ -141304,7 +141304,7 @@ static const PMUInt32 gToUpperPage9 [gToUpperPageSize] = {
   0x0, // unicode 0x27F
 } ;
 
-static const PMUInt32 gToUpperPage13 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage13 [gToUpperPageSize] = {
   0x0, // unicode 0x340
   0x0, // unicode 0x341
   0x0, // unicode 0x342
@@ -141371,7 +141371,7 @@ static const PMUInt32 gToUpperPage13 [gToUpperPageSize] = {
   0, // no transformation for  code 0x37F
 } ;
 
-static const PMUInt32 gToUpperPage14 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage14 [gToUpperPageSize] = {
   0, // no transformation for  code 0x380
   0, // no transformation for  code 0x381
   0, // no transformation for  code 0x382
@@ -141438,7 +141438,7 @@ static const PMUInt32 gToUpperPage14 [gToUpperPageSize] = {
   0x39F, // unicode 0x3BF
 } ;
 
-static const PMUInt32 gToUpperPage15 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage15 [gToUpperPageSize] = {
   0x3A0, // unicode 0x3C0
   0x3A1, // unicode 0x3C1
   0x3A3, // unicode 0x3C2
@@ -141505,7 +141505,7 @@ static const PMUInt32 gToUpperPage15 [gToUpperPageSize] = {
   0x0, // unicode 0x3FF
 } ;
 
-static const PMUInt32 gToUpperPage16 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage16 [gToUpperPageSize] = {
   0x0, // unicode 0x400
   0x0, // unicode 0x401
   0x0, // unicode 0x402
@@ -141572,7 +141572,7 @@ static const PMUInt32 gToUpperPage16 [gToUpperPageSize] = {
   0x41F, // unicode 0x43F
 } ;
 
-static const PMUInt32 gToUpperPage17 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage17 [gToUpperPageSize] = {
   0x420, // unicode 0x440
   0x421, // unicode 0x441
   0x422, // unicode 0x442
@@ -141639,7 +141639,7 @@ static const PMUInt32 gToUpperPage17 [gToUpperPageSize] = {
   0x47E, // unicode 0x47F
 } ;
 
-static const PMUInt32 gToUpperPage18 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage18 [gToUpperPageSize] = {
   0x0, // unicode 0x480
   0x480, // unicode 0x481
   0x0, // unicode 0x482
@@ -141706,7 +141706,7 @@ static const PMUInt32 gToUpperPage18 [gToUpperPageSize] = {
   0x4BE, // unicode 0x4BF
 } ;
 
-static const PMUInt32 gToUpperPage19 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage19 [gToUpperPageSize] = {
   0x0, // unicode 0x4C0
   0x0, // unicode 0x4C1
   0x4C1, // unicode 0x4C2
@@ -141773,7 +141773,7 @@ static const PMUInt32 gToUpperPage19 [gToUpperPageSize] = {
   0x4FE, // unicode 0x4FF
 } ;
 
-static const PMUInt32 gToUpperPage20 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage20 [gToUpperPageSize] = {
   0x0, // unicode 0x500
   0x500, // unicode 0x501
   0x0, // unicode 0x502
@@ -141840,7 +141840,7 @@ static const PMUInt32 gToUpperPage20 [gToUpperPageSize] = {
   0x0, // unicode 0x53F
 } ;
 
-static const PMUInt32 gToUpperPage21 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage21 [gToUpperPageSize] = {
   0x0, // unicode 0x540
   0x0, // unicode 0x541
   0x0, // unicode 0x542
@@ -141907,7 +141907,7 @@ static const PMUInt32 gToUpperPage21 [gToUpperPageSize] = {
   0x54F, // unicode 0x57F
 } ;
 
-static const PMUInt32 gToUpperPage66 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage66 [gToUpperPageSize] = {
   0x0, // unicode 0x1080
   0x0, // unicode 0x1081
   0x0, // unicode 0x1082
@@ -141974,7 +141974,7 @@ static const PMUInt32 gToUpperPage66 [gToUpperPageSize] = {
   0x0, // unicode 0x10BF
 } ;
 
-static const PMUInt32 gToUpperPage67 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage67 [gToUpperPageSize] = {
   0x0, // unicode 0x10C0
   0x0, // unicode 0x10C1
   0x0, // unicode 0x10C2
@@ -142041,7 +142041,7 @@ static const PMUInt32 gToUpperPage67 [gToUpperPageSize] = {
   0, // no transformation for  code 0x10FF
 } ;
 
-static const PMUInt32 gToUpperPage120 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage120 [gToUpperPageSize] = {
   0x0, // unicode 0x1E00
   0x1E00, // unicode 0x1E01
   0x0, // unicode 0x1E02
@@ -142108,7 +142108,7 @@ static const PMUInt32 gToUpperPage120 [gToUpperPageSize] = {
   0x1E3E, // unicode 0x1E3F
 } ;
 
-static const PMUInt32 gToUpperPage121 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage121 [gToUpperPageSize] = {
   0x0, // unicode 0x1E40
   0x1E40, // unicode 0x1E41
   0x0, // unicode 0x1E42
@@ -142175,7 +142175,7 @@ static const PMUInt32 gToUpperPage121 [gToUpperPageSize] = {
   0x1E7E, // unicode 0x1E7F
 } ;
 
-static const PMUInt32 gToUpperPage122 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage122 [gToUpperPageSize] = {
   0x0, // unicode 0x1E80
   0x1E80, // unicode 0x1E81
   0x0, // unicode 0x1E82
@@ -142242,7 +142242,7 @@ static const PMUInt32 gToUpperPage122 [gToUpperPageSize] = {
   0x1EBE, // unicode 0x1EBF
 } ;
 
-static const PMUInt32 gToUpperPage123 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage123 [gToUpperPageSize] = {
   0x0, // unicode 0x1EC0
   0x1EC0, // unicode 0x1EC1
   0x0, // unicode 0x1EC2
@@ -142309,7 +142309,7 @@ static const PMUInt32 gToUpperPage123 [gToUpperPageSize] = {
   0x1EFE, // unicode 0x1EFF
 } ;
 
-static const PMUInt32 gToUpperPage124 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage124 [gToUpperPageSize] = {
   0x1F08, // unicode 0x1F00
   0x1F09, // unicode 0x1F01
   0x1F0A, // unicode 0x1F02
@@ -142376,7 +142376,7 @@ static const PMUInt32 gToUpperPage124 [gToUpperPageSize] = {
   0x0, // unicode 0x1F3F
 } ;
 
-static const PMUInt32 gToUpperPage125 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage125 [gToUpperPageSize] = {
   0x1F48, // unicode 0x1F40
   0x1F49, // unicode 0x1F41
   0x1F4A, // unicode 0x1F42
@@ -142443,7 +142443,7 @@ static const PMUInt32 gToUpperPage125 [gToUpperPageSize] = {
   0, // no transformation for  code 0x1F7F
 } ;
 
-static const PMUInt32 gToUpperPage126 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage126 [gToUpperPageSize] = {
   0x1F88, // unicode 0x1F80
   0x1F89, // unicode 0x1F81
   0x1F8A, // unicode 0x1F82
@@ -142510,7 +142510,7 @@ static const PMUInt32 gToUpperPage126 [gToUpperPageSize] = {
   0x0, // unicode 0x1FBF
 } ;
 
-static const PMUInt32 gToUpperPage127 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage127 [gToUpperPageSize] = {
   0x0, // unicode 0x1FC0
   0x0, // unicode 0x1FC1
   0x0, // unicode 0x1FC2
@@ -142577,7 +142577,7 @@ static const PMUInt32 gToUpperPage127 [gToUpperPageSize] = {
   0, // no transformation for  code 0x1FFF
 } ;
 
-static const PMUInt32 gToUpperPage132 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage132 [gToUpperPageSize] = {
   0x0, // unicode 0x2100
   0x0, // unicode 0x2101
   0x0, // unicode 0x2102
@@ -142644,7 +142644,7 @@ static const PMUInt32 gToUpperPage132 [gToUpperPageSize] = {
   0x0, // unicode 0x213F
 } ;
 
-static const PMUInt32 gToUpperPage133 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage133 [gToUpperPageSize] = {
   0x0, // unicode 0x2140
   0x0, // unicode 0x2141
   0x0, // unicode 0x2142
@@ -142711,7 +142711,7 @@ static const PMUInt32 gToUpperPage133 [gToUpperPageSize] = {
   0x216F, // unicode 0x217F
 } ;
 
-static const PMUInt32 gToUpperPage134 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage134 [gToUpperPageSize] = {
   0x0, // unicode 0x2180
   0x0, // unicode 0x2181
   0x0, // unicode 0x2182
@@ -142778,7 +142778,7 @@ static const PMUInt32 gToUpperPage134 [gToUpperPageSize] = {
   0x0, // unicode 0x21BF
 } ;
 
-static const PMUInt32 gToUpperPage146 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage146 [gToUpperPageSize] = {
   0x0, // unicode 0x2480
   0x0, // unicode 0x2481
   0x0, // unicode 0x2482
@@ -142845,7 +142845,7 @@ static const PMUInt32 gToUpperPage146 [gToUpperPageSize] = {
   0x0, // unicode 0x24BF
 } ;
 
-static const PMUInt32 gToUpperPage147 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage147 [gToUpperPageSize] = {
   0x0, // unicode 0x24C0
   0x0, // unicode 0x24C1
   0x0, // unicode 0x24C2
@@ -142912,7 +142912,7 @@ static const PMUInt32 gToUpperPage147 [gToUpperPageSize] = {
   0x0, // unicode 0x24FF
 } ;
 
-static const PMUInt32 gToUpperPage176 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage176 [gToUpperPageSize] = {
   0x0, // unicode 0x2C00
   0x0, // unicode 0x2C01
   0x0, // unicode 0x2C02
@@ -142979,7 +142979,7 @@ static const PMUInt32 gToUpperPage176 [gToUpperPageSize] = {
   0x2C0F, // unicode 0x2C3F
 } ;
 
-static const PMUInt32 gToUpperPage177 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage177 [gToUpperPageSize] = {
   0x2C10, // unicode 0x2C40
   0x2C11, // unicode 0x2C41
   0x2C12, // unicode 0x2C42
@@ -143046,7 +143046,7 @@ static const PMUInt32 gToUpperPage177 [gToUpperPageSize] = {
   0, // no transformation for  code 0x2C7F
 } ;
 
-static const PMUInt32 gToUpperPage178 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage178 [gToUpperPageSize] = {
   0x0, // unicode 0x2C80
   0x2C80, // unicode 0x2C81
   0x0, // unicode 0x2C82
@@ -143113,7 +143113,7 @@ static const PMUInt32 gToUpperPage178 [gToUpperPageSize] = {
   0x2CBE, // unicode 0x2CBF
 } ;
 
-static const PMUInt32 gToUpperPage179 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage179 [gToUpperPageSize] = {
   0x0, // unicode 0x2CC0
   0x2CC0, // unicode 0x2CC1
   0x0, // unicode 0x2CC2
@@ -143180,7 +143180,7 @@ static const PMUInt32 gToUpperPage179 [gToUpperPageSize] = {
   0x0, // unicode 0x2CFF
 } ;
 
-static const PMUInt32 gToUpperPage665 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage665 [gToUpperPageSize] = {
   0x0, // unicode 0xA640
   0xA640, // unicode 0xA641
   0x0, // unicode 0xA642
@@ -143247,7 +143247,7 @@ static const PMUInt32 gToUpperPage665 [gToUpperPageSize] = {
   0x0, // unicode 0xA67F
 } ;
 
-static const PMUInt32 gToUpperPage666 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage666 [gToUpperPageSize] = {
   0x0, // unicode 0xA680
   0xA680, // unicode 0xA681
   0x0, // unicode 0xA682
@@ -143314,7 +143314,7 @@ static const PMUInt32 gToUpperPage666 [gToUpperPageSize] = {
   0, // no transformation for  code 0xA6BF
 } ;
 
-static const PMUInt32 gToUpperPage668 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage668 [gToUpperPageSize] = {
   0x0, // unicode 0xA700
   0x0, // unicode 0xA701
   0x0, // unicode 0xA702
@@ -143381,7 +143381,7 @@ static const PMUInt32 gToUpperPage668 [gToUpperPageSize] = {
   0xA73E, // unicode 0xA73F
 } ;
 
-static const PMUInt32 gToUpperPage669 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage669 [gToUpperPageSize] = {
   0x0, // unicode 0xA740
   0xA740, // unicode 0xA741
   0x0, // unicode 0xA742
@@ -143448,7 +143448,7 @@ static const PMUInt32 gToUpperPage669 [gToUpperPageSize] = {
   0xA77E, // unicode 0xA77F
 } ;
 
-static const PMUInt32 gToUpperPage670 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage670 [gToUpperPageSize] = {
   0x0, // unicode 0xA780
   0xA780, // unicode 0xA781
   0x0, // unicode 0xA782
@@ -143515,7 +143515,7 @@ static const PMUInt32 gToUpperPage670 [gToUpperPageSize] = {
   0, // no transformation for  code 0xA7BF
 } ;
 
-static const PMUInt32 gToUpperPage1020 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage1020 [gToUpperPageSize] = {
   0, // no transformation for  code 0xFF00
   0x0, // unicode 0xFF01
   0x0, // unicode 0xFF02
@@ -143582,7 +143582,7 @@ static const PMUInt32 gToUpperPage1020 [gToUpperPageSize] = {
   0x0, // unicode 0xFF3F
 } ;
 
-static const PMUInt32 gToUpperPage1040 [gToUpperPageSize] = {
+static const uint32_t gToUpperPage1040 [gToUpperPageSize] = {
   0x0, // unicode 0x10400
   0x0, // unicode 0x10401
   0x0, // unicode 0x10402
@@ -143653,7 +143653,7 @@ static const PMUInt32 gToUpperPage1040 [gToUpperPageSize] = {
 
 #define gLastToUpperPage (1040)
 
-static const PMUInt32 * gToUpperPages [1041] = {
+static const uint32_t * gToUpperPages [1041] = {
   NULL, // No page 0
   gToUpperPage1,
   NULL, // No page 2
@@ -144700,7 +144700,7 @@ static const PMUInt32 * gToUpperPages [1041] = {
 //-----------------------------------------------------------------------------*
 
 typedef struct {
-  PMUInt16 mUnicode ;
+  uint16_t mUnicode ;
   char mSingleByteCode ;
 } structConvertFromUnicodeEntry ;
 
@@ -144840,7 +144840,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_1 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_1_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_1_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -145107,7 +145107,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_10 [gMappi
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_10_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_10_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -145366,7 +145366,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_11 [gMappi
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_11_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_11_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -145633,7 +145633,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_13 [gMappi
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_13_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_13_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -145900,7 +145900,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_14 [gMappi
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_14_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_14_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -146167,7 +146167,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_15 [gMappi
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_15_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_15_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -146434,7 +146434,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_16 [gMappi
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_16_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_16_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -146701,7 +146701,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_2 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_2_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_2_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -146961,7 +146961,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_3 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_3_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_3_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -147228,7 +147228,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_4 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_4_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_4_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -147495,7 +147495,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_5 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_5_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_5_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -147717,7 +147717,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_6 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_6_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_6_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -147981,7 +147981,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_7 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_7_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_7_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -148212,7 +148212,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_8 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_8_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_8_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -148479,7 +148479,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_9 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_8859_9_ToUnicode [128] = {
+static const uint16_t gMappingFrom_8859_9_ToUnicode [128] = {
   0x80, // 0x80
   0x81, // 0x81
   0x82, // 0x82
@@ -148741,7 +148741,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP1252 [gMappin
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_CP1252_ToUnicode [128] = {
+static const uint16_t gMappingFrom_CP1252_ToUnicode [128] = {
   0x20AC, // 0x80
   0, // No mapping for 0x81
   0x201A, // 0x82
@@ -149008,7 +149008,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP437 [gMapping
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_CP437_ToUnicode [128] = {
+static const uint16_t gMappingFrom_CP437_ToUnicode [128] = {
   0xC7, // 0x80
   0xFC, // 0x81
   0xE9, // 0x82
@@ -149275,7 +149275,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_ROMAN [gMapping
 
 //-----------------------------------------------------------------------------*
 
-static const PMUInt16 gMappingFrom_ROMAN_ToUnicode [128] = {
+static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
   0xC4, // 0x80
   0xC5, // 0x81
   0xC7, // 0x82
@@ -149417,7 +149417,7 @@ static const PMUInt16 gMappingFrom_ROMAN_ToUnicode [128] = {
 #ifndef __OBJC__
   typedef struct {
     const char * mDefinition ;
-    const PMUInt32 mUnicodeCharacter ;
+    const uint32_t mUnicodeCharacter ;
   } HTML_to_Unicode_type ;
 
   static const HTML_to_Unicode_type kHTMLtoUnicodeConversionArray [kHTMLtoUnicodeConversionTableSize] = {
@@ -149689,7 +149689,7 @@ static const PMUInt16 gMappingFrom_ROMAN_ToUnicode [128] = {
 #ifdef __OBJC__
   typedef struct {
     const char * mDefinition ;
-    const PMUInt32 mUnicodeCharacter ;
+    const uint32_t mUnicodeCharacter ;
   } HTML_to_Unicode_type ;
 
   static const HTML_to_Unicode_type kHTMLtoUnicodeCocoaConversionArray [kHTMLtoUnicodeConversionTableSize] = {
