@@ -28,6 +28,7 @@ CPU only_one_periodic_task {
       LINKER = "arm-none-eabi-ld";
     };
     SYSTEM_CALL = TRUE;
+    ERRORHOOK = TRUE;
   };
   
   APPMODE std {};
