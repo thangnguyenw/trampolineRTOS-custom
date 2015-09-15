@@ -1,4 +1,4 @@
-|=-----=[ Alarm example ]=-----=|
+|=-----=[ readbutton example ]=-----=|
 
 This application deals with alarms.
 There are two tasks : "blink" and ""read_button".
@@ -7,8 +7,7 @@ The task "blink" is activated by the alarm "blink_alarm".
 The task "blink" toggles the GREEN led whenever it is executed.
 
 The task "read_button" is activated by the alarm "read_button_alarm".
-This task "read_button" makes polling onto the state of the push button on the board and toggles the alarm "blink_alarm".
-When the task starts the alarm "blink_alarm" then it switch on the BLUE led, and switches it off when it stops the alarm.
+This task "read_button" makes polling onto the state of the push button on the board and toggles the alarm "blink_alarm" and the BLUE led.
 
 Have a look into "alarm.oil" file.
 
