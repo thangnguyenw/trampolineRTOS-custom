@@ -3,7 +3,7 @@ see the README.md in the parent folder for general information.
 
 
 #first run
-In the first run, the `goil` compiler generates:
+In the first run, the `goil` compiler will generate:
 
 * a `Makefile` (to build everything)
 * C data structures related to the `.oil` description.
@@ -12,7 +12,7 @@ Build oil related generated .c and .h files and the Makefile. If `file.oil` is t
 
 `$goil --target=avr/arduino --templates=$TRAMPOLINE_ROOT/goil/templates/ file.oil`
 
-(The generated file .aps is an AVR Studio 4 project for Windows users).
+(The generated file .aps is a deprecated AVR Studio 4 project for Windows users).
 
 #Build
 The commands builds the binary file (both the `.elf` and `.hex` files).
