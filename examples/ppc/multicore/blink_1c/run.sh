@@ -2,7 +2,8 @@
 
 # By default, this script compiles on a remote server using below SSH_SERVER,
 # LOCAL_TRAMPOLINE, REMOTE_TRAMPOLINE and REMOTE_EXAMPLE_DIR variables.
-# Please all below variables accordingly
+# Please set all below variables accordingly
+
 
 # Reset shell script invocation counter
 OPTIND=1
@@ -58,10 +59,10 @@ local_compile() {
 
 remote_compile() {
     echo "Syncing sources"
-    rsync -avz $LOCAL_TRAMPOLINE/ $RSYNC_EXCLUDE $SSH_SERVER:$REMOTE_TRAMPOLINE
+    rsync -avz --delete $LOCAL_TRAMPOLINE/ $RSYNC_EXCLUDE $SSH_SERVER:$REMOTE_TRAMPOLINE
     echo "Cross-Compiling on remote server"
     ssh $SSH_SERVER "cd $REMOTE_EXAMPLE_DIR;
-                    ./build.py;"
+                        ./build.py;"
     echo "Retrieve output files"
     scp -r $SSH_SERVER:$REMOTE_EXAMPLE_DIR/{${BUILD_OUTPUT// /,}} .
 }
