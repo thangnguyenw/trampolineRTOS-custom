@@ -108078,35 +108078,35 @@ static const uint8_t gPartNameConstruction [] = {
 } ;
 
 #define kUnicodeNotAssigned ((uint32_t) 0)
-#define kUnicodeCategory_Lu ((uint32_t) 1)
-#define kUnicodeCategory_Ll ((uint32_t) 2)
-#define kUnicodeCategory_Lt ((uint32_t) 3)
-#define kUnicodeCategory_Lm ((uint32_t) 4)
-#define kUnicodeCategory_Lo ((uint32_t) 5)
-#define kUnicodeCategory_Mn ((uint32_t) 6)
-#define kUnicodeCategory_Mc ((uint32_t) 7)
-#define kUnicodeCategory_Me ((uint32_t) 8)
-#define kUnicodeCategory_Nd ((uint32_t) 9)
-#define kUnicodeCategory_Nl ((uint32_t)10)
-#define kUnicodeCategory_No ((uint32_t)11)
-#define kUnicodeCategory_Pc ((uint32_t)12)
-#define kUnicodeCategory_Pd ((uint32_t)13)
-#define kUnicodeCategory_Ps ((uint32_t)14)
-#define kUnicodeCategory_Pe ((uint32_t)15)
-#define kUnicodeCategory_Pi ((uint32_t)16)
-#define kUnicodeCategory_Pf ((uint32_t)17)
-#define kUnicodeCategory_Po ((uint32_t)18)
-#define kUnicodeCategory_Sm ((uint32_t)19)
-#define kUnicodeCategory_Sc ((uint32_t)20)
-#define kUnicodeCategory_Sk ((uint32_t)21)
-#define kUnicodeCategory_So ((uint32_t)22)
-#define kUnicodeCategory_Zs ((uint32_t)23)
-#define kUnicodeCategory_Zl ((uint32_t)24)
-#define kUnicodeCategory_Zp ((uint32_t)25)
-#define kUnicodeCategory_Cc ((uint32_t)26)
-#define kUnicodeCategory_Cf ((uint32_t)27)
-#define kUnicodeCategory_Cs ((uint32_t)28)
-#define kUnicodeCategory_Co ((uint32_t)29)
+#define kUnicodeCategory_Lu ((uint32_t) 1) // Letter, Uppercase
+#define kUnicodeCategory_Ll ((uint32_t) 2) // Letter, Lowercase
+#define kUnicodeCategory_Lt ((uint32_t) 3) // Letter, Title Case
+#define kUnicodeCategory_Lm ((uint32_t) 4) // Letter, Modifier
+#define kUnicodeCategory_Lo ((uint32_t) 5) // Letter, Other
+#define kUnicodeCategory_Mn ((uint32_t) 6) // Mark, Nonspacing
+#define kUnicodeCategory_Mc ((uint32_t) 7) // Mark, Space Combining
+#define kUnicodeCategory_Me ((uint32_t) 8) // Mark, Enclosing
+#define kUnicodeCategory_Nd ((uint32_t) 9) // Number, Decimal Digit
+#define kUnicodeCategory_Nl ((uint32_t)10) // Number, Letter
+#define kUnicodeCategory_No ((uint32_t)11) // Number, Other
+#define kUnicodeCategory_Pc ((uint32_t)12) // Punctuation, Connector
+#define kUnicodeCategory_Pd ((uint32_t)13) // Punctuation, Dash
+#define kUnicodeCategory_Ps ((uint32_t)14) // Punctuation, Open
+#define kUnicodeCategory_Pe ((uint32_t)15) // Punctuation, Close
+#define kUnicodeCategory_Pi ((uint32_t)16) // Punctuation, initial quote
+#define kUnicodeCategory_Pf ((uint32_t)17) // Punctuation, Final quote
+#define kUnicodeCategory_Po ((uint32_t)18) // Punctuation, Other
+#define kUnicodeCategory_Sm ((uint32_t)19) // Symbol, Math
+#define kUnicodeCategory_Sc ((uint32_t)20) // Symbol, Currency
+#define kUnicodeCategory_Sk ((uint32_t)21) // Symbol, Modifier
+#define kUnicodeCategory_So ((uint32_t)22) // Symbol, Other
+#define kUnicodeCategory_Zs ((uint32_t)23) // Separator, Space
+#define kUnicodeCategory_Zl ((uint32_t)24) // Separator, Line
+#define kUnicodeCategory_Zp ((uint32_t)25) // Separator, Paragraph
+#define kUnicodeCategory_Cc ((uint32_t)26) // Other, Control
+#define kUnicodeCategory_Cf ((uint32_t)27) // Other, Format
+#define kUnicodeCategory_Cs ((uint32_t)28) // Other, Surrogate
+#define kUnicodeCategory_Co ((uint32_t)29) // Other, Private Use
 
 #define gNamePageSize (256)
 
@@ -139714,7 +139714,7 @@ static const uint32_t gToLowerPage1040 [gToLowerPageSize] = {
   0x0, // unicode 0x1043F
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gLastToLowerPage (1040)
 
@@ -140762,9 +140762,9 @@ static const uint32_t * gToLowerPages [1041] = {
   gToLowerPage1040,
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gToUpperPageSize (64)
 
@@ -143649,7 +143649,7 @@ static const uint32_t gToUpperPage1040 [gToUpperPageSize] = {
   0x10417, // unicode 0x1043F
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gLastToUpperPage (1040)
 
@@ -144697,14 +144697,14 @@ static const uint32_t * gToUpperPages [1041] = {
   gToUpperPage1040,
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 typedef struct {
   uint16_t mUnicode ;
   char mSingleByteCode ;
 } structConvertFromUnicodeEntry ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_1_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_1 [gMappingFromUnicodeTo_8859_1_count] = {
@@ -144838,7 +144838,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_1 [gMappin
   {0xFF, '\xFF'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_1_ToUnicode [128] = {
   0x80, // 0x80
@@ -144971,7 +144971,7 @@ static const uint16_t gMappingFrom_8859_1_ToUnicode [128] = {
   0xFF, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_10_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_10 [gMappingFromUnicodeTo_8859_10_count] = {
@@ -145105,7 +145105,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_10 [gMappi
   {0x2015, '\xBD'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_10_ToUnicode [128] = {
   0x80, // 0x80
@@ -145238,7 +145238,7 @@ static const uint16_t gMappingFrom_8859_10_ToUnicode [128] = {
   0x138, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_11_count (120)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_11 [gMappingFromUnicodeTo_8859_11_count] = {
@@ -145364,7 +145364,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_11 [gMappi
   {0xE5B, '\xFB'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_11_ToUnicode [128] = {
   0x80, // 0x80
@@ -145497,7 +145497,7 @@ static const uint16_t gMappingFrom_8859_11_ToUnicode [128] = {
   0, // No mapping for 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_13_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_13 [gMappingFromUnicodeTo_8859_13_count] = {
@@ -145631,7 +145631,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_13 [gMappi
   {0x201E, '\xA5'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_13_ToUnicode [128] = {
   0x80, // 0x80
@@ -145764,7 +145764,7 @@ static const uint16_t gMappingFrom_8859_13_ToUnicode [128] = {
   0x2019, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_14_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_14 [gMappingFromUnicodeTo_8859_14_count] = {
@@ -145898,7 +145898,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_14 [gMappi
   {0x1EF3, '\xBC'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_14_ToUnicode [128] = {
   0x80, // 0x80
@@ -146031,7 +146031,7 @@ static const uint16_t gMappingFrom_8859_14_ToUnicode [128] = {
   0xFF, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_15_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_15 [gMappingFromUnicodeTo_8859_15_count] = {
@@ -146165,7 +146165,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_15 [gMappi
   {0x20AC, '\xA4'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_15_ToUnicode [128] = {
   0x80, // 0x80
@@ -146298,7 +146298,7 @@ static const uint16_t gMappingFrom_8859_15_ToUnicode [128] = {
   0xFF, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_16_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_16 [gMappingFromUnicodeTo_8859_16_count] = {
@@ -146432,7 +146432,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_16 [gMappi
   {0x20AC, '\xA4'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_16_ToUnicode [128] = {
   0x80, // 0x80
@@ -146565,7 +146565,7 @@ static const uint16_t gMappingFrom_8859_16_ToUnicode [128] = {
   0xFF, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_2_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_2 [gMappingFromUnicodeTo_8859_2_count] = {
@@ -146699,7 +146699,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_2 [gMappin
   {0x2DD, '\xBD'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_2_ToUnicode [128] = {
   0x80, // 0x80
@@ -146832,7 +146832,7 @@ static const uint16_t gMappingFrom_8859_2_ToUnicode [128] = {
   0x2D9, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_3_count (121)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_3 [gMappingFromUnicodeTo_8859_3_count] = {
@@ -146959,7 +146959,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_3 [gMappin
   {0x2D9, '\xFF'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_3_ToUnicode [128] = {
   0x80, // 0x80
@@ -147092,7 +147092,7 @@ static const uint16_t gMappingFrom_8859_3_ToUnicode [128] = {
   0x2D9, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_4_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_4 [gMappingFromUnicodeTo_8859_4_count] = {
@@ -147226,7 +147226,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_4 [gMappin
   {0x2DB, '\xB2'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_4_ToUnicode [128] = {
   0x80, // 0x80
@@ -147359,7 +147359,7 @@ static const uint16_t gMappingFrom_8859_4_ToUnicode [128] = {
   0x2D9, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_5_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_5 [gMappingFromUnicodeTo_8859_5_count] = {
@@ -147493,7 +147493,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_5 [gMappin
   {0x2116, '\xF0'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_5_ToUnicode [128] = {
   0x80, // 0x80
@@ -147626,7 +147626,7 @@ static const uint16_t gMappingFrom_8859_5_ToUnicode [128] = {
   0x45F, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_6_count (83)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_6 [gMappingFromUnicodeTo_8859_6_count] = {
@@ -147715,7 +147715,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_6 [gMappin
   {0x652, '\xF2'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_6_ToUnicode [128] = {
   0x80, // 0x80
@@ -147848,7 +147848,7 @@ static const uint16_t gMappingFrom_8859_6_ToUnicode [128] = {
   0, // No mapping for 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_7_count (125)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_7 [gMappingFromUnicodeTo_8859_7_count] = {
@@ -147979,7 +147979,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_7 [gMappin
   {0x20AF, '\xA5'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_7_ToUnicode [128] = {
   0x80, // 0x80
@@ -148112,7 +148112,7 @@ static const uint16_t gMappingFrom_8859_7_ToUnicode [128] = {
   0, // No mapping for 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_8_count (92)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_8 [gMappingFromUnicodeTo_8859_8_count] = {
@@ -148210,7 +148210,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_8 [gMappin
   {0x2017, '\xDF'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_8_ToUnicode [128] = {
   0x80, // 0x80
@@ -148343,7 +148343,7 @@ static const uint16_t gMappingFrom_8859_8_ToUnicode [128] = {
   0, // No mapping for 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_8859_9_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_9 [gMappingFromUnicodeTo_8859_9_count] = {
@@ -148477,7 +148477,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_9 [gMappin
   {0x15F, '\xFE'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_8859_9_ToUnicode [128] = {
   0x80, // 0x80
@@ -148610,7 +148610,7 @@ static const uint16_t gMappingFrom_8859_9_ToUnicode [128] = {
   0xFF, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_CP1252_count (123)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP1252 [gMappingFromUnicodeTo_CP1252_count] = {
@@ -148739,7 +148739,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP1252 [gMappin
   {0x2122, '\x99'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_CP1252_ToUnicode [128] = {
   0x20AC, // 0x80
@@ -148872,7 +148872,7 @@ static const uint16_t gMappingFrom_CP1252_ToUnicode [128] = {
   0xFF, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_CP437_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP437 [gMappingFromUnicodeTo_CP437_count] = {
@@ -149006,7 +149006,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP437 [gMapping
   {0x25A0, '\xFE'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_CP437_ToUnicode [128] = {
   0xC7, // 0x80
@@ -149139,7 +149139,7 @@ static const uint16_t gMappingFrom_CP437_ToUnicode [128] = {
   0xA0, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define gMappingFromUnicodeTo_ROMAN_count (128)
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_ROMAN [gMappingFromUnicodeTo_ROMAN_count] = {
@@ -149273,7 +149273,7 @@ static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_ROMAN [gMapping
   {0xFB02, '\xDF'},
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
   0xC4, // 0x80
@@ -149406,13 +149406,13 @@ static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
   0x2C7, // 0xFF
 } ;
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #define kHTMLtoUnicodeConversionTableSize (260)
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #ifndef __OBJC__
   typedef struct {
@@ -149684,7 +149684,7 @@ static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
   } ;
 
 #endif
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 #ifdef __OBJC__
   typedef struct {
@@ -149956,7 +149956,7 @@ static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
   } ;
 
 #endif
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 //--- Definitions for dokuwiki (Literal Character Constants)
 
@@ -150224,7 +150224,7 @@ static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
 |%%'\&zdot;'%% |''u017C''| ż |
 */
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
 //--- Definitions for dokuwiki (Literal String Constants)
 
@@ -150492,5 +150492,5 @@ static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
 |%%\&zdot;%% |''u017C''| ż |
 */
 
-//----------------------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------------------*
 
