@@ -34,9 +34,50 @@
  * $URL$
  */
 
+static int stdimpl_strcpy(char* out, const char* in)
+{
+  int length = 0;
+  while(*out++=*in++) length++;
+  return length;
+}
 
+static void stdimpl_sprintf(char* out, const char* string, char** va_args)
+{
+  char current;
+
+  while(current = *string++)
+  {
+    if(current != '%')
+    {
+      *out++ = current;
+    }
+    else
+    {
+      current = *string++;
+      switch(current)
+      {
+        case 's':
+          out += stdimpl_strcpy(out, *va_args);
+          va_args = (char **)((int*)va_args + 1);
+          break;
+        default :
+          out += stdimpl_strcpy(out, "<undef>");
+          break;
+      }
+    }
+  }
+  *out = '\0';
+}
+
+/*
+ *  The outString is rode by the lauterbach.cmm script at the end of the
+ *  function.
+ */
 void stdimpl_print(const char* string, ...)
 {
-
+  char outString[50];
+  char **va_args = &string + 1;
+  stdimpl_sprintf(outString, string, va_args);
+  return;
 }
 
