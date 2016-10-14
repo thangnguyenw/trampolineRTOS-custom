@@ -117,6 +117,7 @@ TASK(t2)
 
 TASK(chain)
 {
+  addFailure("Chain task has been called...\n", __LINE__, __FILE__);
   /* Should not happen */
   while(1);
 }

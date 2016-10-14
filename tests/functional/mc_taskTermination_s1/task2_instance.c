@@ -59,7 +59,7 @@ static void test_t2_instance(void)
 
   SyncAllCores(sync);
 
-  while(1); /* Wait for the tp watchdog to be called */
+  while(1); /* Wait for the tp watchdog to kill this task */
 }
 
 TestRef t2_instance(void)
