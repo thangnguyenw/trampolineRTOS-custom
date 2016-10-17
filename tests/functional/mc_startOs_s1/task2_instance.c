@@ -47,13 +47,13 @@ static void test_t2_instance(void)
 }
 
 /*create the test suite with all the test cases*/
-TestRef TaskManagementTest_t2_instance(void)
+TestRef t2_instance(void)
 {
   EMB_UNIT_TESTFIXTURES(fixtures) {
     new_TestFixture("test_t2_instance",test_t2_instance)
   };
-  EMB_UNIT_TESTCALLER(TaskManagementTest,"mc_startOs_sequence1",NULL,NULL,fixtures);
-  return (TestRef)&TaskManagementTest;
+  EMB_UNIT_TESTCALLER(caller,"mc_startOs_sequence1",NULL,NULL,fixtures);
+  return (TestRef)&caller;
 }
 
 /* End of file tasks_s2/task2_instance.c */
