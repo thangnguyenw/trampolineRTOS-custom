@@ -48,7 +48,7 @@
  * SWS_Os_00668  | All Autostart Tasks are activated  | NoTimeout
  */
 
-#include "tpl_os.h"
+#include "Os.h"
 #include "embUnit.h"
 
 TestRef t1_instance(void);
