@@ -208,7 +208,7 @@ tpl_load_context:
      * Load the PSP
      */
     ldr r2,[r1,#CTX_PSP]
-    msr PSP,r2
+    msr psp,r2
 
     bx   lr
 
