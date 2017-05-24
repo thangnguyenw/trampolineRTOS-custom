@@ -1,7 +1,7 @@
 /*
  * Interrupt sources
  */
-ENUM WITH_AUTO [
+ENUM [
   SIGTERM,
   SIGUSR2,
   SIGPIPE,
@@ -17,4 +17,4 @@ ENUM WITH_AUTO [
   Reset,
   IllegalInstruction,
   ECALL
-] SOURCE = TA_CMP;
+] SOURCE;
