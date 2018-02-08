@@ -108077,45 +108077,45 @@ static const uint8_t gPartNameConstruction [] = {
   0x1D, 0xE4,
 } ;
 
-#define kUnicodeNotAssigned ((uint32_t) 0)
-#define kUnicodeCategory_Lu ((uint32_t) 1) // Letter, Uppercase
-#define kUnicodeCategory_Ll ((uint32_t) 2) // Letter, Lowercase
-#define kUnicodeCategory_Lt ((uint32_t) 3) // Letter, Title Case
-#define kUnicodeCategory_Lm ((uint32_t) 4) // Letter, Modifier
-#define kUnicodeCategory_Lo ((uint32_t) 5) // Letter, Other
-#define kUnicodeCategory_Mn ((uint32_t) 6) // Mark, Nonspacing
-#define kUnicodeCategory_Mc ((uint32_t) 7) // Mark, Space Combining
-#define kUnicodeCategory_Me ((uint32_t) 8) // Mark, Enclosing
-#define kUnicodeCategory_Nd ((uint32_t) 9) // Number, Decimal Digit
-#define kUnicodeCategory_Nl ((uint32_t)10) // Number, Letter
-#define kUnicodeCategory_No ((uint32_t)11) // Number, Other
-#define kUnicodeCategory_Pc ((uint32_t)12) // Punctuation, Connector
-#define kUnicodeCategory_Pd ((uint32_t)13) // Punctuation, Dash
-#define kUnicodeCategory_Ps ((uint32_t)14) // Punctuation, Open
-#define kUnicodeCategory_Pe ((uint32_t)15) // Punctuation, Close
-#define kUnicodeCategory_Pi ((uint32_t)16) // Punctuation, initial quote
-#define kUnicodeCategory_Pf ((uint32_t)17) // Punctuation, Final quote
-#define kUnicodeCategory_Po ((uint32_t)18) // Punctuation, Other
-#define kUnicodeCategory_Sm ((uint32_t)19) // Symbol, Math
-#define kUnicodeCategory_Sc ((uint32_t)20) // Symbol, Currency
-#define kUnicodeCategory_Sk ((uint32_t)21) // Symbol, Modifier
-#define kUnicodeCategory_So ((uint32_t)22) // Symbol, Other
-#define kUnicodeCategory_Zs ((uint32_t)23) // Separator, Space
-#define kUnicodeCategory_Zl ((uint32_t)24) // Separator, Line
-#define kUnicodeCategory_Zp ((uint32_t)25) // Separator, Paragraph
-#define kUnicodeCategory_Cc ((uint32_t)26) // Other, Control
-#define kUnicodeCategory_Cf ((uint32_t)27) // Other, Format
-#define kUnicodeCategory_Cs ((uint32_t)28) // Other, Surrogate
-#define kUnicodeCategory_Co ((uint32_t)29) // Other, Private Use
+const uint32_t kUnicodeNotAssigned =  0 ;
+const uint32_t kUnicodeCategory_Lu =  1 ; // Letter, Uppercase
+const uint32_t kUnicodeCategory_Ll =  2 ; // Letter, Lowercase
+const uint32_t kUnicodeCategory_Lt =  3 ; // Letter, Title Case
+const uint32_t kUnicodeCategory_Lm =  4 ; // Letter, Modifier
+const uint32_t kUnicodeCategory_Lo =  5 ; // Letter, Other
+const uint32_t kUnicodeCategory_Mn =  6 ; // Mark, Nonspacing
+const uint32_t kUnicodeCategory_Mc =  7 ; // Mark, Space Combining
+const uint32_t kUnicodeCategory_Me =  8 ; // Mark, Enclosing
+const uint32_t kUnicodeCategory_Nd =  9 ; // Number, Decimal Digit
+const uint32_t kUnicodeCategory_Nl = 10 ; // Number, Letter
+const uint32_t kUnicodeCategory_No = 11 ; // Number, Other
+const uint32_t kUnicodeCategory_Pc = 12 ; // Punctuation, Connector
+const uint32_t kUnicodeCategory_Pd = 13 ; // Punctuation, Dash
+const uint32_t kUnicodeCategory_Ps = 14 ; // Punctuation, Open
+const uint32_t kUnicodeCategory_Pe = 15 ; // Punctuation, Close
+const uint32_t kUnicodeCategory_Pi = 16 ; // Punctuation, initial quote
+const uint32_t kUnicodeCategory_Pf = 17 ; // Punctuation, Final quote
+const uint32_t kUnicodeCategory_Po = 18 ; // Punctuation, Other
+const uint32_t kUnicodeCategory_Sm = 19 ; // Symbol, Math
+const uint32_t kUnicodeCategory_Sc = 20 ; // Symbol, Currency
+const uint32_t kUnicodeCategory_Sk = 21 ; // Symbol, Modifier
+const uint32_t kUnicodeCategory_So = 22 ; // Symbol, Other
+const uint32_t kUnicodeCategory_Zs = 23 ; // Separator, Space
+const uint32_t kUnicodeCategory_Zl = 24 ; // Separator, Line
+const uint32_t kUnicodeCategory_Zp = 25 ; // Separator, Paragraph
+const uint32_t kUnicodeCategory_Cc = 26 ; // Other, Control
+const uint32_t kUnicodeCategory_Cf = 27 ; // Other, Format
+const uint32_t kUnicodeCategory_Cs = 28 ; // Other, Surrogate
+const uint32_t kUnicodeCategory_Co = 29 ; // Other, Private Use
 
-#define gNamePageSize (256)
+const uint32_t gNamePageSize = 256 ;
 
 //--- Entry definition:
 //  Bits 31...27: Category
 //  Bits 20...17: Decimal value (if any)
 //  Bits 16...0: Index of part name construction array
 
-#define kNameMask (0x0001FFFF)
+const uint32_t kNameMask = 0x0001FFFF ;
 
 static const uint32_t gNamePage0 [256] = {
   1 | (kUnicodeCategory_Cc << 27), // "<control>", unicode 0x0
@@ -136831,7 +136831,7 @@ static const uint32_t * gNamePages [3586] = {
   gNamePage3585,
 } ;
 
-#define gToLowerPageSize (64)
+const size_t gToLowerPageSize = 64 ;
 
 static const uint32_t gToLowerPage1 [gToLowerPageSize] = {
   0x0, // unicode 0x40
@@ -139716,7 +139716,7 @@ static const uint32_t gToLowerPage1040 [gToLowerPageSize] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gLastToLowerPage (1040)
+const size_t gLastToLowerPage = 1040 ;
 
 static const uint32_t * gToLowerPages [1041] = {
   NULL, // No page 0
@@ -140764,9 +140764,7 @@ static const uint32_t * gToLowerPages [1041] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-//---------------------------------------------------------------------------------------------------------------------*
-
-#define gToUpperPageSize (64)
+const size_t gToUpperPageSize = 64 ;
 
 static const uint32_t gToUpperPage1 [gToUpperPageSize] = {
   0x0, // unicode 0x40
@@ -143651,7 +143649,7 @@ static const uint32_t gToUpperPage1040 [gToUpperPageSize] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gLastToUpperPage (1040)
+const size_t gLastToUpperPage = 1040 ;
 
 static const uint32_t * gToUpperPages [1041] = {
   NULL, // No page 0
@@ -144706,7 +144704,8 @@ typedef struct {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_1_count (128)
+const size_t gMappingFromUnicodeTo_8859_1_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_1 [gMappingFromUnicodeTo_8859_1_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -144973,7 +144972,7 @@ static const uint16_t gMappingFrom_8859_1_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_10_count (128)
+const size_t gMappingFromUnicodeTo_8859_10_count = 128 ;
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_10 [gMappingFromUnicodeTo_8859_10_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -145240,7 +145239,8 @@ static const uint16_t gMappingFrom_8859_10_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_11_count (120)
+const size_t gMappingFromUnicodeTo_8859_11_count = 120 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_11 [gMappingFromUnicodeTo_8859_11_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -145499,7 +145499,8 @@ static const uint16_t gMappingFrom_8859_11_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_13_count (128)
+const size_t gMappingFromUnicodeTo_8859_13_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_13 [gMappingFromUnicodeTo_8859_13_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -145766,7 +145767,7 @@ static const uint16_t gMappingFrom_8859_13_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_14_count (128)
+const size_t gMappingFromUnicodeTo_8859_14_count = 128 ;
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_14 [gMappingFromUnicodeTo_8859_14_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -146033,7 +146034,8 @@ static const uint16_t gMappingFrom_8859_14_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_15_count (128)
+const size_t gMappingFromUnicodeTo_8859_15_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_15 [gMappingFromUnicodeTo_8859_15_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -146300,7 +146302,8 @@ static const uint16_t gMappingFrom_8859_15_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_16_count (128)
+const size_t gMappingFromUnicodeTo_8859_16_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_16 [gMappingFromUnicodeTo_8859_16_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -146567,7 +146570,8 @@ static const uint16_t gMappingFrom_8859_16_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_2_count (128)
+const size_t gMappingFromUnicodeTo_8859_2_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_2 [gMappingFromUnicodeTo_8859_2_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -146834,7 +146838,8 @@ static const uint16_t gMappingFrom_8859_2_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_3_count (121)
+const size_t gMappingFromUnicodeTo_8859_3_count = 121 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_3 [gMappingFromUnicodeTo_8859_3_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -147094,7 +147099,8 @@ static const uint16_t gMappingFrom_8859_3_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_4_count (128)
+const size_t gMappingFromUnicodeTo_8859_4_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_4 [gMappingFromUnicodeTo_8859_4_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -147361,7 +147367,8 @@ static const uint16_t gMappingFrom_8859_4_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_5_count (128)
+const size_t gMappingFromUnicodeTo_8859_5_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_5 [gMappingFromUnicodeTo_8859_5_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -147628,7 +147635,8 @@ static const uint16_t gMappingFrom_8859_5_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_6_count (83)
+const size_t gMappingFromUnicodeTo_8859_6_count = 83 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_6 [gMappingFromUnicodeTo_8859_6_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -147850,7 +147858,8 @@ static const uint16_t gMappingFrom_8859_6_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_7_count (125)
+const size_t gMappingFromUnicodeTo_8859_7_count = 125 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_7 [gMappingFromUnicodeTo_8859_7_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -148114,7 +148123,8 @@ static const uint16_t gMappingFrom_8859_7_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_8_count (92)
+const size_t gMappingFromUnicodeTo_8859_8_count = 92 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_8 [gMappingFromUnicodeTo_8859_8_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -148345,7 +148355,8 @@ static const uint16_t gMappingFrom_8859_8_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_8859_9_count (128)
+const size_t gMappingFromUnicodeTo_8859_9_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_9 [gMappingFromUnicodeTo_8859_9_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -148612,7 +148623,8 @@ static const uint16_t gMappingFrom_8859_9_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_CP1252_count (123)
+const size_t gMappingFromUnicodeTo_CP1252_count = 123 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP1252 [gMappingFromUnicodeTo_CP1252_count] = {
   {0xA0, '\xA0'},
   {0xA1, '\xA1'},
@@ -148874,7 +148886,8 @@ static const uint16_t gMappingFrom_CP1252_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_CP437_count (128)
+const size_t gMappingFromUnicodeTo_CP437_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP437 [gMappingFromUnicodeTo_CP437_count] = {
   {0xA0, '\xFF'},
   {0xA1, '\xAD'},
@@ -149141,7 +149154,8 @@ static const uint16_t gMappingFrom_CP437_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-#define gMappingFromUnicodeTo_ROMAN_count (128)
+const size_t gMappingFromUnicodeTo_ROMAN_count = 128 ;
+
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_ROMAN [gMappingFromUnicodeTo_ROMAN_count] = {
   {0xA0, '\xCA'},
   {0xA1, '\xC1'},
@@ -149408,9 +149422,7 @@ static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
 
 //---------------------------------------------------------------------------------------------------------------------*
 
-//---------------------------------------------------------------------------------------------------------------------*
-
-#define kHTMLtoUnicodeConversionTableSize (260)
+const size_t kHTMLtoUnicodeConversionTableSize = 260 ;
 
 //---------------------------------------------------------------------------------------------------------------------*
 
@@ -149956,541 +149968,6 @@ static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
   } ;
 
 #endif
-//---------------------------------------------------------------------------------------------------------------------*
-
-//--- Definitions for dokuwiki (Literal Character Constants)
-
-/*
-
-|%%'\&AElig;'%% |''u00C6''| Æ |
-|%%'\&Aacute;'%% |''u00C1''| Á |
-|%%'\&Abreve;'%% |''u0102''| Ă |
-|%%'\&Acirc;'%% |''u00C2''| Â |
-|%%'\&Agrave;'%% |''u00C0''| À |
-|%%'\&Amacr;'%% |''u0100''| Ā |
-|%%'\&Aogon;'%% |''u0104''| Ą |
-|%%'\&Aring;'%% |''u00C5''| Å |
-|%%'\&Atilde;'%% |''u00C3''| Ã |
-|%%'\&Auml;'%% |''u00C4''| Ä |
-|%%'\&Cacute;'%% |''u0106''| Ć |
-|%%'\&Ccaron;'%% |''u010C''| Č |
-|%%'\&Ccedil;'%% |''u00C7''| Ç |
-|%%'\&Ccirc;'%% |''u0108''| Ĉ |
-|%%'\&Cdot;'%% |''u010A''| Ċ |
-|%%'\&Dcaron;'%% |''u010E''| Ď |
-|%%'\&Dstrok;'%% |''u0110''| Đ |
-|%%'\&ENG;'%% |''u014A''| Ŋ |
-|%%'\&ETH;'%% |''u00D0''| Ð |
-|%%'\&Eacute;'%% |''u00C9''| É |
-|%%'\&Ecaron;'%% |''u011A''| Ě |
-|%%'\&Ecirc;'%% |''u00CA''| Ê |
-|%%'\&Edot;'%% |''u0116''| Ė |
-|%%'\&Egrave;'%% |''u00C8''| È |
-|%%'\&Emacr;'%% |''u0112''| Ē |
-|%%'\&Eogon;'%% |''u0118''| Ę |
-|%%'\&Euml;'%% |''u00CB''| Ë |
-|%%'\&Gbreve;'%% |''u011E''| Ğ |
-|%%'\&Gcedil;'%% |''u0122''| Ģ |
-|%%'\&Gcirc;'%% |''u011C''| Ĝ |
-|%%'\&Gdot;'%% |''u0120''| Ġ |
-|%%'\&Hcirc;'%% |''u0124''| Ĥ |
-|%%'\&Hstrok;'%% |''u0126''| Ħ |
-|%%'\&IJlig;'%% |''u0132''| Ĳ |
-|%%'\&Iacute;'%% |''u00CD''| Í |
-|%%'\&Icirc;'%% |''u00CE''| Î |
-|%%'\&Idot;'%% |''u0130''| İ |
-|%%'\&Igrave;'%% |''u00CC''| Ì |
-|%%'\&Imacr;'%% |''u012A''| Ī |
-|%%'\&Iogon;'%% |''u012E''| Į |
-|%%'\&Itilde;'%% |''u0128''| Ĩ |
-|%%'\&Iuml;'%% |''u00CF''| Ï |
-|%%'\&Jcirc;'%% |''u0134''| Ĵ |
-|%%'\&Kcedil;'%% |''u0136''| Ķ |
-|%%'\&Lacute;'%% |''u0139''| Ĺ |
-|%%'\&Lcaron;'%% |''u013D''| Ľ |
-|%%'\&Lcedil;'%% |''u013B''| Ļ |
-|%%'\&Lmidot;'%% |''u013F''| Ŀ |
-|%%'\&Lstrok;'%% |''u0141''| Ł |
-|%%'\&Nacute;'%% |''u0143''| Ń |
-|%%'\&Ncaron;'%% |''u0147''| Ň |
-|%%'\&Ncedil;'%% |''u0145''| Ņ |
-|%%'\&Ntilde;'%% |''u00D1''| Ñ |
-|%%'\&OElig;'%% |''u0152''| Œ |
-|%%'\&Oacute;'%% |''u00D3''| Ó |
-|%%'\&Ocirc;'%% |''u00D4''| Ô |
-|%%'\&Odblac;'%% |''u0150''| Ő |
-|%%'\&Ograve;'%% |''u00D2''| Ò |
-|%%'\&Omacr;'%% |''u014C''| Ō |
-|%%'\&Oslash;'%% |''u00D8''| Ø |
-|%%'\&Otilde;'%% |''u00D5''| Õ |
-|%%'\&Ouml;'%% |''u00D6''| Ö |
-|%%'\&Racute;'%% |''u0154''| Ŕ |
-|%%'\&Rcaron;'%% |''u0158''| Ř |
-|%%'\&Rcedil;'%% |''u0156''| Ŗ |
-|%%'\&Sacute;'%% |''u015A''| Ś |
-|%%'\&Scaron;'%% |''u0160''| Š |
-|%%'\&Scedil;'%% |''u015E''| Ş |
-|%%'\&Scirc;'%% |''u015C''| Ŝ |
-|%%'\&THORN;'%% |''u00DE''| Þ |
-|%%'\&Tcaron;'%% |''u0164''| Ť |
-|%%'\&Tcedil;'%% |''u0162''| Ţ |
-|%%'\&Tstrok;'%% |''u0166''| Ŧ |
-|%%'\&Uacute;'%% |''u00DA''| Ú |
-|%%'\&Ubreve;'%% |''u016C''| Ŭ |
-|%%'\&Ucirc;'%% |''u00DB''| Û |
-|%%'\&Udblac;'%% |''u0170''| Ű |
-|%%'\&Ugrave;'%% |''u00D9''| Ù |
-|%%'\&Umacr;'%% |''u016A''| Ū |
-|%%'\&Uogon;'%% |''u0172''| Ų |
-|%%'\&Uring;'%% |''u016E''| Ů |
-|%%'\&Utilde;'%% |''u0168''| Ũ |
-|%%'\&Uuml;'%% |''u00DC''| Ü |
-|%%'\&Wcirc;'%% |''u0174''| Ŵ |
-|%%'\&Yacute;'%% |''u00DD''| Ý |
-|%%'\&Ycirc;'%% |''u0176''| Ŷ |
-|%%'\&Yuml;'%% |''u0178''| Ÿ |
-|%%'\&Zacute;'%% |''u0179''| Ź |
-|%%'\&Zcaron;'%% |''u017D''| Ž |
-|%%'\&Zdot;'%% |''u017B''| Ż |
-|%%'\&aacute;'%% |''u00E1''| á |
-|%%'\&abreve;'%% |''u0103''| ă |
-|%%'\&acirc;'%% |''u00E2''| â |
-|%%'\&aelig;'%% |''u00E6''| æ |
-|%%'\&agrave;'%% |''u00E0''| à |
-|%%'\&amacr;'%% |''u0101''| ā |
-|%%'\&amp;'%% |''u0026''| & |
-|%%'\&aogon;'%% |''u0105''| ą |
-|%%'\&apos;'%% |''u02BC''| ʼ |
-|%%'\&aring;'%% |''u00E5''| å |
-|%%'\&ast;'%% |''u002A''| * |
-|%%'\&atilde;'%% |''u00E3''| ã |
-|%%'\&auml;'%% |''u00E4''| ä |
-|%%'\&brvbar;'%% |''u00A6''| ¦ |
-|%%'\&bsol;'%% |''u005C''| \ |
-|%%'\&cacute;'%% |''u0107''| ć |
-|%%'\&ccaron;'%% |''u010D''| č |
-|%%'\&ccedil;'%% |''u00E7''| ç |
-|%%'\&ccirc;'%% |''u0109''| ĉ |
-|%%'\&cdot;'%% |''u010B''| ċ |
-|%%'\&cent;'%% |''u00A2''| ¢ |
-|%%'\&colon;'%% |''u003A''| : |
-|%%'\&comma;'%% |''u002C''| , |
-|%%'\&commat;'%% |''u0040''| @ |
-|%%'\&copy;'%% |''u00A9''| © |
-|%%'\&curren;'%% |''u00A4''| ¤ |
-|%%'\&darr;'%% |''u2193''| ↓ |
-|%%'\&dcaron;'%% |''u010F''| ď |
-|%%'\&deg;'%% |''u00B0''| ° |
-|%%'\&divide;'%% |''u00F7''| ÷ |
-|%%'\&dollar;'%% |''u0024''| $ |
-|%%'\&dstrok;'%% |''u0111''| đ |
-|%%'\&eacute;'%% |''u00E9''| é |
-|%%'\&ecaron;'%% |''u011B''| ě |
-|%%'\&ecirc;'%% |''u00EA''| ê |
-|%%'\&edot;'%% |''u0117''| ė |
-|%%'\&egrave;'%% |''u00E8''| è |
-|%%'\&emacr;'%% |''u0113''| ē |
-|%%'\&eng;'%% |''u014B''| ŋ |
-|%%'\&eogon;'%% |''u0119''| ę |
-|%%'\&equals;'%% |''u003D''| = |
-|%%'\&eth;'%% |''u00F0''| ð |
-|%%'\&euml;'%% |''u00EB''| ë |
-|%%'\&excl;'%% |''u0021''| ! |
-|%%'\&frac12;'%% |''u00BD''| ½ |
-|%%'\&frac14;'%% |''u00BC''| ¼ |
-|%%'\&frac18;'%% |''u215B''| ⅛ |
-|%%'\&frac34;'%% |''u00BE''| ¾ |
-|%%'\&frac38;'%% |''u215C''| ⅜ |
-|%%'\&frac58;'%% |''u215D''| ⅝ |
-|%%'\&frac78;'%% |''u215E''| ⅞ |
-|%%'\&gacute;'%% |''u01F5''| ǵ |
-|%%'\&gbreve;'%% |''u011F''| ğ |
-|%%'\&gcedil;'%% |''u0123''| ģ |
-|%%'\&gcirc;'%% |''u011D''| ĝ |
-|%%'\&gdot;'%% |''u0121''| ġ |
-|%%'\&gt;'%% |''u003E''| > |
-|%%'\&half;'%% |''u00BD''| ½ |
-|%%'\&hcirc;'%% |''u0125''| ĥ |
-|%%'\&horbar;'%% |''u2015''| ― |
-|%%'\&hstrok;'%% |''u0127''| ħ |
-|%%'\&hyphen;'%% |''u002D''| - |
-|%%'\&iacute;'%% |''u00ED''| í |
-|%%'\&icirc;'%% |''u00EE''| î |
-|%%'\&iexcl;'%% |''u00A1''| ¡ |
-|%%'\&igrave;'%% |''u00EC''| ì |
-|%%'\&ijlig;'%% |''u0133''| ĳ |
-|%%'\&imacr;'%% |''u012B''| ī |
-|%%'\&inodot;'%% |''u0131''| ı |
-|%%'\&iogon;'%% |''u012F''| į |
-|%%'\&iquest;'%% |''u00BF''| ¿ |
-|%%'\&itilde;'%% |''u0129''| ĩ |
-|%%'\&iuml;'%% |''u00EF''| ï |
-|%%'\&jcirc;'%% |''u0135''| ĵ |
-|%%'\&kcedil;'%% |''u0137''| ķ |
-|%%'\&kgreen;'%% |''u0138''| ĸ |
-|%%'\&lacute;'%% |''u013A''| ĺ |
-|%%'\&laquo;'%% |''u00AB''| « |
-|%%'\&larr;'%% |''u2190''| ← |
-|%%'\&lcaron;'%% |''u013E''| ľ |
-|%%'\&lcedil;'%% |''u013C''| ļ |
-|%%'\&lcub;'%% |''u007B''| { |
-|%%'\&ldquo;'%% |''u201C''| “ |
-|%%'\&lmidot;'%% |''u0140''| ŀ |
-|%%'\&lowbar;'%% |''u005F''| _ |
-|%%'\&lpar;'%% |''u0028''| ( |
-|%%'\&lsqb;'%% |''u005B''| [ |
-|%%'\&lsquo;'%% |''u2018''| ‘ |
-|%%'\&lstrok;'%% |''u0142''| ł |
-|%%'\&lt;'%% |''u003C''| < |
-|%%'\&micro;'%% |''u00B5''| µ |
-|%%'\&middot;'%% |''u00B7''| · |
-|%%'\&nacute;'%% |''u0144''| ń |
-|%%'\&napos;'%% |''u0149''| ŉ |
-|%%'\&nbsp;'%% |''u00A0''|   |
-|%%'\&ncaron;'%% |''u0148''| ň |
-|%%'\&ncedil;'%% |''u0146''| ņ |
-|%%'\&not;'%% |''u00AC''| ¬ |
-|%%'\&ntilde;'%% |''u00F1''| ñ |
-|%%'\&num;'%% |''u0023''| # |
-|%%'\&oacute;'%% |''u00F3''| ó |
-|%%'\&ocirc;'%% |''u00F4''| ô |
-|%%'\&odblac;'%% |''u0151''| ő |
-|%%'\&oelig;'%% |''u0153''| œ |
-|%%'\&ograve;'%% |''u00F2''| ò |
-|%%'\&ohm;'%% |''u2126''| Ω |
-|%%'\&omacr;'%% |''u014D''| ō |
-|%%'\&ordf;'%% |''u00AA''| ª |
-|%%'\&ordm;'%% |''u00BA''| º |
-|%%'\&oslash;'%% |''u00F8''| ø |
-|%%'\&otilde;'%% |''u00F5''| õ |
-|%%'\&ouml;'%% |''u00F6''| ö |
-|%%'\&para;'%% |''u00B6''| ¶ |
-|%%'\&percnt;'%% |''u0025''| % |
-|%%'\&period;'%% |''u002E''| . |
-|%%'\&plus;'%% |''u002B''| + |
-|%%'\&plusmn;'%% |''u00B1''| ± |
-|%%'\&pound;'%% |''u00A3''| £ |
-|%%'\&quest;'%% |''u003F''| ? |
-|%%'\&quot;'%% |''u0022''| " |
-|%%'\&racute;'%% |''u0155''| ŕ |
-|%%'\&raquo;'%% |''u00BB''| » |
-|%%'\&rarr;'%% |''u2192''| → |
-|%%'\&rcaron;'%% |''u0159''| ř |
-|%%'\&rcedil;'%% |''u0157''| ŗ |
-|%%'\&rcub;'%% |''u007D''| } |
-|%%'\&rdquo;'%% |''u201D''| ” |
-|%%'\&reg;'%% |''u00AE''| ® |
-|%%'\&rpar;'%% |''u0029''| ) |
-|%%'\&rsqb;'%% |''u005D''| ] |
-|%%'\&rsquo;'%% |''u2019''| ’ |
-|%%'\&sacute;'%% |''u015B''| ś |
-|%%'\&scaron;'%% |''u0161''| š |
-|%%'\&scedil;'%% |''u015F''| ş |
-|%%'\&scirc;'%% |''u015D''| ŝ |
-|%%'\&sect;'%% |''u00A7''| § |
-|%%'\&semi;'%% |''u003B''| ; |
-|%%'\&shy;'%% |''u00AD''| ­ |
-|%%'\&sol;'%% |''u002F''| / |
-|%%'\&sung;'%% |''u266A''| ♪ |
-|%%'\&sup1;'%% |''u00B9''| ¹ |
-|%%'\&sup2;'%% |''u00B2''| ² |
-|%%'\&sup3;'%% |''u00B3''| ³ |
-|%%'\&szlig;'%% |''u00DF''| ß |
-|%%'\&tcaron;'%% |''u0165''| ť |
-|%%'\&tcedil;'%% |''u0163''| ţ |
-|%%'\&thorn;'%% |''u00FE''| þ |
-|%%'\&times;'%% |''u00D7''| × |
-|%%'\&trade;'%% |''u2122''| ™ |
-|%%'\&tstrok;'%% |''u0167''| ŧ |
-|%%'\&uacute;'%% |''u00FA''| ú |
-|%%'\&uarr;'%% |''u2191''| ↑ |
-|%%'\&ubreve;'%% |''u016D''| ŭ |
-|%%'\&ucirc;'%% |''u00FB''| û |
-|%%'\&udblac;'%% |''u0171''| ű |
-|%%'\&ugrave;'%% |''u00F9''| ù |
-|%%'\&umacr;'%% |''u016B''| ū |
-|%%'\&uogon;'%% |''u0173''| ų |
-|%%'\&uring;'%% |''u016F''| ů |
-|%%'\&utilde;'%% |''u0169''| ũ |
-|%%'\&uuml;'%% |''u00FC''| ü |
-|%%'\&verbar;'%% |''u007C''| | |
-|%%'\&wcirc;'%% |''u0175''| ŵ |
-|%%'\&yacute;'%% |''u00FD''| ý |
-|%%'\&ycirc;'%% |''u0177''| ŷ |
-|%%'\&yen;'%% |''u00A5''| ¥ |
-|%%'\&yuml;'%% |''u00FF''| ÿ |
-|%%'\&zacute;'%% |''u017A''| ź |
-|%%'\&zcaron;'%% |''u017E''| ž |
-|%%'\&zdot;'%% |''u017C''| ż |
-*/
-
-//---------------------------------------------------------------------------------------------------------------------*
-
-//--- Definitions for dokuwiki (Literal String Constants)
-
-/*
-
-|%%\&AElig;%% |''u00C6''| Æ |
-|%%\&Aacute;%% |''u00C1''| Á |
-|%%\&Abreve;%% |''u0102''| Ă |
-|%%\&Acirc;%% |''u00C2''| Â |
-|%%\&Agrave;%% |''u00C0''| À |
-|%%\&Amacr;%% |''u0100''| Ā |
-|%%\&Aogon;%% |''u0104''| Ą |
-|%%\&Aring;%% |''u00C5''| Å |
-|%%\&Atilde;%% |''u00C3''| Ã |
-|%%\&Auml;%% |''u00C4''| Ä |
-|%%\&Cacute;%% |''u0106''| Ć |
-|%%\&Ccaron;%% |''u010C''| Č |
-|%%\&Ccedil;%% |''u00C7''| Ç |
-|%%\&Ccirc;%% |''u0108''| Ĉ |
-|%%\&Cdot;%% |''u010A''| Ċ |
-|%%\&Dcaron;%% |''u010E''| Ď |
-|%%\&Dstrok;%% |''u0110''| Đ |
-|%%\&ENG;%% |''u014A''| Ŋ |
-|%%\&ETH;%% |''u00D0''| Ð |
-|%%\&Eacute;%% |''u00C9''| É |
-|%%\&Ecaron;%% |''u011A''| Ě |
-|%%\&Ecirc;%% |''u00CA''| Ê |
-|%%\&Edot;%% |''u0116''| Ė |
-|%%\&Egrave;%% |''u00C8''| È |
-|%%\&Emacr;%% |''u0112''| Ē |
-|%%\&Eogon;%% |''u0118''| Ę |
-|%%\&Euml;%% |''u00CB''| Ë |
-|%%\&Gbreve;%% |''u011E''| Ğ |
-|%%\&Gcedil;%% |''u0122''| Ģ |
-|%%\&Gcirc;%% |''u011C''| Ĝ |
-|%%\&Gdot;%% |''u0120''| Ġ |
-|%%\&Hcirc;%% |''u0124''| Ĥ |
-|%%\&Hstrok;%% |''u0126''| Ħ |
-|%%\&IJlig;%% |''u0132''| Ĳ |
-|%%\&Iacute;%% |''u00CD''| Í |
-|%%\&Icirc;%% |''u00CE''| Î |
-|%%\&Idot;%% |''u0130''| İ |
-|%%\&Igrave;%% |''u00CC''| Ì |
-|%%\&Imacr;%% |''u012A''| Ī |
-|%%\&Iogon;%% |''u012E''| Į |
-|%%\&Itilde;%% |''u0128''| Ĩ |
-|%%\&Iuml;%% |''u00CF''| Ï |
-|%%\&Jcirc;%% |''u0134''| Ĵ |
-|%%\&Kcedil;%% |''u0136''| Ķ |
-|%%\&Lacute;%% |''u0139''| Ĺ |
-|%%\&Lcaron;%% |''u013D''| Ľ |
-|%%\&Lcedil;%% |''u013B''| Ļ |
-|%%\&Lmidot;%% |''u013F''| Ŀ |
-|%%\&Lstrok;%% |''u0141''| Ł |
-|%%\&Nacute;%% |''u0143''| Ń |
-|%%\&Ncaron;%% |''u0147''| Ň |
-|%%\&Ncedil;%% |''u0145''| Ņ |
-|%%\&Ntilde;%% |''u00D1''| Ñ |
-|%%\&OElig;%% |''u0152''| Œ |
-|%%\&Oacute;%% |''u00D3''| Ó |
-|%%\&Ocirc;%% |''u00D4''| Ô |
-|%%\&Odblac;%% |''u0150''| Ő |
-|%%\&Ograve;%% |''u00D2''| Ò |
-|%%\&Omacr;%% |''u014C''| Ō |
-|%%\&Oslash;%% |''u00D8''| Ø |
-|%%\&Otilde;%% |''u00D5''| Õ |
-|%%\&Ouml;%% |''u00D6''| Ö |
-|%%\&Racute;%% |''u0154''| Ŕ |
-|%%\&Rcaron;%% |''u0158''| Ř |
-|%%\&Rcedil;%% |''u0156''| Ŗ |
-|%%\&Sacute;%% |''u015A''| Ś |
-|%%\&Scaron;%% |''u0160''| Š |
-|%%\&Scedil;%% |''u015E''| Ş |
-|%%\&Scirc;%% |''u015C''| Ŝ |
-|%%\&THORN;%% |''u00DE''| Þ |
-|%%\&Tcaron;%% |''u0164''| Ť |
-|%%\&Tcedil;%% |''u0162''| Ţ |
-|%%\&Tstrok;%% |''u0166''| Ŧ |
-|%%\&Uacute;%% |''u00DA''| Ú |
-|%%\&Ubreve;%% |''u016C''| Ŭ |
-|%%\&Ucirc;%% |''u00DB''| Û |
-|%%\&Udblac;%% |''u0170''| Ű |
-|%%\&Ugrave;%% |''u00D9''| Ù |
-|%%\&Umacr;%% |''u016A''| Ū |
-|%%\&Uogon;%% |''u0172''| Ų |
-|%%\&Uring;%% |''u016E''| Ů |
-|%%\&Utilde;%% |''u0168''| Ũ |
-|%%\&Uuml;%% |''u00DC''| Ü |
-|%%\&Wcirc;%% |''u0174''| Ŵ |
-|%%\&Yacute;%% |''u00DD''| Ý |
-|%%\&Ycirc;%% |''u0176''| Ŷ |
-|%%\&Yuml;%% |''u0178''| Ÿ |
-|%%\&Zacute;%% |''u0179''| Ź |
-|%%\&Zcaron;%% |''u017D''| Ž |
-|%%\&Zdot;%% |''u017B''| Ż |
-|%%\&aacute;%% |''u00E1''| á |
-|%%\&abreve;%% |''u0103''| ă |
-|%%\&acirc;%% |''u00E2''| â |
-|%%\&aelig;%% |''u00E6''| æ |
-|%%\&agrave;%% |''u00E0''| à |
-|%%\&amacr;%% |''u0101''| ā |
-|%%\&amp;%% |''u0026''| & |
-|%%\&aogon;%% |''u0105''| ą |
-|%%\&apos;%% |''u02BC''| ʼ |
-|%%\&aring;%% |''u00E5''| å |
-|%%\&ast;%% |''u002A''| * |
-|%%\&atilde;%% |''u00E3''| ã |
-|%%\&auml;%% |''u00E4''| ä |
-|%%\&brvbar;%% |''u00A6''| ¦ |
-|%%\&bsol;%% |''u005C''| \ |
-|%%\&cacute;%% |''u0107''| ć |
-|%%\&ccaron;%% |''u010D''| č |
-|%%\&ccedil;%% |''u00E7''| ç |
-|%%\&ccirc;%% |''u0109''| ĉ |
-|%%\&cdot;%% |''u010B''| ċ |
-|%%\&cent;%% |''u00A2''| ¢ |
-|%%\&colon;%% |''u003A''| : |
-|%%\&comma;%% |''u002C''| , |
-|%%\&commat;%% |''u0040''| @ |
-|%%\&copy;%% |''u00A9''| © |
-|%%\&curren;%% |''u00A4''| ¤ |
-|%%\&darr;%% |''u2193''| ↓ |
-|%%\&dcaron;%% |''u010F''| ď |
-|%%\&deg;%% |''u00B0''| ° |
-|%%\&divide;%% |''u00F7''| ÷ |
-|%%\&dollar;%% |''u0024''| $ |
-|%%\&dstrok;%% |''u0111''| đ |
-|%%\&eacute;%% |''u00E9''| é |
-|%%\&ecaron;%% |''u011B''| ě |
-|%%\&ecirc;%% |''u00EA''| ê |
-|%%\&edot;%% |''u0117''| ė |
-|%%\&egrave;%% |''u00E8''| è |
-|%%\&emacr;%% |''u0113''| ē |
-|%%\&eng;%% |''u014B''| ŋ |
-|%%\&eogon;%% |''u0119''| ę |
-|%%\&equals;%% |''u003D''| = |
-|%%\&eth;%% |''u00F0''| ð |
-|%%\&euml;%% |''u00EB''| ë |
-|%%\&excl;%% |''u0021''| ! |
-|%%\&frac12;%% |''u00BD''| ½ |
-|%%\&frac14;%% |''u00BC''| ¼ |
-|%%\&frac18;%% |''u215B''| ⅛ |
-|%%\&frac34;%% |''u00BE''| ¾ |
-|%%\&frac38;%% |''u215C''| ⅜ |
-|%%\&frac58;%% |''u215D''| ⅝ |
-|%%\&frac78;%% |''u215E''| ⅞ |
-|%%\&gacute;%% |''u01F5''| ǵ |
-|%%\&gbreve;%% |''u011F''| ğ |
-|%%\&gcedil;%% |''u0123''| ģ |
-|%%\&gcirc;%% |''u011D''| ĝ |
-|%%\&gdot;%% |''u0121''| ġ |
-|%%\&gt;%% |''u003E''| > |
-|%%\&half;%% |''u00BD''| ½ |
-|%%\&hcirc;%% |''u0125''| ĥ |
-|%%\&horbar;%% |''u2015''| ― |
-|%%\&hstrok;%% |''u0127''| ħ |
-|%%\&hyphen;%% |''u002D''| - |
-|%%\&iacute;%% |''u00ED''| í |
-|%%\&icirc;%% |''u00EE''| î |
-|%%\&iexcl;%% |''u00A1''| ¡ |
-|%%\&igrave;%% |''u00EC''| ì |
-|%%\&ijlig;%% |''u0133''| ĳ |
-|%%\&imacr;%% |''u012B''| ī |
-|%%\&inodot;%% |''u0131''| ı |
-|%%\&iogon;%% |''u012F''| į |
-|%%\&iquest;%% |''u00BF''| ¿ |
-|%%\&itilde;%% |''u0129''| ĩ |
-|%%\&iuml;%% |''u00EF''| ï |
-|%%\&jcirc;%% |''u0135''| ĵ |
-|%%\&kcedil;%% |''u0137''| ķ |
-|%%\&kgreen;%% |''u0138''| ĸ |
-|%%\&lacute;%% |''u013A''| ĺ |
-|%%\&laquo;%% |''u00AB''| « |
-|%%\&larr;%% |''u2190''| ← |
-|%%\&lcaron;%% |''u013E''| ľ |
-|%%\&lcedil;%% |''u013C''| ļ |
-|%%\&lcub;%% |''u007B''| { |
-|%%\&ldquo;%% |''u201C''| “ |
-|%%\&lmidot;%% |''u0140''| ŀ |
-|%%\&lowbar;%% |''u005F''| _ |
-|%%\&lpar;%% |''u0028''| ( |
-|%%\&lsqb;%% |''u005B''| [ |
-|%%\&lsquo;%% |''u2018''| ‘ |
-|%%\&lstrok;%% |''u0142''| ł |
-|%%\&lt;%% |''u003C''| < |
-|%%\&micro;%% |''u00B5''| µ |
-|%%\&middot;%% |''u00B7''| · |
-|%%\&nacute;%% |''u0144''| ń |
-|%%\&napos;%% |''u0149''| ŉ |
-|%%\&nbsp;%% |''u00A0''|   |
-|%%\&ncaron;%% |''u0148''| ň |
-|%%\&ncedil;%% |''u0146''| ņ |
-|%%\&not;%% |''u00AC''| ¬ |
-|%%\&ntilde;%% |''u00F1''| ñ |
-|%%\&num;%% |''u0023''| # |
-|%%\&oacute;%% |''u00F3''| ó |
-|%%\&ocirc;%% |''u00F4''| ô |
-|%%\&odblac;%% |''u0151''| ő |
-|%%\&oelig;%% |''u0153''| œ |
-|%%\&ograve;%% |''u00F2''| ò |
-|%%\&ohm;%% |''u2126''| Ω |
-|%%\&omacr;%% |''u014D''| ō |
-|%%\&ordf;%% |''u00AA''| ª |
-|%%\&ordm;%% |''u00BA''| º |
-|%%\&oslash;%% |''u00F8''| ø |
-|%%\&otilde;%% |''u00F5''| õ |
-|%%\&ouml;%% |''u00F6''| ö |
-|%%\&para;%% |''u00B6''| ¶ |
-|%%\&percnt;%% |''u0025''| % |
-|%%\&period;%% |''u002E''| . |
-|%%\&plus;%% |''u002B''| + |
-|%%\&plusmn;%% |''u00B1''| ± |
-|%%\&pound;%% |''u00A3''| £ |
-|%%\&quest;%% |''u003F''| ? |
-|%%\&quot;%% |''u0022''| " |
-|%%\&racute;%% |''u0155''| ŕ |
-|%%\&raquo;%% |''u00BB''| » |
-|%%\&rarr;%% |''u2192''| → |
-|%%\&rcaron;%% |''u0159''| ř |
-|%%\&rcedil;%% |''u0157''| ŗ |
-|%%\&rcub;%% |''u007D''| } |
-|%%\&rdquo;%% |''u201D''| ” |
-|%%\&reg;%% |''u00AE''| ® |
-|%%\&rpar;%% |''u0029''| ) |
-|%%\&rsqb;%% |''u005D''| ] |
-|%%\&rsquo;%% |''u2019''| ’ |
-|%%\&sacute;%% |''u015B''| ś |
-|%%\&scaron;%% |''u0161''| š |
-|%%\&scedil;%% |''u015F''| ş |
-|%%\&scirc;%% |''u015D''| ŝ |
-|%%\&sect;%% |''u00A7''| § |
-|%%\&semi;%% |''u003B''| ; |
-|%%\&shy;%% |''u00AD''| ­ |
-|%%\&sol;%% |''u002F''| / |
-|%%\&sung;%% |''u266A''| ♪ |
-|%%\&sup1;%% |''u00B9''| ¹ |
-|%%\&sup2;%% |''u00B2''| ² |
-|%%\&sup3;%% |''u00B3''| ³ |
-|%%\&szlig;%% |''u00DF''| ß |
-|%%\&tcaron;%% |''u0165''| ť |
-|%%\&tcedil;%% |''u0163''| ţ |
-|%%\&thorn;%% |''u00FE''| þ |
-|%%\&times;%% |''u00D7''| × |
-|%%\&trade;%% |''u2122''| ™ |
-|%%\&tstrok;%% |''u0167''| ŧ |
-|%%\&uacute;%% |''u00FA''| ú |
-|%%\&uarr;%% |''u2191''| ↑ |
-|%%\&ubreve;%% |''u016D''| ŭ |
-|%%\&ucirc;%% |''u00FB''| û |
-|%%\&udblac;%% |''u0171''| ű |
-|%%\&ugrave;%% |''u00F9''| ù |
-|%%\&umacr;%% |''u016B''| ū |
-|%%\&uogon;%% |''u0173''| ų |
-|%%\&uring;%% |''u016F''| ů |
-|%%\&utilde;%% |''u0169''| ũ |
-|%%\&uuml;%% |''u00FC''| ü |
-|%%\&verbar;%% |''u007C''| | |
-|%%\&wcirc;%% |''u0175''| ŵ |
-|%%\&yacute;%% |''u00FD''| ý |
-|%%\&ycirc;%% |''u0177''| ŷ |
-|%%\&yen;%% |''u00A5''| ¥ |
-|%%\&yuml;%% |''u00FF''| ÿ |
-|%%\&zacute;%% |''u017A''| ź |
-|%%\&zcaron;%% |''u017E''| ž |
-|%%\&zdot;%% |''u017C''| ż |
-*/
 
 //---------------------------------------------------------------------------------------------------------------------*
 
