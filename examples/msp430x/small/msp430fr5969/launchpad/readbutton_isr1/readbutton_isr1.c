@@ -57,14 +57,13 @@ TASK(blink)
 /*-----------------------------------------------------------------------------
  * ISR button
  */
-#define APP_ISR_button_START_SEC_CODE
+#define APP_ISR_buttonS1_START_SEC_CODE
 #include "tpl_memmap.h"
 
-ISR(button)
+ISR(buttonS1)
 {
 	P4OUT ^= 1 << 6; //toggle red led
-  P4IV = 0;
 }
 
-#define APP_ISR_button_STOP_SEC_CODE
+#define APP_ISR_buttonS1_STOP_SEC_CODE
 #include "tpl_memmap.h"
