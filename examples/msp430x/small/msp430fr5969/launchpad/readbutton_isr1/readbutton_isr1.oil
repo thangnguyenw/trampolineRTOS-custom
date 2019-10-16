@@ -59,9 +59,11 @@ CPU readbutton {
     };                                                                      
   };
   
-  ISR button {
+  ISR buttonS1 {
     CATEGORY = 1;
     PRIORITY = 1;
-    SOURCE = PORT4_VECTOR; /* Button S1 is on GPIO port 4, bit 5 */
+    SOURCE = PORT4_VECTOR {
+      BIT = 5;
+    }; /* Button S1 is on GPIO port 4, bit 5 */
   };
 };
