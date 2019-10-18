@@ -17,7 +17,7 @@ CPU blink {
     STATUS = EXTENDED;
     PAINT_STACK = TRUE;
     PAINT_REGISTERS = TRUE;
-    
+
     BUILD = TRUE {
       TRAMPOLINE_BASE_PATH = "../../../../../..";
       APP_SRC = "blink.c";
@@ -45,9 +45,9 @@ CPU blink {
       MEMORY_PROTECTION = FALSE;
     };
   };
-  
+
   APPMODE std {};
-  
+
   TASK blink {
     PRIORITY = 3;
     AUTOSTART = FALSE;
@@ -67,4 +67,3 @@ CPU blink {
     };
   };
 };
-

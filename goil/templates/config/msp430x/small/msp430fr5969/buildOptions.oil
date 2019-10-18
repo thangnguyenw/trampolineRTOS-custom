@@ -3,7 +3,7 @@
  */
 CPU msp430fr5969 {
 
-  BUILDOPTIONS buildOptionsForMsp430fr6989 {
+  BUILDOPTIONS buildOptionsForMsp430fr5969 {
 
     /*
      * Common flags for C and C++ compiling
