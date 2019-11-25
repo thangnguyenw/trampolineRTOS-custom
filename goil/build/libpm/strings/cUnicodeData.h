@@ -136831,7 +136831,7 @@ static const uint32_t * gNamePages [3586] = {
   gNamePage3585,
 } ;
 
-const size_t gToLowerPageSize = 64 ;
+const uint32_t gToLowerPageSize = 64 ;
 
 static const uint32_t gToLowerPage1 [gToLowerPageSize] = {
   0x0, // unicode 0x40
@@ -139716,7 +139716,7 @@ static const uint32_t gToLowerPage1040 [gToLowerPageSize] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gLastToLowerPage = 1040 ;
+const uint32_t gLastToLowerPage = 1040 ;
 
 static const uint32_t * gToLowerPages [1041] = {
   NULL, // No page 0
@@ -140764,7 +140764,7 @@ static const uint32_t * gToLowerPages [1041] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gToUpperPageSize = 64 ;
+const uint32_t gToUpperPageSize = 64 ;
 
 static const uint32_t gToUpperPage1 [gToUpperPageSize] = {
   0x0, // unicode 0x40
@@ -143649,7 +143649,7 @@ static const uint32_t gToUpperPage1040 [gToUpperPageSize] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gLastToUpperPage = 1040 ;
+const uint32_t gLastToUpperPage = 1040 ;
 
 static const uint32_t * gToUpperPages [1041] = {
   NULL, // No page 0
@@ -144704,7 +144704,7 @@ typedef struct {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_1_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_1_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_1 [gMappingFromUnicodeTo_8859_1_count] = {
   {0x80, '\x80'},
@@ -144972,7 +144972,7 @@ static const uint16_t gMappingFrom_8859_1_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_10_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_10_count = 128 ;
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_10 [gMappingFromUnicodeTo_8859_10_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -145239,7 +145239,7 @@ static const uint16_t gMappingFrom_8859_10_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_11_count = 120 ;
+const uint32_t gMappingFromUnicodeTo_8859_11_count = 120 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_11 [gMappingFromUnicodeTo_8859_11_count] = {
   {0x80, '\x80'},
@@ -145499,7 +145499,7 @@ static const uint16_t gMappingFrom_8859_11_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_13_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_13_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_13 [gMappingFromUnicodeTo_8859_13_count] = {
   {0x80, '\x80'},
@@ -145767,7 +145767,7 @@ static const uint16_t gMappingFrom_8859_13_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_14_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_14_count = 128 ;
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_14 [gMappingFromUnicodeTo_8859_14_count] = {
   {0x80, '\x80'},
   {0x81, '\x81'},
@@ -146034,7 +146034,7 @@ static const uint16_t gMappingFrom_8859_14_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_15_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_15_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_15 [gMappingFromUnicodeTo_8859_15_count] = {
   {0x80, '\x80'},
@@ -146302,7 +146302,7 @@ static const uint16_t gMappingFrom_8859_15_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_16_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_16_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_16 [gMappingFromUnicodeTo_8859_16_count] = {
   {0x80, '\x80'},
@@ -146570,7 +146570,7 @@ static const uint16_t gMappingFrom_8859_16_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_2_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_2_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_2 [gMappingFromUnicodeTo_8859_2_count] = {
   {0x80, '\x80'},
@@ -146838,7 +146838,7 @@ static const uint16_t gMappingFrom_8859_2_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_3_count = 121 ;
+const uint32_t gMappingFromUnicodeTo_8859_3_count = 121 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_3 [gMappingFromUnicodeTo_8859_3_count] = {
   {0x80, '\x80'},
@@ -147099,7 +147099,7 @@ static const uint16_t gMappingFrom_8859_3_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_4_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_4_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_4 [gMappingFromUnicodeTo_8859_4_count] = {
   {0x80, '\x80'},
@@ -147367,7 +147367,7 @@ static const uint16_t gMappingFrom_8859_4_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_5_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_5_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_5 [gMappingFromUnicodeTo_8859_5_count] = {
   {0x80, '\x80'},
@@ -147635,7 +147635,7 @@ static const uint16_t gMappingFrom_8859_5_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_6_count = 83 ;
+const uint32_t gMappingFromUnicodeTo_8859_6_count = 83 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_6 [gMappingFromUnicodeTo_8859_6_count] = {
   {0x80, '\x80'},
@@ -147858,7 +147858,7 @@ static const uint16_t gMappingFrom_8859_6_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_7_count = 125 ;
+const uint32_t gMappingFromUnicodeTo_8859_7_count = 125 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_7 [gMappingFromUnicodeTo_8859_7_count] = {
   {0x80, '\x80'},
@@ -148123,7 +148123,7 @@ static const uint16_t gMappingFrom_8859_7_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_8_count = 92 ;
+const uint32_t gMappingFromUnicodeTo_8859_8_count = 92 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_8 [gMappingFromUnicodeTo_8859_8_count] = {
   {0x80, '\x80'},
@@ -148355,7 +148355,7 @@ static const uint16_t gMappingFrom_8859_8_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_8859_9_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_8859_9_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_8859_9 [gMappingFromUnicodeTo_8859_9_count] = {
   {0x80, '\x80'},
@@ -148623,7 +148623,7 @@ static const uint16_t gMappingFrom_8859_9_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_CP1252_count = 123 ;
+const uint32_t gMappingFromUnicodeTo_CP1252_count = 123 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP1252 [gMappingFromUnicodeTo_CP1252_count] = {
   {0xA0, '\xA0'},
@@ -148886,7 +148886,7 @@ static const uint16_t gMappingFrom_CP1252_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_CP437_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_CP437_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_CP437 [gMappingFromUnicodeTo_CP437_count] = {
   {0xA0, '\xFF'},
@@ -149154,7 +149154,7 @@ static const uint16_t gMappingFrom_CP437_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t gMappingFromUnicodeTo_ROMAN_count = 128 ;
+const uint32_t gMappingFromUnicodeTo_ROMAN_count = 128 ;
 
 static const structConvertFromUnicodeEntry gMappingFromUnicodeTo_ROMAN [gMappingFromUnicodeTo_ROMAN_count] = {
   {0xA0, '\xCA'},
@@ -149422,7 +149422,7 @@ static const uint16_t gMappingFrom_ROMAN_ToUnicode [128] = {
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
-const size_t kHTMLtoUnicodeConversionTableSize = 260 ;
+const uint32_t kHTMLtoUnicodeConversionTableSize = 260 ;
 
 //—————————————————————————————————————————————————————————————————————————————————————————————————————————————————————*
 
