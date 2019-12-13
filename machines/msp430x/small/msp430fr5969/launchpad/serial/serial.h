@@ -5,6 +5,9 @@
 /* function that should be called each time 
  * the DCO frequency is changed to recalculate the
  * correct baud rate parameters.
+ *
+ * During init, this function is registered has a 
+ * callback that should be called for each clock update.
  **/
 void tpl_serial_update_freq();
 
@@ -12,7 +15,7 @@ void tpl_serial_update_freq();
 void tpl_serial_putchar(char c);
 
 /** print a standard null terminated string on the serial line*/
-void tpl_serial_print_string(char *str);
+void tpl_serial_print_string(const char *str);
 
 /** print an integer to the serial line
  *  @param val value to be printed  
