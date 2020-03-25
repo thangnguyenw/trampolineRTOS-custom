@@ -73,9 +73,37 @@ CPU readbutton_isr {
   ISR isr_button {
     CATEGORY = 2;
     PRIORITY = 2;
+    //CATEGORY = 1;
+    //PRIORITY = 10;
     SOURCE = EXTI15_10_IRQ {
       PINON12 = PA12 {
         TRIGGER = FALLING;
+        PULL = UP;
+      };
+    };
+  };
+
+  ISR isr_button2 {
+    CATEGORY = 2;
+    PRIORITY = 4;
+    //CATEGORY = 1;
+    //PRIORITY = 10;
+    SOURCE = EXTI15_10_IRQ {
+      PINON14 = PC14 {
+        TRIGGER = BOTH;
+        PULL = NONE;
+      };
+    };
+  };
+
+  ISR isr_button3 {
+    CATEGORY = 2;
+    PRIORITY = 2;
+    //CATEGORY = 1;
+    //PRIORITY = 10;
+    SOURCE = EXTI15_10_IRQ {
+      PINON10 = PA10 {
+        TRIGGER = RISING;
         PULL = UP;
       };
     };
