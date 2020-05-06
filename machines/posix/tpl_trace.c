@@ -20,6 +20,8 @@
  */
 #define TRACE_FILENAME "trace.json"
 
+#define TRACE_FORMAT_JSON    1
+#define TRACE_FORMAT_BIN     2
 
 #include "tpl_app_define.h" /* WITH_TRACE */
 
