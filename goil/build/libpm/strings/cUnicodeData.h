@@ -149427,10 +149427,10 @@ const uint32_t kHTMLtoUnicodeConversionTableSize = 260 ;
 //----------------------------------------------------------------------------------------------------------------------
 
 #ifndef __OBJC__
-  typedef struct {
-    const char * mDefinition ;
-    const uint32_t mUnicodeCharacter ;
-  } HTML_to_Unicode_type ;
+  class HTML_to_Unicode_type {
+    public: const char * mDefinition ;
+    public: const uint32_t mUnicodeCharacter ;
+  } ;
 
   static const HTML_to_Unicode_type kHTMLtoUnicodeConversionArray [kHTMLtoUnicodeConversionTableSize] = {
     {"AElig", 0xC6},
