@@ -1,13 +1,15 @@
-# Blink example
+# Trace example
 
-This application show how to use the trampoline trace with a simple periodic example 
-that toggles the green led (LD3 - pin 13) of the board.
-Have a look into "trace.oil" file.
-
-The system is based scheduled with a 1ms SysTick "SystemCounter".
-
-The task "blink" toggles the GREEN led when executed.
-This is not scheduled when the program starts.
+This application show how to use the trampoline trace with a simple example that
+use many features: periodic tasks, events, resources and internal communication:
+ * task **taskPeriodicSend** is periodic (100ms) and:
+	 * take/release an external resource (**resGPIO**)
+	 * send a message **msgDataSend**
+ * the message is associated to 2 receive messages with filters (1 every 3). 
+   Each of them sends an event that wake up tasks **taskReceiver1** and
+   **taskReceiver2**.
+ * These receive tasks take/release the resource and wait for a new event.
+This little scenario generates a lot of trace information.
 
 The trace documentation is set in one chapter in documentation/manual/main.pdf
 
