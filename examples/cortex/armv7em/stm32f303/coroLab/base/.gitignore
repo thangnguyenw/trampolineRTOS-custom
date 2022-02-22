@@ -4,3 +4,5 @@ build
 *.bin
 *.map
 *.py
+.vscode
+CMakeLists.txt
