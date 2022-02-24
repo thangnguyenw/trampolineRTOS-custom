@@ -1,6 +1,6 @@
 {
     "cmake.configureSettings": {
-        "CMAKE_TOOLCHAIN_FILE": "${workspaceFolder}/base/compiler.cmake"
+        "CMAKE_TOOLCHAIN_FILE": "${workspaceFolder}/% !PROJECT %/compiler.cmake"
     },
     "cmake.configureOnOpen": false
 }
