@@ -4,7 +4,7 @@
 //
 //  This file is part of libpm library                                                           
 //
-//  Copyright (C) 2015, ..., 2019 Pierre Molinaro.
+//  Copyright (C) 2015, ..., 2023 Pierre Molinaro.
 //
 //  e-mail : pierre@pcmolinaro.name
 //
@@ -18,8 +18,9 @@
 //
 //----------------------------------------------------------------------------------------------------------------------
 
-#include "utilities/C_BigInt.h"
+#include "big-integers/C_BigInt.h"
 #include "strings/C_String.h"
+#include "utilities/galgas-random.h"
 
 //----------------------------------------------------------------------------------------------------------------------
 
@@ -187,7 +188,7 @@ void C_BigInt::setToZero (void) {
 
 //----------------------------------------------------------------------------------------------------------------------
 
-void C_BigInt::setFromUnsigned (const uint32_t inValue) {
+void C_BigInt::setFromU32 (const uint32_t inValue) {
   mpz_set_ui (mGMPint, inValue) ;
 }
 
@@ -914,8 +915,9 @@ static uint32_t randomUInt32 (void) {
 //----------------------------------------------------------------------------------------------------------------------
 
 C_BigInt C_BigInt::randomNumber (void) {
-  C_BigInt result (randomUInt32 ()) ;
-  for (uint32_t i=0 ; i<20 ; i++) {
+  C_BigInt result ;
+  const size_t randomSize = size_t (galgas_random ()) % 20 ;
+  for (uint32_t i=0 ; i<randomSize ; i++) {
     result <<= 32 ;
     result += randomUInt32 () ;
   }

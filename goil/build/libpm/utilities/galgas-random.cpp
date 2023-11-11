@@ -1,10 +1,10 @@
 //----------------------------------------------------------------------------------------------------------------------
 //
-//  'AC_FileHandleForWriting' : an abstract class for handling file write                        
+//  Definition of a random function
 //
 //  This file is part of libpm library                                                           
 //
-//  Copyright (C) 2012, ..., 2012 Pierre Molinaro.
+//  Copyright (C) 2023, ..., 2023 Pierre Molinaro.
 //
 //  e-mail : pierre@pcmolinaro.name
 //
@@ -18,21 +18,29 @@
 //
 //----------------------------------------------------------------------------------------------------------------------
 
-#pragma once
+#include "galgas-random.h"
+#include "M_machine.h"
 
-//----------------------------------------------------------------------------------------------------------------------
+//--------------------------------------------------------------------------------------------------
 
-#include "files/AC_FileHandle.h"
+#include <stdlib.h>
 
-//----------------------------------------------------------------------------------------------------------------------
+//--------------------------------------------------------------------------------------------------
 
-class AC_FileHandleForWriting : public AC_FileHandle {
-//--- Constructor
-  protected: AC_FileHandleForWriting (const C_String & inFilePath,
-                                       const char * inMode) ;
+#ifndef COMPILE_FOR_WINDOWS
+  #error COMPILE_FOR_WINDOWS is undefined
+#endif
 
-//--- Virtual destructor
-  public: virtual ~ AC_FileHandleForWriting (void) ;
-} ;
+//--------------------------------------------------------------------------------------------------
 
-//----------------------------------------------------------------------------------------------------------------------
+#if (COMPILE_FOR_WINDOWS == 1) || defined (__CYGWIN__)
+  int64_t galgas_random (void) {
+    return rand () ;
+  }
+#else
+  int64_t galgas_random (void) {
+    return random () ;
+  }
+#endif
+
+//--------------------------------------------------------------------------------------------------

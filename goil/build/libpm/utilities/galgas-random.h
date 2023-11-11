@@ -1,10 +1,10 @@
 //----------------------------------------------------------------------------------------------------------------------
 //
-//  'C_TCPSocketOut' : a class for sending data as TCP socket client                             
+//  Definition of a random function
 //
 //  This file is part of libpm library                                                           
 //
-//  Copyright (C) 2011, ..., 2011 Pierre Molinaro.
+//  Copyright (C) 2023, ..., 2023 Pierre Molinaro.
 //
 //  e-mail : pierre@pcmolinaro.name
 //
@@ -22,30 +22,10 @@
 
 //----------------------------------------------------------------------------------------------------------------------
 
-#include "streams/AC_OutputStream.h"
+#include <stdint.h>
 
 //----------------------------------------------------------------------------------------------------------------------
 
-class C_TCPSocketOut : public AC_OutputStream {
-//--- Constructor
-  public: C_TCPSocketOut (void) ; // No connection
-
-//--- Destructor
-  public: virtual ~ C_TCPSocketOut (void) ;
-
-//--- Connect (call it once)
-  public: bool connect (const uint16_t inServerPort,
-                         const C_String & inHostName) ;
-
-//--- General stream methods
-  protected: virtual void performActualCharArrayOutput (const char * inCharArray,
-                                                         const int32_t inArrayCount) ;
-
-  protected: virtual void performActualUnicodeArrayOutput (const utf32 * inCharArray,
-                                                            const int32_t inArrayCount) ;
-
-//---
-  private: int mSocket ;
-} ;
+int64_t galgas_random (void) ;
 
 //----------------------------------------------------------------------------------------------------------------------
