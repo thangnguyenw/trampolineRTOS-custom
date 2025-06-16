@@ -108105,7 +108105,7 @@ static const uint32_t kUnicodeCategory_Zl = 24 ; // Separator, Line
 static const uint32_t kUnicodeCategory_Zp = 25 ; // Separator, Paragraph
 static const uint32_t kUnicodeCategory_Cc = 26 ; // Other, Control
 static const uint32_t kUnicodeCategory_Cf = 27 ; // Other, Format
-static const uint32_t kUnicodeCategory_Cs = 28 ; // Other, Surrogate
+// Other, Surrogate (unused kUnicodeCategory_Cs)
 static const uint32_t kUnicodeCategory_Co = 29 ; // Other, Private Use
 
 static const uint32_t gNamePageSize = 256 ;
