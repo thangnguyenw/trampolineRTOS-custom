@@ -1,6 +1,5 @@
 # Auto detect text files not listed here for normalization
 * text=auto
-
 # Files that must be normalized to lf format
 *.c             text eol=lf
 *.cpp           text eol=lf
