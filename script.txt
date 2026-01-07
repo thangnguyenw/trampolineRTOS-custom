@@ -1,0 +1,5 @@
+goil --target=avr/arduino/uno --templates=../../../../goil/templates/ can.oil
+
+python make.py 
+
+avrdude -C "C:\Users\Admin\AppData\Local\Arduino15\packages\arduino\tools\avrdude\6.3.0-arduino17\etc\avrdude.conf" -c arduino -p ATmega328P -P COM8 -b 115200 -D -U flash:w:can_app.hex:i

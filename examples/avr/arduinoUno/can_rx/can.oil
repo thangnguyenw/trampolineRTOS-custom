@@ -1,0 +1,49 @@
+OIL_VERSION = "2.5";
+
+CPU can_test {
+
+  OS config {
+    STATUS = STANDARD;
+    BUILD = TRUE {
+      TRAMPOLINE_BASE_PATH = "../../../..";
+      APP_NAME = "can_app";
+      APP_SRC = "can_rx.cpp";
+      CPPCOMPILER = "avr-g++";
+      COMPILER = "avr-gcc";
+      LINKER = "avr-gcc";
+      ASSEMBLER = "avr-gcc";
+      COPIER = "avr-objcopy";
+      SYSTEM = PYTHON;
+      LIBRARY = serial;
+    };
+
+  };
+
+  APPMODE stdAppmode {};
+
+  ALARM periodicAl {
+    COUNTER = SystemCounter;
+    ACTION = ACTIVATETASK { TASK = periodicTask; };
+    AUTOSTART = TRUE { ALARMTIME = 1000; CYCLETIME = 1000; APPMODE = stdAppmode; };
+  };
+
+  /* Event-driven CAN RX Task */
+  TASK periodicTask {
+    PRIORITY = 10;
+    ACTIVATION = 1;
+    SCHEDULE = FULL;
+    AUTOSTART = FALSE; /* Kích hoạt từ ISR */
+    STACKSIZE = 256;
+  };
+
+  ISR ISR_CAN {
+    CATEGORY = 2;
+    PRIORITY = 20;
+    STACKSIZE = 256;
+    SOURCE = PIN3 {
+      MODE = RISING; 
+      PULL = UP;
+    };
+  };
+
+};

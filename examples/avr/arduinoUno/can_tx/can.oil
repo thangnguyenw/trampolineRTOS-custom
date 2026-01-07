@@ -1,0 +1,38 @@
+OIL_VERSION = "2.5";
+
+CPU can_test {
+
+  OS config {
+    STATUS = STANDARD;
+    BUILD = TRUE {
+      TRAMPOLINE_BASE_PATH = "../../../..";
+      APP_NAME = "can_app";
+      APP_SRC = "can_tx.cpp";
+      CPPCOMPILER = "avr-g++";
+      COMPILER = "avr-gcc";
+      LINKER = "avr-gcc";
+      ASSEMBLER = "avr-gcc";
+      COPIER = "avr-objcopy";
+      SYSTEM = PYTHON;
+
+      LIBRARY = serial;
+    };
+    SYSTEM_CALL = TRUE;
+  };
+
+  APPMODE stdAppmode {};
+
+  ALARM CAN_TX_Alarm {
+    COUNTER = SystemCounter;
+    ACTION = ACTIVATETASK { TASK = CAN_TX_Task; };
+    AUTOSTART = TRUE { ALARMTIME = 1000; CYCLETIME = 1000; APPMODE = stdAppmode; };
+  };
+
+  TASK CAN_TX_Task {
+    PRIORITY = 20;
+    ACTIVATION = 1;
+    SCHEDULE = FULL;
+    AUTOSTART = FALSE;
+    STACKSIZE = 256;
+  };
+};

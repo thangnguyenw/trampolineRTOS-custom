@@ -1,0 +1,45 @@
+OIL_VERSION = "2.5";
+
+CPU can_test {
+
+  OS config {
+    STATUS = STANDARD;
+    BUILD = TRUE {
+      TRAMPOLINE_BASE_PATH = "../../../..";
+      APP_NAME = "lcd_app";
+      APP_SRC = "lcd.cpp";
+      CPPCOMPILER = "avr-g++";
+      COMPILER = "avr-gcc";
+      LINKER = "avr-gcc";
+      ASSEMBLER = "avr-gcc";
+      COPIER = "avr-objcopy";
+      SYSTEM = PYTHON;
+
+      LIBRARY = serial;
+    };
+    SYSTEM_CALL = TRUE;
+  };
+
+  APPMODE stdAppmode {};
+
+  COUNTER MyCustomCounter {
+    SOURCE = TIMER2_OVF;
+    TICKSPERBASE = 1;
+    MAXALLOWEDVALUE = 255;
+    MINCYCLE = 1;
+  };
+
+  ALARM Stepper_Alarm {
+    COUNTER = MyCustomCounter;
+    ACTION = ACTIVATETASK { TASK = Stepper_Task; };
+    AUTOSTART = TRUE { ALARMTIME = 1; CYCLETIME = 2; APPMODE = stdAppmode; };
+  };
+
+  TASK Stepper_Task {
+    PRIORITY = 20;
+    ACTIVATION = 1;
+    SCHEDULE = FULL;
+    AUTOSTART = FALSE;
+    STACKSIZE = 256;
+  };
+};

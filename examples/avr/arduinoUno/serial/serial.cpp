@@ -7,6 +7,8 @@ void setup()
 {
 	Serial.begin(115200); //115200 bps, 8N1
 	// initialize digital pin 13 as an output.
+	delay(50);
+	Serial.println(" a");
 	pinMode(13, OUTPUT);
 }
 
